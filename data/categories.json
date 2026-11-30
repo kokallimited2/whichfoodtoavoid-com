@@ -11,7 +11,7 @@
     "toasters",
     "stand-mixers"
   ],
-  "last_index": 5,
+  "last_index": 6,
   "categories": {
     "air-fryers": {
       "name": "Air Fryers",
@@ -1089,6 +1089,22 @@
         "asin": "B07CMRFZ9S",
         "date_added": "17 October 2026",
         "url": "https://go.kokal.co/amz-b489cbb7"
+      },
+      {
+        "name": "Rubbermaid Brilliance Tritan Plastic Food Storage Containers (5-Piece Set, 3.2 Cup)",
+        "price": "32.48",
+        "rating": "4.7",
+        "asin": "B079M8FPTW",
+        "date_added": "30 November 2026",
+        "url": "https://go.kokal.co/amz-9c693bf7"
+      },
+      {
+        "name": "Vtopmart 24-Piece Airtight Food Storage Container Set with Lids",
+        "price": "29.43",
+        "rating": "4.7",
+        "asin": "B08ZK5WDWN",
+        "date_added": "30 November 2026",
+        "url": "https://go.kokal.co/amz-675807e8"
       }
     ],
     "coffee-makers": [
@@ -1588,14 +1604,6 @@
       "product2": "Salter Arc Digital Kitchen Scales - Electronic Food Weighing, 3kg Capacity, Slim Design, Add & Weigh"
     },
     {
-      "category": "food-storage",
-      "file": "comparison-food-storage-2026-08-08.html",
-      "title": "Chef's Path 24-Piece vs Vtopmart 24-Piece: Which Should You Buy? (UK 2026)",
-      "date": "2026-08-08",
-      "product1": "Chef's Path Airtight Food Storage Container Set - 24 Piece, BPA-Free Plastic Canisters with Lids for Cereal, Flour & Sugar",
-      "product2": "Vtopmart Set of 24 Airtight Food Storage Containers, BPA-Free Plastic Containers for Flour, Sugar and Baking Supplies (Black)"
-    },
-    {
       "category": "coffee-makers",
       "file": "comparison-coffee-makers-2026-08-09.html",
       "title": "De'Longhi Magnifica S vs TASSIMO Vivy 2: Which Should You Buy? (UK 2026)",
@@ -1642,14 +1650,6 @@
       "date": "2026-08-14",
       "product1": "ACCUWEIGHT 201 Digital Kitchen Scales with Tempered Glass Platform",
       "product2": "Amazon Basics Digital Kitchen Scales with LCD Display"
-    },
-    {
-      "category": "food-storage",
-      "file": "comparison-food-storage-2026-08-15.html",
-      "title": "Sistema KLIP IT PLUS vs OXO Good Grips POP Container: Which Should You Buy? (UK 2026)",
-      "date": "2026-08-15",
-      "product1": "Sistema KLIP IT PLUS Leakproof Food Storage Containers (1L, 4-Count)",
-      "product2": "OXO Good Grips POP Container - Rectangle Short 1.6L"
     },
     {
       "category": "coffee-makers",
@@ -1740,14 +1740,6 @@
       "product2": "Amazon Basics Digital Kitchen Scale"
     },
     {
-      "category": "food-storage",
-      "file": "comparison-food-storage-2026-09-22.html",
-      "title": "Vtopmart 8 Pack Glass Food Storage Containers vs Rubbermaid Brilliance Tritan: Which Should You Buy? (UK 2026)",
-      "date": "2026-09-22",
-      "product1": "Vtopmart 8 Pack Glass Food Storage Containers with Lids",
-      "product2": "Rubbermaid Brilliance Tritan Plastic Food Storage Containers BPA Free Airtight Lids (Set of 5, 3.2 Cup)"
-    },
-    {
       "category": "coffee-makers",
       "file": "comparison-coffee-makers-2026-09-27.html",
       "title": "Keurig K-Classic vs Nespresso Vertuo Pop: Which Should You Buy? (UK 2026)",
@@ -1786,14 +1778,6 @@
       "date": "2026-10-01",
       "product1": "Vitamix Ascent X4 Blender",
       "product2": "Ninja Mega Kitchen System 1500W"
-    },
-    {
-      "category": "food-storage",
-      "file": "comparison-food-storage-2026-10-06.html",
-      "title": "Vtopmart 8 Pack Glass vs Rubbermaid Brilliance: Which Food Storage Containers Should You Buy? (UK 2026)",
-      "date": "2026-10-06",
-      "product1": "Vtopmart 8 Pack Glass Food Storage Containers with Airtight Lids",
-      "product2": "Rubbermaid Brilliance Tritan Plastic Food Storage Containers"
     },
     {
       "category": "coffee-makers",
@@ -1868,14 +1852,6 @@
       "product2": "Amazon Basics Digital Kitchen Scale with LCD Display"
     },
     {
-      "category": "food-storage",
-      "file": "comparison-food-storage-2026-10-17.html",
-      "title": "Rubbermaid 60-Piece Food Storage Set vs M Mcirco Glass Meal Prep Containers: Which Should You Buy? (UK 2026)",
-      "date": "2026-10-17",
-      "product1": "Rubbermaid 60-Piece Food Storage Set",
-      "product2": "M Mcirco Glass Meal Prep Containers"
-    },
-    {
       "category": "coffee-makers",
       "file": "comparison-coffee-makers-2026-10-18.html",
       "title": "Bunn HB Heat N Brew vs Technivorm Moccamaster KBG: Which Should You Buy? (UK 2026)",
@@ -1946,6 +1922,14 @@
       "date": "2026-11-30",
       "product1": "Alpha Grillers Instant Read Meat Thermometer",
       "product2": "0.5 Sec Instant Read Meat Thermometer Digital"
+    },
+    {
+      "category": "food-storage",
+      "file": "comparison-food-storage.html",
+      "title": "Rubbermaid Brilliance vs Vtopmart 24-Piece Airtight: Which Should You Buy? (UK 2026)",
+      "date": "2026-11-30",
+      "product1": "Rubbermaid Brilliance Tritan Plastic Food Storage Containers (5-Piece Set, 3.2 Cup)",
+      "product2": "Vtopmart 24-Piece Airtight Food Storage Container Set with Lids"
     }
   ],
   "offers": [
