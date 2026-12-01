@@ -11,7 +11,7 @@
     "toasters",
     "stand-mixers"
   ],
-  "last_index": 6,
+  "last_index": 7,
   "categories": {
     "air-fryers": {
       "name": "Air Fryers",
@@ -1243,6 +1243,14 @@
         "asin": "B07SH34ZDT",
         "date_added": "18 October 2026",
         "url": "https://go.kokal.co/amz-b7c2d605"
+      },
+      {
+        "name": "BLACK+DECKER 12-Cup Digital Coffee Maker",
+        "price": "34.99",
+        "rating": "4.3",
+        "asin": "B01GJOMWVA",
+        "date_added": "01 December 2026",
+        "url": "https://go.kokal.co/amz-822e17bf"
       }
     ],
     "toasters": [
@@ -1604,14 +1612,6 @@
       "product2": "Salter Arc Digital Kitchen Scales - Electronic Food Weighing, 3kg Capacity, Slim Design, Add & Weigh"
     },
     {
-      "category": "coffee-makers",
-      "file": "comparison-coffee-makers-2026-08-09.html",
-      "title": "De'Longhi Magnifica S vs TASSIMO Vivy 2: Which Should You Buy? (UK 2026)",
-      "date": "2026-08-09",
-      "product1": "De'Longhi Magnifica S, Automatic Bean to Cup Coffee Machine, Espresso and Cappuccino Maker, ECAM22.110.B, Black",
-      "product2": "TASSIMO by Bosch Vivy 2 TAS1402GB Coffee Machine, 1300 Watt, 0.7 Litre, Black"
-    },
-    {
       "category": "toasters",
       "file": "comparison-toasters-2026-08-10.html",
       "title": "Russell Hobbs Inspire 24381 vs Morphy Richards Equip 222065: Which Should You Buy? (UK 2026)",
@@ -1650,14 +1650,6 @@
       "date": "2026-08-14",
       "product1": "ACCUWEIGHT 201 Digital Kitchen Scales with Tempered Glass Platform",
       "product2": "Amazon Basics Digital Kitchen Scales with LCD Display"
-    },
-    {
-      "category": "coffee-makers",
-      "file": "comparison-coffee-makers-2026-08-16.html",
-      "title": "Philips L'OR Barista Sublime vs Tassimo by Bosch Suny Special Edition: Which Should You Buy? (UK 2026)",
-      "date": "2026-08-16",
-      "product1": "Philips L'OR Barista Sublime Pod Coffee Machine",
-      "product2": "Tassimo by Bosch Suny Special Edition Pod Coffee Machine"
     },
     {
       "category": "toasters",
@@ -1740,14 +1732,6 @@
       "product2": "Amazon Basics Digital Kitchen Scale"
     },
     {
-      "category": "coffee-makers",
-      "file": "comparison-coffee-makers-2026-09-27.html",
-      "title": "Keurig K-Classic vs Nespresso Vertuo Pop: Which Should You Buy? (UK 2026)",
-      "date": "2026-09-27",
-      "product1": "Keurig K-Classic Single Serve K-Cup Pod Coffee Maker",
-      "product2": "Nespresso Vertuo Pop Pepper Red Coffee Maker"
-    },
-    {
       "category": "toasters",
       "file": "comparison-toasters-2026-09-28.html",
       "title": "Cuisinart CPT-122BK vs Elite Gourmet ECT-3100: Which Should You Buy? (UK 2026)",
@@ -1778,14 +1762,6 @@
       "date": "2026-10-01",
       "product1": "Vitamix Ascent X4 Blender",
       "product2": "Ninja Mega Kitchen System 1500W"
-    },
-    {
-      "category": "coffee-makers",
-      "file": "comparison-coffee-makers-2026-10-07.html",
-      "title": "Keurig K-Classic vs K-Elite: Which Should You Buy? (UK 2026)",
-      "date": "2026-10-07",
-      "product1": "Keurig K-Classic Single Serve K-Cup Pod Coffee Maker",
-      "product2": "Keurig K-Elite Single Serve K-Cup Pod Coffee Maker"
     },
     {
       "category": "toasters",
@@ -1850,14 +1826,6 @@
       "date": "2026-10-15",
       "product1": "Etekcity Food Kitchen Scale, Digital Grams and Ounces, 11lb",
       "product2": "Amazon Basics Digital Kitchen Scale with LCD Display"
-    },
-    {
-      "category": "coffee-makers",
-      "file": "comparison-coffee-makers-2026-10-18.html",
-      "title": "Bunn HB Heat N Brew vs Technivorm Moccamaster KBG: Which Should You Buy? (UK 2026)",
-      "date": "2026-10-18",
-      "product1": "Bunn HB Heat N Brew Programmable Coffee Maker",
-      "product2": "Technivorm Moccamaster 53954 KBG 10-Cup Coffee Maker"
     },
     {
       "category": "toasters",
@@ -1930,6 +1898,14 @@
       "date": "2026-11-30",
       "product1": "Rubbermaid Brilliance Tritan Plastic Food Storage Containers (5-Piece Set, 3.2 Cup)",
       "product2": "Vtopmart 24-Piece Airtight Food Storage Container Set with Lids"
+    },
+    {
+      "category": "coffee-makers",
+      "file": "comparison-coffee-makers.html",
+      "title": "BLACK+DECKER 12-Cup Digital Coffee Maker vs Keurig K-Elite: Which Should You Buy? (UK 2026)",
+      "date": "2026-12-01",
+      "product1": "BLACK+DECKER 12-Cup Digital Coffee Maker",
+      "product2": "Keurig K-Elite Single Serve K-Cup Pod Coffee Maker"
     }
   ],
   "offers": [
