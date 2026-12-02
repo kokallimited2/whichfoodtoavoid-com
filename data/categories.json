@@ -11,7 +11,7 @@
     "toasters",
     "stand-mixers"
   ],
-  "last_index": 7,
+  "last_index": 8,
   "categories": {
     "air-fryers": {
       "name": "Air Fryers",
@@ -1381,6 +1381,22 @@
         "asin": "B009GQ034C",
         "date_added": "19 October 2026",
         "url": "https://go.kokal.co/amz-62c52248"
+      },
+      {
+        "name": "Cuisinart 4-Slice Compact Stainless Steel Toaster (CPT-180P1)",
+        "price": "69.95",
+        "rating": "4.3",
+        "asin": "B0000A1ZN1",
+        "date_added": "02 December 2026",
+        "url": "https://go.kokal.co/amz-cbb1a2c5"
+      },
+      {
+        "name": "Elite Gourmet ECT-3100 Long Slot 4-Slice Toaster",
+        "price": "34.99",
+        "rating": "4.3",
+        "asin": "B07HYW76FK",
+        "date_added": "02 December 2026",
+        "url": "https://go.kokal.co/amz-1e3355fc"
       }
     ],
     "stand-mixers": [
@@ -1612,14 +1628,6 @@
       "product2": "Salter Arc Digital Kitchen Scales - Electronic Food Weighing, 3kg Capacity, Slim Design, Add & Weigh"
     },
     {
-      "category": "toasters",
-      "file": "comparison-toasters-2026-08-10.html",
-      "title": "Russell Hobbs Inspire 24381 vs Morphy Richards Equip 222065: Which Should You Buy? (UK 2026)",
-      "date": "2026-08-10",
-      "product1": "Russell Hobbs Inspire 4 Slice Toaster (Extra Wide Slots, High Lift, 6 Browning Levels, 1800W, Black) 24381",
-      "product2": "Morphy Richards Equip 2 Slice Toaster (Defrost and Reheat, Variable Wide Slots, 800W, Cream) 222065"
-    },
-    {
       "category": "air-fryers",
       "file": "comparison-air-fryers-2026-08-11.html",
       "title": "Ninja AF400UK vs AF200UK: Which Dual Zone Air Fryer Should You Buy? (UK 2026)",
@@ -1652,14 +1660,6 @@
       "product2": "Amazon Basics Digital Kitchen Scales with LCD Display"
     },
     {
-      "category": "toasters",
-      "file": "comparison-toasters-2026-08-17.html",
-      "title": "Russell Hobbs Inspire 4 Slice vs Tefal Loft 4-Slice Toaster: Which Should You Buy? (UK 2026)",
-      "date": "2026-08-17",
-      "product1": "Russell Hobbs Inspire 4 Slice Toaster",
-      "product2": "Tefal Loft 4-Slice Toaster"
-    },
-    {
       "category": "stand-mixers",
       "file": "comparison-stand-mixers-2026-08-18.html",
       "title": "KitchenAid Artisan 5KSM125 vs Aucma 6.2L Stand Mixer: Which Should You Buy? (UK 2026)",
@@ -1682,14 +1682,6 @@
       "date": "2026-09-05",
       "product1": "Nutribullet Blender 600 Series in Graphite",
       "product2": "Ninja Foodi Power Nutri Blender 2-in-1 1100W Silver CB100UK"
-    },
-    {
-      "category": "toasters",
-      "file": "comparison-toasters-2026-09-12.html",
-      "title": "Russell Hobbs Textures 4 Slice vs Sage Smart Toast 4-Slice: Which Should You Buy? (UK 2026)",
-      "date": "2026-09-12",
-      "product1": "Russell Hobbs Textures 4 Slice Toaster",
-      "product2": "Sage Smart Toast 4-Slice Toaster"
     },
     {
       "category": "stand-mixers",
@@ -1732,14 +1724,6 @@
       "product2": "Amazon Basics Digital Kitchen Scale"
     },
     {
-      "category": "toasters",
-      "file": "comparison-toasters-2026-09-28.html",
-      "title": "Cuisinart CPT-122BK vs Elite Gourmet ECT-3100: Which Should You Buy? (UK 2026)",
-      "date": "2026-09-28",
-      "product1": "Cuisinart CPT-122BK 2-Slice Compact Plastic Toaster",
-      "product2": "Elite Gourmet ECT-3100 Long Slot 4 Slice Toaster"
-    },
-    {
       "category": "stand-mixers",
       "file": "comparison-stand-mixers-2026-09-29.html",
       "title": "KitchenAid Artisan vs Cuisinart Precision Master: Which Should You Buy? (UK 2026)",
@@ -1762,22 +1746,6 @@
       "date": "2026-10-01",
       "product1": "Vitamix Ascent X4 Blender",
       "product2": "Ninja Mega Kitchen System 1500W"
-    },
-    {
-      "category": "toasters",
-      "file": "comparison-toasters-2026-10-08.html",
-      "title": "Cuisinart CPT-122 vs Breville BTA820XL: Which Should You Buy? (UK 2026)",
-      "date": "2026-10-08",
-      "product1": "Cuisinart CPT-122 2-Slice Compact Plastic Toaster",
-      "product2": "Breville BTA820XL Die-Cast 2-Slice Smart Toaster"
-    },
-    {
-      "category": "toasters",
-      "file": "comparison-toasters-2026-10-09.html",
-      "title": "Bella 2-Slice Slim Toaster vs Amazon Basics 2-Slice Toaster: Which Should You Buy? (UK 2026)",
-      "date": "2026-10-09",
-      "product1": "Bella 2-Slice Slim Toaster",
-      "product2": "Amazon Basics 2-Slice Toaster with Extra Wide Slots"
     },
     {
       "category": "stand-mixers",
@@ -1826,14 +1794,6 @@
       "date": "2026-10-15",
       "product1": "Etekcity Food Kitchen Scale, Digital Grams and Ounces, 11lb",
       "product2": "Amazon Basics Digital Kitchen Scale with LCD Display"
-    },
-    {
-      "category": "toasters",
-      "file": "comparison-toasters-2026-10-19.html",
-      "title": "Breville Die-Cast Smart Toaster BTA820XL vs Cuisinart CPT-122: Which Should You Buy? (UK 2026)",
-      "date": "2026-10-19",
-      "product1": "Breville Die-Cast Smart Toaster BTA820XL",
-      "product2": "Cuisinart 2-Slice Compact Plastic Toaster CPT-122"
     },
     {
       "category": "stand-mixers",
@@ -1906,6 +1866,14 @@
       "date": "2026-12-01",
       "product1": "BLACK+DECKER 12-Cup Digital Coffee Maker",
       "product2": "Keurig K-Elite Single Serve K-Cup Pod Coffee Maker"
+    },
+    {
+      "category": "toasters",
+      "file": "comparison-toasters.html",
+      "title": "Cuisinart CPT-180P1 vs Elite Gourmet ECT-3100: Which Should You Buy? (UK 2026)",
+      "date": "2026-12-02",
+      "product1": "Cuisinart 4-Slice Compact Stainless Steel Toaster (CPT-180P1)",
+      "product2": "Elite Gourmet ECT-3100 Long Slot 4-Slice Toaster"
     }
   ],
   "offers": [
