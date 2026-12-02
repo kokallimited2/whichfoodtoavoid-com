@@ -1,5 +1,5 @@
 {
-  "last_index": 4,
+  "last_index": 5,
   "posts": [
     {
       "slug": "hidden-sugar-uk-foods",
@@ -80,6 +80,11 @@
       "slug": "healthy-breakfast-choices",
       "title": "Healthy Breakfast Choices: 6 Popular American Breakfasts You Should Stop Eating",
       "date": "30 November 2026"
+    },
+    {
+      "slug": "best-healthy-snacks-for-work-and-home",
+      "title": "Best Healthy Snacks for Work and Home: 9 Swaps That Keep Blood Sugar Steady",
+      "date": "02 December 2026"
     }
   ]
 }
