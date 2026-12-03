@@ -11,7 +11,7 @@
     "toasters",
     "stand-mixers"
   ],
-  "last_index": 8,
+  "last_index": 9,
   "categories": {
     "air-fryers": {
       "name": "Air Fryers",
@@ -1535,6 +1535,14 @@
         "asin": "B0758BQPY8",
         "date_added": "20 October 2026",
         "url": "https://go.kokal.co/amz-98befb0c"
+      },
+      {
+        "name": "Cuisinart Precision Master 5.5-Quart Tilt-Head Stand Mixer",
+        "price": "264.99",
+        "rating": "4.7",
+        "asin": "B01N6X20B1",
+        "date_added": "03 December 2026",
+        "url": "https://go.kokal.co/amz-6b502794"
       }
     ]
   },
@@ -1660,14 +1668,6 @@
       "product2": "Amazon Basics Digital Kitchen Scales with LCD Display"
     },
     {
-      "category": "stand-mixers",
-      "file": "comparison-stand-mixers-2026-08-18.html",
-      "title": "KitchenAid Artisan 5KSM125 vs Aucma 6.2L Stand Mixer: Which Should You Buy? (UK 2026)",
-      "date": "2026-08-18",
-      "product1": "KitchenAid Artisan Stand Mixer 5KSM125",
-      "product2": "Aucma Stand Mixer 6.2L"
-    },
-    {
       "category": "air-fryers",
       "file": "comparison-air-fryers-2026-08-19.html",
       "title": "Ninja Foodi Dual Zone AF300UK vs Ninja Foodi Max AF400UK: Which Should You Buy? (UK 2026)",
@@ -1682,14 +1682,6 @@
       "date": "2026-09-05",
       "product1": "Nutribullet Blender 600 Series in Graphite",
       "product2": "Ninja Foodi Power Nutri Blender 2-in-1 1100W Silver CB100UK"
-    },
-    {
-      "category": "stand-mixers",
-      "file": "comparison-stand-mixers-2026-09-13.html",
-      "title": "KitchenAid Artisan 5KSM125 vs Kenwood kMix KMX750: Which Should You Buy? (UK 2026)",
-      "date": "2026-09-13",
-      "product1": "KitchenAid Artisan 5KSM125",
-      "product2": "Kenwood kMix KMX750"
     },
     {
       "category": "blenders",
@@ -1724,14 +1716,6 @@
       "product2": "Amazon Basics Digital Kitchen Scale"
     },
     {
-      "category": "stand-mixers",
-      "file": "comparison-stand-mixers-2026-09-29.html",
-      "title": "KitchenAid Artisan vs Cuisinart Precision Master: Which Should You Buy? (UK 2026)",
-      "date": "2026-09-29",
-      "product1": "KitchenAid Artisan Series 5-Quart Tilt-Head Stand Mixer",
-      "product2": "Cuisinart Precision Master 5.5-Quart Stand Mixer"
-    },
-    {
       "category": "air-fryers",
       "file": "comparison-air-fryers-2026-09-30.html",
       "title": "Cosori TurboBlaze 6 Qt vs Ninja Air Fryer Pro 5 Qt: Which Should You Buy? (UK 2026)",
@@ -1746,14 +1730,6 @@
       "date": "2026-10-01",
       "product1": "Vitamix Ascent X4 Blender",
       "product2": "Ninja Mega Kitchen System 1500W"
-    },
-    {
-      "category": "stand-mixers",
-      "file": "comparison-stand-mixers-2026-10-10.html",
-      "title": "KitchenAid Artisan 5-Quart vs Classic 4.5-Quart: Which Should You Buy? (UK 2026)",
-      "date": "2026-10-10",
-      "product1": "KitchenAid Artisan Series 5-Quart Tilt-Head Stand Mixer",
-      "product2": "KitchenAid Classic Series 4.5-Quart Tilt-Head Stand Mixer"
     },
     {
       "category": "air-fryers",
@@ -1794,14 +1770,6 @@
       "date": "2026-10-15",
       "product1": "Etekcity Food Kitchen Scale, Digital Grams and Ounces, 11lb",
       "product2": "Amazon Basics Digital Kitchen Scale with LCD Display"
-    },
-    {
-      "category": "stand-mixers",
-      "file": "comparison-stand-mixers-2026-10-20.html",
-      "title": "KitchenAid Artisan 5 Quart vs Hamilton Beach 4 Quart: Which Should You Buy? (UK 2026)",
-      "date": "2026-10-20",
-      "product1": "KitchenAid Artisan Series 5 Quart Tilt Head Stand Mixer with Pouring Shield",
-      "product2": "Hamilton Beach Electric Stand Mixer, 4 Quarts"
     },
     {
       "category": "air-fryers",
@@ -1874,6 +1842,14 @@
       "date": "2026-12-02",
       "product1": "Cuisinart 4-Slice Compact Stainless Steel Toaster (CPT-180P1)",
       "product2": "Elite Gourmet ECT-3100 Long Slot 4-Slice Toaster"
+    },
+    {
+      "category": "stand-mixers",
+      "file": "comparison-stand-mixers.html",
+      "title": "KitchenAid Artisan vs Cuisinart Precision Master: Which Should You Buy? (UK 2026)",
+      "date": "2026-12-03",
+      "product1": "KitchenAid Artisan Series 5-Quart Tilt-Head Stand Mixer",
+      "product2": "Cuisinart Precision Master 5.5-Quart Tilt-Head Stand Mixer"
     }
   ],
   "offers": [
