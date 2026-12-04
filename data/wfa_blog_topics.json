@@ -1,5 +1,5 @@
 {
-  "last_index": 5,
+  "last_index": 6,
   "posts": [
     {
       "slug": "hidden-sugar-uk-foods",
@@ -85,6 +85,11 @@
       "slug": "best-healthy-snacks-for-work-and-home",
       "title": "Best Healthy Snacks for Work and Home: 9 Swaps That Keep Blood Sugar Steady",
       "date": "02 December 2026"
+    },
+    {
+      "slug": "how-much-protein-per-day",
+      "title": "How Much Protein Do You Need Per Day? Best Sources for US Adults",
+      "date": "04 December 2026"
     }
   ]
 }
