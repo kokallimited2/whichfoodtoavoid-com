@@ -11,7 +11,7 @@
     "toasters",
     "stand-mixers"
   ],
-  "last_index": 9,
+  "last_index": 0,
   "categories": {
     "air-fryers": {
       "name": "Air Fryers",
@@ -229,6 +229,22 @@
         "asin": "B0CS3V8M9H",
         "date_added": "21 October 2026",
         "url": "https://go.kokal.co/amz-51a65b96"
+      },
+      {
+        "name": "Chefman 4 Qt Compact Air Fryer",
+        "price": "49.99",
+        "rating": "4.6",
+        "asin": "B0CNY1F31S",
+        "date_added": "04 December 2026",
+        "url": "https://go.kokal.co/amz-cb01116e"
+      },
+      {
+        "name": "Cosori TurboBlaze 6 Qt Air Fryer",
+        "price": "89.99",
+        "rating": "4.8",
+        "asin": "B0C33CHG99",
+        "date_added": "04 December 2026",
+        "url": "https://go.kokal.co/amz-c3dd1d63"
       }
     ],
     "blenders": [
@@ -1548,62 +1564,6 @@
   },
   "comparisons": [
     {
-      "category": "air-fryers",
-      "file": "comparison-air-fryers-2026-07-25.html",
-      "title": "Ninja Foodi Dual Zone 7.6L (AF300UK) vs Ninja Foodi MAX Dual Zone 9.5L (AF400UK): Which Should You Buy? (UK 2026)",
-      "date": "2026-07-25",
-      "product1": "Ninja Foodi Dual Zone Digital Air Fryer 7.6L AF300UK",
-      "product2": "Ninja Foodi MAX Dual Zone Digital Air Fryer 9.5L AF400UK"
-    },
-    {
-      "category": "air-fryers",
-      "file": "comparison-air-fryers-2026-07-25.html",
-      "title": "Ninja Foodi MAX Dual Zone AF400UK vs Tower T17127 Vortx 4L: Which Should You Buy? (UK 2026)",
-      "date": "2026-07-25",
-      "product1": "Ninja Foodi MAX Dual Zone Digital Air Fryer, 2 Drawers, 9.5L, 6-in-1, AF400UK",
-      "product2": "Tower T17127 Vortx 1400W 4L Digital Air Fryer, Black"
-    },
-    {
-      "category": "air-fryers",
-      "file": "comparison-air-fryers-2026-07-27.html",
-      "title": "Ninja AF100UK vs Ninja Foodi MAX AF400UK: Which Should You Buy? (UK 2026)",
-      "date": "2026-07-27",
-      "product1": "Ninja Air Fryer AF100UK, 3.8L, 4-in-1, Uses No Oil, Air Fry, Roast, Reheat, Dehydrate",
-      "product2": "Ninja Foodi MAX Dual Zone Air Fryer AF400UK, 9.5L, 2 Drawers, 6-in-1"
-    },
-    {
-      "category": "air-fryers",
-      "file": "comparison-air-fryers-2026-07-28.html",
-      "title": "Ninja Foodi MAX Dual Zone AF400UK vs Tower T17090 Vortx: Which Should You Buy? (UK 2026)",
-      "date": "2026-07-28",
-      "product1": "Ninja Foodi MAX Dual Zone Air Fryer AF400UK, 9.5L, 6-in-1",
-      "product2": "Tower T17090 Vortx Manual Air Fryer, 5L, Black"
-    },
-    {
-      "category": "air-fryers",
-      "file": "comparison-air-fryers-2026-07-28.html",
-      "title": "Ninja Foodi Dual Zone 7.6L (AF300UK) vs Ninja Foodi MAX Dual Zone 9.5L (AF400UK): Which Should You Buy? (UK 2026)",
-      "date": "2026-07-28",
-      "product1": "Ninja Foodi Dual Zone Digital Air Fryer, 2 Drawers, 7.6L (AF300UK)",
-      "product2": "Ninja Foodi MAX Dual Zone Digital Air Fryer, 2 Drawers, 9.5L (AF400UK)"
-    },
-    {
-      "category": "air-fryers",
-      "file": "comparison-air-fryers-2026-07-29.html",
-      "title": "Ninja AF100UK vs Ninja Foodi MAX AF400UK: Which Should You Buy? (UK 2026)",
-      "date": "2026-07-29",
-      "product1": "Ninja Air Fryer AF100UK, 3.8L, 4-in-1",
-      "product2": "Ninja Foodi MAX Dual Zone Air Fryer AF400UK, 9.5L"
-    },
-    {
-      "category": "air-fryers",
-      "file": "comparison-air-fryers-2026-07-30.html",
-      "title": "Ninja Foodi MAX Dual Zone (AF400UK) vs Ninja Air Fryer 3.8L (AF100UK): Which Should You Buy? (UK 2026)",
-      "date": "2026-07-30",
-      "product1": "Ninja Foodi MAX Dual Zone Digital Air Fryer, 2 Drawers, 9.5L, 6-in-1 (AF400UK)",
-      "product2": "Ninja Air Fryer, 3.8L Single Zone, 4-in-1 (AF100UK)"
-    },
-    {
       "category": "blenders",
       "file": "comparison-blenders-2026-07-31.html",
       "title": "Ninja BN495UK vs Ninja Detect TB301UK: Which Should You Buy? (UK 2026)",
@@ -1636,14 +1596,6 @@
       "product2": "Salter Arc Digital Kitchen Scales - Electronic Food Weighing, 3kg Capacity, Slim Design, Add & Weigh"
     },
     {
-      "category": "air-fryers",
-      "file": "comparison-air-fryers-2026-08-11.html",
-      "title": "Ninja AF400UK vs AF200UK: Which Dual Zone Air Fryer Should You Buy? (UK 2026)",
-      "date": "2026-08-11",
-      "product1": "Ninja Foodi MAX Dual Zone Digital Air Fryer, 2 Drawers, 9.5L, 6-in-1, AF400UK",
-      "product2": "Ninja Foodi Dual Zone Digital Air Fryer, 2 Drawers, 7.6L, 4-in-1, AF200UK"
-    },
-    {
       "category": "knife-sets",
       "file": "comparison-knife-sets-2026-08-13.html",
       "title": "Ninja Foodi StaySharp K32006UK vs D.Perlla 15-Piece: Which Should You Buy? (UK 2026)",
@@ -1666,14 +1618,6 @@
       "date": "2026-08-14",
       "product1": "ACCUWEIGHT 201 Digital Kitchen Scales with Tempered Glass Platform",
       "product2": "Amazon Basics Digital Kitchen Scales with LCD Display"
-    },
-    {
-      "category": "air-fryers",
-      "file": "comparison-air-fryers-2026-08-19.html",
-      "title": "Ninja Foodi Dual Zone AF300UK vs Ninja Foodi Max AF400UK: Which Should You Buy? (UK 2026)",
-      "date": "2026-08-19",
-      "product1": "Ninja Foodi Dual Zone Air Fryer AF300UK",
-      "product2": "Ninja Foodi Max Dual Zone Air Fryer AF400UK"
     },
     {
       "category": "blenders",
@@ -1716,28 +1660,12 @@
       "product2": "Amazon Basics Digital Kitchen Scale"
     },
     {
-      "category": "air-fryers",
-      "file": "comparison-air-fryers-2026-09-30.html",
-      "title": "Cosori TurboBlaze 6 Qt vs Ninja Air Fryer Pro 5 Qt: Which Should You Buy? (UK 2026)",
-      "date": "2026-09-30",
-      "product1": "Cosori TurboBlaze Air Fryer 6 Qt",
-      "product2": "Ninja Air Fryer Pro 5 Qt"
-    },
-    {
       "category": "blenders",
       "file": "comparison-blenders-2026-10-01.html",
       "title": "Vitamix Ascent X4 vs Ninja Mega Kitchen System 1500W: Which Should You Buy? (UK 2026)",
       "date": "2026-10-01",
       "product1": "Vitamix Ascent X4 Blender",
       "product2": "Ninja Mega Kitchen System 1500W"
-    },
-    {
-      "category": "air-fryers",
-      "file": "comparison-air-fryers-2026-10-11.html",
-      "title": "Ninja Air Fryer (Air Crisp) vs Emeril Lagasse French Door Air Fryer Toaster Oven: Which Should You Buy? (UK 2026)",
-      "date": "2026-10-11",
-      "product1": "Ninja Air Fryer with Air Crisp",
-      "product2": "Emeril Lagasse Extra Large French Door Air Fryer Toaster Oven Combo"
     },
     {
       "category": "blenders",
@@ -1770,14 +1698,6 @@
       "date": "2026-10-15",
       "product1": "Etekcity Food Kitchen Scale, Digital Grams and Ounces, 11lb",
       "product2": "Amazon Basics Digital Kitchen Scale with LCD Display"
-    },
-    {
-      "category": "air-fryers",
-      "file": "comparison-air-fryers-2026-10-21.html",
-      "title": "COSORI TurboBlaze 9-in-1 vs Ninja Air Fryer Pro XL 6-in-1: Which Should You Buy? (UK 2026)",
-      "date": "2026-10-21",
-      "product1": "COSORI TurboBlaze 9-in-1 Air Fryer 6 Qt",
-      "product2": "Ninja Air Fryer Pro XL 6-in-1 with 6.5 QT Capacity"
     },
     {
       "category": "blenders",
@@ -1850,6 +1770,14 @@
       "date": "2026-12-03",
       "product1": "KitchenAid Artisan Series 5-Quart Tilt-Head Stand Mixer",
       "product2": "Cuisinart Precision Master 5.5-Quart Tilt-Head Stand Mixer"
+    },
+    {
+      "category": "air-fryers",
+      "file": "comparison-air-fryers.html",
+      "title": "Chefman 4 Qt vs Cosori TurboBlaze 6 Qt: Which Should You Buy? (UK 2026)",
+      "date": "2026-12-04",
+      "product1": "Chefman 4 Qt Compact Air Fryer",
+      "product2": "Cosori TurboBlaze 6 Qt Air Fryer"
     }
   ],
   "offers": [
