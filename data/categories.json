@@ -11,7 +11,7 @@
     "toasters",
     "stand-mixers"
   ],
-  "last_index": 0,
+  "last_index": 1,
   "categories": {
     "air-fryers": {
       "name": "Air Fryers",
@@ -391,6 +391,22 @@
         "asin": "B07CTBHQZK",
         "date_added": "22 October 2026",
         "url": "https://go.kokal.co/amz-b8ed9b90"
+      },
+      {
+        "name": "Ninja Professional Plus Blender, Auto-iQ, 1400W, 72oz Pitcher",
+        "price": "79.99",
+        "rating": "4.6",
+        "asin": "B0855B5Z6F",
+        "date_added": "05 December 2026",
+        "url": "https://go.kokal.co/amz-39ae88d6"
+      },
+      {
+        "name": "Ninja Fit Compact Personal Blender, 700W, (2) 16oz Cups",
+        "price": "49.99",
+        "rating": "4.7",
+        "asin": "B01FHOWYA2",
+        "date_added": "05 December 2026",
+        "url": "https://go.kokal.co/amz-7ed213ff"
       }
     ],
     "knife-sets": [
@@ -1564,14 +1580,6 @@
   },
   "comparisons": [
     {
-      "category": "blenders",
-      "file": "comparison-blenders-2026-07-31.html",
-      "title": "Ninja BN495UK vs Ninja Detect TB301UK: Which Should You Buy? (UK 2026)",
-      "date": "2026-07-31",
-      "product1": "Ninja Blender with Auto-iQ BN495UK (1000W, 2x 700ml Cups, Smoothie Maker)",
-      "product2": "Ninja 2-in-1 Detect Power Blender Pro & Single Serve TB301UK (1200W)"
-    },
-    {
       "category": "knife-sets",
       "file": "comparison-knife-sets-2026-08-04.html",
       "title": "Ninja Foodi StaySharp Knife Block vs nuovva Granite Knife Set: Which Should You Buy? (UK 2026)",
@@ -1620,22 +1628,6 @@
       "product2": "Amazon Basics Digital Kitchen Scales with LCD Display"
     },
     {
-      "category": "blenders",
-      "file": "comparison-blenders-2026-09-05.html",
-      "title": "NutriBullet 600 Series vs Ninja Foodi CB100UK: Which Should You Buy? (UK 2026)",
-      "date": "2026-09-05",
-      "product1": "Nutribullet Blender 600 Series in Graphite",
-      "product2": "Ninja Foodi Power Nutri Blender 2-in-1 1100W Silver CB100UK"
-    },
-    {
-      "category": "blenders",
-      "file": "comparison-blenders-2026-09-15.html",
-      "title": "Ninja Professional Blender BL610 vs Ninja Blast BC151: Which Should You Buy? (UK 2026)",
-      "date": "2026-09-15",
-      "product1": "Ninja Professional Blender BL610",
-      "product2": "Ninja Blast Portable Blender BC151NV (Denim Blue)"
-    },
-    {
       "category": "knife-sets",
       "file": "comparison-knife-sets-2026-09-16.html",
       "title": "Astercook 13-Piece vs Cutluxe Artisan 5-Piece: Which Knife Set Should You Buy? (UK 2026)",
@@ -1660,22 +1652,6 @@
       "product2": "Amazon Basics Digital Kitchen Scale"
     },
     {
-      "category": "blenders",
-      "file": "comparison-blenders-2026-10-01.html",
-      "title": "Vitamix Ascent X4 vs Ninja Mega Kitchen System 1500W: Which Should You Buy? (UK 2026)",
-      "date": "2026-10-01",
-      "product1": "Vitamix Ascent X4 Blender",
-      "product2": "Ninja Mega Kitchen System 1500W"
-    },
-    {
-      "category": "blenders",
-      "file": "comparison-blenders-2026-10-12.html",
-      "title": "Ninja Professional Plus vs Ninja Professional: Which Should You Buy? (UK 2026)",
-      "date": "2026-10-12",
-      "product1": "Ninja Professional Plus Blender",
-      "product2": "Ninja Professional Blender"
-    },
-    {
       "category": "knife-sets",
       "file": "comparison-knife-sets-2026-10-13.html",
       "title": "Astercook 15-Piece German Steel Knife Set vs AmazonBasics 12-Piece Colour-Coded Set: Which Should You Buy? (UK 2026)",
@@ -1698,14 +1674,6 @@
       "date": "2026-10-15",
       "product1": "Etekcity Food Kitchen Scale, Digital Grams and Ounces, 11lb",
       "product2": "Amazon Basics Digital Kitchen Scale with LCD Display"
-    },
-    {
-      "category": "blenders",
-      "file": "comparison-blenders-2026-10-22.html",
-      "title": "Ninja Fit QB3001SS vs NutriBullet NBR-0601: Which Should You Buy? (UK 2026)",
-      "date": "2026-10-22",
-      "product1": "Ninja Fit Compact Personal Blender QB3001SS",
-      "product2": "NutriBullet Personal Blender NBR-0601WM"
     },
     {
       "category": "knife-sets",
@@ -1778,6 +1746,14 @@
       "date": "2026-12-04",
       "product1": "Chefman 4 Qt Compact Air Fryer",
       "product2": "Cosori TurboBlaze 6 Qt Air Fryer"
+    },
+    {
+      "category": "blenders",
+      "file": "comparison-blenders.html",
+      "title": "Ninja Professional Plus Blender vs Ninja Fit Compact Blender: Which Should You Buy? (UK 2026)",
+      "date": "2026-12-05",
+      "product1": "Ninja Professional Plus Blender, Auto-iQ, 1400W, 72oz Pitcher",
+      "product2": "Ninja Fit Compact Personal Blender, 700W, (2) 16oz Cups"
     }
   ],
   "offers": [
