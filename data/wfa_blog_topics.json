@@ -1,5 +1,5 @@
 {
-  "last_index": 6,
+  "last_index": 7,
   "posts": [
     {
       "slug": "hidden-sugar-uk-foods",
@@ -90,6 +90,11 @@
       "slug": "how-much-protein-per-day",
       "title": "How Much Protein Do You Need Per Day? Best Sources for US Adults",
       "date": "04 December 2026"
+    },
+    {
+      "slug": "fiber-for-gut-health-high-fiber-foods",
+      "title": "High-Fiber Foods for Gut Health: The 25-Gram Gap Most Americans Never Close",
+      "date": "07 December 2026"
     }
   ]
 }
