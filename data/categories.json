@@ -11,7 +11,7 @@
     "toasters",
     "stand-mixers"
   ],
-  "last_index": 2,
+  "last_index": 3,
   "categories": {
     "air-fryers": {
       "name": "Air Fryers",
@@ -715,6 +715,22 @@
         "asin": "B0BFX95J5P",
         "date_added": "24 October 2026",
         "url": "https://go.kokal.co/amz-4e626ba6"
+      },
+      {
+        "name": "Instant Pot Duo Plus 9-in-1 Electric Pressure Cooker",
+        "price": "59.99",
+        "rating": "4.7",
+        "asin": "B01NBKTPTS",
+        "date_added": "07 December 2026",
+        "url": "https://go.kokal.co/amz-50d80284"
+      },
+      {
+        "name": "Cosori Pressure Cooker 6QT 9-in-1 Electric Multi Cooker",
+        "price": "80.97",
+        "rating": "4.8",
+        "asin": "B0BFX95J5P",
+        "date_added": "07 December 2026",
+        "url": "https://go.kokal.co/amz-d777b1bf"
       }
     ],
     "food-scales": [
@@ -1596,28 +1612,12 @@
   },
   "comparisons": [
     {
-      "category": "slow-cookers",
-      "file": "comparison-slow-cookers-2026-08-05.html",
-      "title": "Ninja Foodi PossibleCooker 8-in-1 (MC1001UK) vs Crockpot DuraCeramic Digital Saute (CSC026): Which Should You Buy? (UK 2026)",
-      "date": "2026-08-05",
-      "product1": "Ninja Foodi PossibleCooker 8-in-1 Slow Cooker, 8L, Sea Salt Grey (MC1001UK)",
-      "product2": "Crockpot DuraCeramic Digital Saute Slow Cooker with Hob-Safe Pot, 5L (CSC026)"
-    },
-    {
       "category": "food-scales",
       "file": "comparison-food-scales-2026-08-06.html",
       "title": "Salter 1036 vs Salter Arc: Which Should You Buy? (UK 2026)",
       "date": "2026-08-06",
       "product1": "Salter 1036 BKSSDR Digital Kitchen Scale - 5KG Capacity, Stainless Steel Platform, Tare Function",
       "product2": "Salter Arc Digital Kitchen Scales - Electronic Food Weighing, 3kg Capacity, Slim Design, Add & Weigh"
-    },
-    {
-      "category": "slow-cookers",
-      "file": "comparison-slow-cookers-2026-08-14.html",
-      "title": "Instant Pot Duo 7-in-1 vs Ninja Foodi 9-in-1 OP350UK: Which Should You Buy? (UK 2026)",
-      "date": "2026-08-14",
-      "product1": "Instant Pot Duo 7-in-1 Electric Multi-Cooker 5.7L",
-      "product2": "Ninja Foodi 9-in-1 Multi Cooker OP350UK 6L"
     },
     {
       "category": "food-scales",
@@ -1628,14 +1628,6 @@
       "product2": "Amazon Basics Digital Kitchen Scales with LCD Display"
     },
     {
-      "category": "slow-cookers",
-      "file": "comparison-slow-cookers-2026-09-17.html",
-      "title": "Instant Pot Duo Plus 9-in-1 vs Instant Pot Duo 7-in-1: Which Should You Buy? (UK 2026)",
-      "date": "2026-09-17",
-      "product1": "Instant Pot Duo Plus 9-in-1 Multicooker",
-      "product2": "Instant Pot Duo 7-in-1 Electric Pressure Cooker"
-    },
-    {
       "category": "food-scales",
       "file": "comparison-food-scales-2026-09-18.html",
       "title": "Etekcity Food Kitchen Scale vs Amazon Basics Digital Kitchen Scale: Which Should You Buy? (UK 2026)",
@@ -1644,28 +1636,12 @@
       "product2": "Amazon Basics Digital Kitchen Scale"
     },
     {
-      "category": "slow-cookers",
-      "file": "comparison-slow-cookers-2026-10-14.html",
-      "title": "Bella SAVOR 6-Quart vs Instant Pot Ultra 10-in-1: Which Should You Buy? (UK 2026)",
-      "date": "2026-10-14",
-      "product1": "Bella SAVOR 6-Quart Programmable Slow Cooker",
-      "product2": "Instant Pot Ultra 10-in-1 Electric Pressure Cooker, 6 Quart"
-    },
-    {
       "category": "food-scales",
       "file": "comparison-food-scales-2026-10-15.html",
       "title": "Etekcity Food Kitchen Scale vs Amazon Basics Digital Kitchen Scale: Which Should You Buy? (UK 2026)",
       "date": "2026-10-15",
       "product1": "Etekcity Food Kitchen Scale, Digital Grams and Ounces, 11lb",
       "product2": "Amazon Basics Digital Kitchen Scale with LCD Display"
-    },
-    {
-      "category": "slow-cookers",
-      "file": "comparison-slow-cookers-2026-10-24.html",
-      "title": "Instant Pot Duo 7-in-1 vs COSORI 9-in-1: Which Pressure Cooker Should You Buy? (UK 2026)",
-      "date": "2026-10-24",
-      "product1": "Instant Pot Duo 7-in-1 Electric Pressure Cooker 6 Quart",
-      "product2": "COSORI Electric Pressure Cooker 6 Quart 9-in-1"
     },
     {
       "category": "food-scales",
@@ -1738,6 +1714,14 @@
       "date": "2026-12-06",
       "product1": "Astercook 13-Piece Kitchen Knife Set",
       "product2": "Amazon Basics 12-Piece Colored Kitchen Knife Set"
+    },
+    {
+      "category": "slow-cookers",
+      "file": "comparison-slow-cookers.html",
+      "title": "Instant Pot Duo Plus 9-in-1 vs Cosori Pressure Cooker 6QT 9-in-1: Which Should You Buy? (UK 2026)",
+      "date": "2026-12-07",
+      "product1": "Instant Pot Duo Plus 9-in-1 Electric Pressure Cooker",
+      "product2": "Cosori Pressure Cooker 6QT 9-in-1 Electric Multi Cooker"
     }
   ],
   "offers": [
