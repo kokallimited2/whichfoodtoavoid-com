@@ -11,7 +11,7 @@
     "toasters",
     "stand-mixers"
   ],
-  "last_index": 4,
+  "last_index": 5,
   "categories": {
     "air-fryers": {
       "name": "Air Fryers",
@@ -1007,6 +1007,14 @@
         "asin": "B0F5X4FM3Q",
         "date_added": "30 November 2026",
         "url": "https://go.kokal.co/amz-0604ee0d"
+      },
+      {
+        "name": "ThermoPro TP25 650FT Wireless Bluetooth Meat Thermometer with 4 Probes",
+        "price": "44.99",
+        "rating": "4.5",
+        "asin": "B07Z7HDNC4",
+        "date_added": "09 December 2026",
+        "url": "https://go.kokal.co/amz-5f6dd723"
       }
     ],
     "food-storage": [
@@ -1612,14 +1620,6 @@
   },
   "comparisons": [
     {
-      "category": "meat-thermometers",
-      "file": "comparison-meat-thermometers.html",
-      "title": "Alpha Grillers vs 0.5 Sec Instant Read Meat Thermometer: Which Should You Buy? (UK 2026)",
-      "date": "2026-11-30",
-      "product1": "Alpha Grillers Instant Read Meat Thermometer",
-      "product2": "0.5 Sec Instant Read Meat Thermometer Digital"
-    },
-    {
       "category": "food-storage",
       "file": "comparison-food-storage.html",
       "title": "Rubbermaid Brilliance vs Vtopmart 24-Piece Airtight: Which Should You Buy? (UK 2026)",
@@ -1690,6 +1690,14 @@
       "date": "2026-12-08",
       "product1": "Etekcity Food Kitchen Scale",
       "product2": "Amazon Basics Digital Kitchen Scale"
+    },
+    {
+      "category": "meat-thermometers",
+      "file": "comparison-meat-thermometers.html",
+      "title": "MEATER Plus vs ThermoPro TP25: Which Should You Buy? (UK 2026)",
+      "date": "2026-12-09",
+      "product1": "MEATER Plus Smart Meat Thermometer",
+      "product2": "ThermoPro TP25 650FT Wireless Bluetooth Meat Thermometer with 4 Probes"
     }
   ],
   "offers": [
