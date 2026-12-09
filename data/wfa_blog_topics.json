@@ -1,5 +1,5 @@
 {
-  "last_index": 7,
+  "last_index": 8,
   "posts": [
     {
       "slug": "hidden-sugar-uk-foods",
@@ -95,6 +95,11 @@
       "slug": "fiber-for-gut-health-high-fiber-foods",
       "title": "High-Fiber Foods for Gut Health: The 25-Gram Gap Most Americans Never Close",
       "date": "07 December 2026"
+    },
+    {
+      "slug": "healthy-drinks-what-to-choose-and-avoid",
+      "title": "Healthy Drinks Guide: What to Choose and What to Avoid (Soda, Juice, Coffee, and Tea)",
+      "date": "09 December 2026"
     }
   ]
 }
