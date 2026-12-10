@@ -11,7 +11,7 @@
     "toasters",
     "stand-mixers"
   ],
-  "last_index": 5,
+  "last_index": 6,
   "categories": {
     "air-fryers": {
       "name": "Air Fryers",
@@ -1620,14 +1620,6 @@
   },
   "comparisons": [
     {
-      "category": "food-storage",
-      "file": "comparison-food-storage.html",
-      "title": "Rubbermaid Brilliance vs Vtopmart 24-Piece Airtight: Which Should You Buy? (UK 2026)",
-      "date": "2026-11-30",
-      "product1": "Rubbermaid Brilliance Tritan Plastic Food Storage Containers (5-Piece Set, 3.2 Cup)",
-      "product2": "Vtopmart 24-Piece Airtight Food Storage Container Set with Lids"
-    },
-    {
       "category": "coffee-makers",
       "file": "comparison-coffee-makers.html",
       "title": "BLACK+DECKER 12-Cup Digital Coffee Maker vs Keurig K-Elite: Which Should You Buy? (UK 2026)",
@@ -1698,6 +1690,14 @@
       "date": "2026-12-09",
       "product1": "MEATER Plus Smart Meat Thermometer",
       "product2": "ThermoPro TP25 650FT Wireless Bluetooth Meat Thermometer with 4 Probes"
+    },
+    {
+      "category": "food-storage",
+      "file": "comparison-food-storage.html",
+      "title": "Rubbermaid 60-Piece Food Storage Set vs M Mcirco Glass Meal Prep Containers: Which Should You Buy? (UK 2026)",
+      "date": "2026-12-10",
+      "product1": "Rubbermaid 60-Piece Food Storage Set",
+      "product2": "M Mcirco Glass Meal Prep Containers"
     }
   ],
   "offers": [
