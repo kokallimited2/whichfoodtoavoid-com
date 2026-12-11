@@ -11,7 +11,7 @@
     "toasters",
     "stand-mixers"
   ],
-  "last_index": 6,
+  "last_index": 7,
   "categories": {
     "air-fryers": {
       "name": "Air Fryers",
@@ -1323,6 +1323,14 @@
         "asin": "B01GJOMWVA",
         "date_added": "01 December 2026",
         "url": "https://go.kokal.co/amz-822e17bf"
+      },
+      {
+        "name": "BLACK+DECKER 12-Cup Drip Coffee Maker with Vortex Brewing",
+        "price": "34.99",
+        "rating": "4.4",
+        "asin": "B01GJOMWVA",
+        "date_added": "11 December 2026",
+        "url": "https://go.kokal.co/amz-97af57cd"
       }
     ],
     "toasters": [
@@ -1620,14 +1628,6 @@
   },
   "comparisons": [
     {
-      "category": "coffee-makers",
-      "file": "comparison-coffee-makers.html",
-      "title": "BLACK+DECKER 12-Cup Digital Coffee Maker vs Keurig K-Elite: Which Should You Buy? (UK 2026)",
-      "date": "2026-12-01",
-      "product1": "BLACK+DECKER 12-Cup Digital Coffee Maker",
-      "product2": "Keurig K-Elite Single Serve K-Cup Pod Coffee Maker"
-    },
-    {
       "category": "toasters",
       "file": "comparison-toasters.html",
       "title": "Cuisinart CPT-180P1 vs Elite Gourmet ECT-3100: Which Should You Buy? (UK 2026)",
@@ -1698,6 +1698,14 @@
       "date": "2026-12-10",
       "product1": "Rubbermaid 60-Piece Food Storage Set",
       "product2": "M Mcirco Glass Meal Prep Containers"
+    },
+    {
+      "category": "coffee-makers",
+      "file": "comparison-coffee-makers.html",
+      "title": "Keurig K-Elite vs BLACK+DECKER Vortex: Which Should You Buy? (UK 2026)",
+      "date": "2026-12-11",
+      "product1": "Keurig K-Elite Single Serve K-Cup Pod Coffee Maker",
+      "product2": "BLACK+DECKER 12-Cup Drip Coffee Maker with Vortex Brewing"
     }
   ],
   "offers": [
