@@ -11,7 +11,7 @@
     "toasters",
     "stand-mixers"
   ],
-  "last_index": 7,
+  "last_index": 8,
   "categories": {
     "air-fryers": {
       "name": "Air Fryers",
@@ -1477,6 +1477,22 @@
         "asin": "B07HYW76FK",
         "date_added": "02 December 2026",
         "url": "https://go.kokal.co/amz-1e3355fc"
+      },
+      {
+        "name": "Elite Gourmet ECT-3100 Toaster",
+        "price": "34.99",
+        "rating": "4.3",
+        "asin": "B07HYW76FK",
+        "date_added": "12 December 2026",
+        "url": "https://go.kokal.co/amz-1e3355fc"
+      },
+      {
+        "name": "Amazon Basics KT-3680 Toaster",
+        "price": "22.04",
+        "rating": "4.3",
+        "asin": "B072P11H8L",
+        "date_added": "12 December 2026",
+        "url": "https://go.kokal.co/amz-daf58cdd"
       }
     ],
     "stand-mixers": [
@@ -1628,14 +1644,6 @@
   },
   "comparisons": [
     {
-      "category": "toasters",
-      "file": "comparison-toasters.html",
-      "title": "Cuisinart CPT-180P1 vs Elite Gourmet ECT-3100: Which Should You Buy? (UK 2026)",
-      "date": "2026-12-02",
-      "product1": "Cuisinart 4-Slice Compact Stainless Steel Toaster (CPT-180P1)",
-      "product2": "Elite Gourmet ECT-3100 Long Slot 4-Slice Toaster"
-    },
-    {
       "category": "stand-mixers",
       "file": "comparison-stand-mixers.html",
       "title": "KitchenAid Artisan vs Cuisinart Precision Master: Which Should You Buy? (UK 2026)",
@@ -1706,6 +1714,14 @@
       "date": "2026-12-11",
       "product1": "Keurig K-Elite Single Serve K-Cup Pod Coffee Maker",
       "product2": "BLACK+DECKER 12-Cup Drip Coffee Maker with Vortex Brewing"
+    },
+    {
+      "category": "toasters",
+      "file": "comparison-toasters.html",
+      "title": "Elite Gourmet ECT-3100 vs Amazon Basics KT-3680: Which Should You Buy? (UK 2026)",
+      "date": "2026-12-12",
+      "product1": "Elite Gourmet ECT-3100 Toaster",
+      "product2": "Amazon Basics KT-3680 Toaster"
     }
   ],
   "offers": [
