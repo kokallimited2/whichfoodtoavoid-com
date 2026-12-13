@@ -11,7 +11,7 @@
     "toasters",
     "stand-mixers"
   ],
-  "last_index": 8,
+  "last_index": 9,
   "categories": {
     "air-fryers": {
       "name": "Air Fryers",
@@ -1639,18 +1639,26 @@
         "asin": "B01N6X20B1",
         "date_added": "03 December 2026",
         "url": "https://go.kokal.co/amz-6b502794"
+      },
+      {
+        "name": "KitchenAid Artisan 5-Quart Tilt-Head Stand Mixer",
+        "price": "329.99",
+        "rating": "4.7",
+        "asin": "B004GUVD6K",
+        "date_added": "13 December 2026",
+        "url": "https://go.kokal.co/amz-a6d8b0f4"
+      },
+      {
+        "name": "Cuisinart Stand Mixer 12-Speed 5.5-Quart (SM-50BCNAS)",
+        "price": "189.99",
+        "rating": "4.7",
+        "asin": "B01K2FQ4DE",
+        "date_added": "13 December 2026",
+        "url": "https://go.kokal.co/amz-99d2e389"
       }
     ]
   },
   "comparisons": [
-    {
-      "category": "stand-mixers",
-      "file": "comparison-stand-mixers.html",
-      "title": "KitchenAid Artisan vs Cuisinart Precision Master: Which Should You Buy? (UK 2026)",
-      "date": "2026-12-03",
-      "product1": "KitchenAid Artisan Series 5-Quart Tilt-Head Stand Mixer",
-      "product2": "Cuisinart Precision Master 5.5-Quart Tilt-Head Stand Mixer"
-    },
     {
       "category": "air-fryers",
       "file": "comparison-air-fryers.html",
@@ -1722,6 +1730,14 @@
       "date": "2026-12-12",
       "product1": "Elite Gourmet ECT-3100 Toaster",
       "product2": "Amazon Basics KT-3680 Toaster"
+    },
+    {
+      "category": "stand-mixers",
+      "file": "comparison-stand-mixers.html",
+      "title": "KitchenAid Artisan 5-Quart vs Cuisinart SM-50: Which Should You Buy? (UK 2026)",
+      "date": "2026-12-13",
+      "product1": "KitchenAid Artisan 5-Quart Tilt-Head Stand Mixer",
+      "product2": "Cuisinart Stand Mixer 12-Speed 5.5-Quart (SM-50BCNAS)"
     }
   ],
   "offers": [
