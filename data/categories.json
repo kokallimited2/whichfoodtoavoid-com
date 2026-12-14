@@ -11,7 +11,7 @@
     "toasters",
     "stand-mixers"
   ],
-  "last_index": 9,
+  "last_index": 0,
   "categories": {
     "air-fryers": {
       "name": "Air Fryers",
@@ -245,6 +245,22 @@
         "asin": "B0C33CHG99",
         "date_added": "04 December 2026",
         "url": "https://go.kokal.co/amz-c3dd1d63"
+      },
+      {
+        "name": "Cosori TurboBlaze Air Fryer",
+        "price": "89.99",
+        "rating": "4.8",
+        "asin": "B0C33CHG99",
+        "date_added": "14 December 2026",
+        "url": "https://go.kokal.co/amz-c3dd1d63"
+      },
+      {
+        "name": "Ninja Flip Toaster Oven & Air Fryer",
+        "price": "248.29",
+        "rating": "4.3",
+        "asin": "B0D1CXL52G",
+        "date_added": "14 December 2026",
+        "url": "https://go.kokal.co/amz-b3e384d8"
       }
     ],
     "blenders": [
@@ -1660,14 +1676,6 @@
   },
   "comparisons": [
     {
-      "category": "air-fryers",
-      "file": "comparison-air-fryers.html",
-      "title": "Chefman 4 Qt vs Cosori TurboBlaze 6 Qt: Which Should You Buy? (UK 2026)",
-      "date": "2026-12-04",
-      "product1": "Chefman 4 Qt Compact Air Fryer",
-      "product2": "Cosori TurboBlaze 6 Qt Air Fryer"
-    },
-    {
       "category": "blenders",
       "file": "comparison-blenders.html",
       "title": "Ninja Professional Plus Blender vs Ninja Fit Compact Blender: Which Should You Buy? (UK 2026)",
@@ -1738,6 +1746,14 @@
       "date": "2026-12-13",
       "product1": "KitchenAid Artisan 5-Quart Tilt-Head Stand Mixer",
       "product2": "Cuisinart Stand Mixer 12-Speed 5.5-Quart (SM-50BCNAS)"
+    },
+    {
+      "category": "air-fryers",
+      "file": "comparison-air-fryers.html",
+      "title": "Cosori TurboBlaze Air Fryer vs Ninja Flip Toaster Oven: Which Should You Buy? (UK 2026)",
+      "date": "2026-12-14",
+      "product1": "Cosori TurboBlaze Air Fryer",
+      "product2": "Ninja Flip Toaster Oven & Air Fryer"
     }
   ],
   "offers": [
