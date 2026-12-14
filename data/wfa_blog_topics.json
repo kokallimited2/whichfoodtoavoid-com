@@ -1,5 +1,5 @@
 {
-  "last_index": 9,
+  "last_index": 0,
   "posts": [
     {
       "slug": "hidden-sugar-uk-foods",
@@ -105,6 +105,11 @@
       "slug": "healthy-meal-prep-busy-weekdays-batch-cooking",
       "title": "Healthy Meal Prep for Busy Weekdays: A No-Stress Batch Cooking Plan",
       "date": "11 December 2026"
+    },
+    {
+      "slug": "foods-with-hidden-sugar",
+      "title": "Foods with Hidden Sugar: What American Labels Are Not Telling You",
+      "date": "14 December 2026"
     }
   ]
 }
