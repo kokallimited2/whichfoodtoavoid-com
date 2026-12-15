@@ -11,7 +11,7 @@
     "toasters",
     "stand-mixers"
   ],
-  "last_index": 0,
+  "last_index": 1,
   "categories": {
     "air-fryers": {
       "name": "Air Fryers",
@@ -423,6 +423,22 @@
         "asin": "B01FHOWYA2",
         "date_added": "05 December 2026",
         "url": "https://go.kokal.co/amz-7ed213ff"
+      },
+      {
+        "name": "Vitamix Propel 750",
+        "price": "449.95",
+        "rating": "4.6",
+        "asin": "B0C8PH9Z2H",
+        "date_added": "15 December 2026",
+        "url": "https://go.kokal.co/amz-ebb393fe"
+      },
+      {
+        "name": "nutribullet Blender Combo 1200W",
+        "price": "89.99",
+        "rating": "4.6",
+        "asin": "B0BRDJ28B7",
+        "date_added": "15 December 2026",
+        "url": "https://go.kokal.co/amz-1bad409b"
       }
     ],
     "knife-sets": [
@@ -1676,14 +1692,6 @@
   },
   "comparisons": [
     {
-      "category": "blenders",
-      "file": "comparison-blenders.html",
-      "title": "Ninja Professional Plus Blender vs Ninja Fit Compact Blender: Which Should You Buy? (UK 2026)",
-      "date": "2026-12-05",
-      "product1": "Ninja Professional Plus Blender, Auto-iQ, 1400W, 72oz Pitcher",
-      "product2": "Ninja Fit Compact Personal Blender, 700W, (2) 16oz Cups"
-    },
-    {
       "category": "knife-sets",
       "file": "comparison-knife-sets.html",
       "title": "Astercook 13-Piece vs Amazon Basics 12-Piece Kitchen Knife Set: Which Should You Buy? (UK 2026)",
@@ -1754,6 +1762,14 @@
       "date": "2026-12-14",
       "product1": "Cosori TurboBlaze Air Fryer",
       "product2": "Ninja Flip Toaster Oven & Air Fryer"
+    },
+    {
+      "category": "blenders",
+      "file": "comparison-blenders.html",
+      "title": "Vitamix Propel 750 vs nutribullet Blender Combo 1200W: Which Should You Buy? (UK 2026)",
+      "date": "2026-12-15",
+      "product1": "Vitamix Propel 750",
+      "product2": "nutribullet Blender Combo 1200W"
     }
   ],
   "offers": [
