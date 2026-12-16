@@ -87,36 +87,36 @@
   "products": {
     "air-fryers": [
       {
-        "name": "Chefman Air Fryer \u2013 4 QT Compact Airfryer for Quick & Easy Meals in Minutes, Features Hi-Fry Technology for Extra Crisp, T...",
-        "price": "$42.96",
-        "rating": "4.6",
-        "asin": "B0CNY1F31S",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-7356f589"
-      },
-      {
-        "name": "NEWBULIG Air Fryer, Compact Digital 3 Qt Airfryer with Nonstick Plate & Dishwasher Safe Basket, Quick Easy Meals, Features...",
-        "price": "$22.17",
-        "rating": "4.3",
-        "asin": "B0GMHTYT6C",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-5c16311a"
-      },
-      {
-        "name": "Chefman Air Fryer \u2013 6 QT Compact Airfryer for Quick & Easy Meals in Minutes, Features Hi-Fry Technology for Extra Crisp, T...",
-        "price": "$51.89",
-        "rating": "4.6",
-        "asin": "B0CNY1YVDD",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-8b5d7802"
-      },
-      {
         "name": "Cosori TurboBlaze Air Fryer, 9-in-1, 6 Qt, PFAS-Free Ceramic Coating | 90\u00b0\u2013450\u00b0F, 5 Level Fan Speeds, 9 in 1 Air Fry, Roas...",
         "price": "$74.17",
         "rating": "4.8",
         "asin": "B0C33CHG99",
         "date_added": "15 September 2026",
         "url": "https://go.kokal.co/amz-b55b402a"
+      },
+      {
+        "name": "Ninja Air Fryer Pro XL 6-in-1 with 6.5 QT Capacity",
+        "price": "109.99",
+        "rating": "4.8",
+        "asin": "B0CS3V8M9H",
+        "date_added": "21 October 2026",
+        "url": "https://go.kokal.co/amz-51a65b96"
+      },
+      {
+        "name": "COSORI TurboBlaze 9-in-1 Air Fryer 6 Qt",
+        "price": "109.99",
+        "rating": "4.8",
+        "asin": "B0DY1C8J81",
+        "date_added": "21 October 2026",
+        "url": "https://go.kokal.co/amz-b4e56cdb"
+      },
+      {
+        "name": "Ninja Air Fryer Pro 5 Qt",
+        "price": "129.99",
+        "rating": "4.7",
+        "asin": "B0CSZ7WBYW",
+        "date_added": "30 September 2026",
+        "url": "https://go.kokal.co/amz-deecacfd"
       },
       {
         "name": "Instant Pot Vortex Plus Mini 4 Qt 6-in-1 Air Fryer, Stainless Steel | Crisps, broils, roasts, dehydrates, bakes and reheat...",
@@ -127,20 +127,12 @@
         "url": "https://go.kokal.co/amz-fcc26bc7"
       },
       {
-        "name": "Chefman Air Fryer \u2013 6 QT Compact Airfryer for Quick & Easy Meals, Features Hi-Fry Technology for Extra Crisp, Easy-View Wi...",
-        "price": "$55.63",
+        "name": "Gourmia Air Fryer - 6 Qt Basket Capacity, 12 Cooking Presets, Black | Digital Display, Touch Controls, 90\u2013400\u00b0F Adjustable...",
+        "price": "$69.99",
         "rating": "4.6",
-        "asin": "B0D5FX6VRL",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-cb664c06"
-      },
-      {
-        "name": "Chefman Compact Air Fryer 3.5 QT - Slim Design Fits Small Kitchens, 4-in-1 Air Fry, Bake, Dehydrate, Frozen, 450\u00b0F Max Tem...",
-        "price": "$37.04",
-        "rating": "4.5",
-        "asin": "B0GSCCXMR8",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-c4e3e96d"
+        "asin": "B09MR49K1D",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-90fe61b3"
       },
       {
         "name": "Gourmia Air Fryer - 4 Qt Basket Capacity, 12 Cooking Presets, Black | Digital Display, Touch Controls, 90\u2013400\u00b0F Adjustable...",
@@ -151,12 +143,60 @@
         "url": "https://go.kokal.co/amz-841ad46e"
       },
       {
+        "name": "Chefman Air Fryer \u2013 4 QT Compact Airfryer for Quick & Easy Meals in Minutes, Features Hi-Fry Technology for Extra Crisp, T...",
+        "price": "$42.96",
+        "rating": "4.6",
+        "asin": "B0CNY1F31S",
+        "date_added": "15 September 2026",
+        "url": "https://go.kokal.co/amz-7356f589"
+      },
+      {
+        "name": "Chefman Air Fryer \u2013 6 QT Compact Airfryer for Quick & Easy Meals in Minutes, Features Hi-Fry Technology for Extra Crisp, T...",
+        "price": "$51.89",
+        "rating": "4.6",
+        "asin": "B0CNY1YVDD",
+        "date_added": "15 September 2026",
+        "url": "https://go.kokal.co/amz-8b5d7802"
+      },
+      {
+        "name": "Chefman Air Fryer \u2013 4 QT Compact Airfryer for Quick & Easy Meals, Features Hi-Fry Technology for Extra Crisp, Easy-View Wi...",
+        "price": "$42.83",
+        "rating": "4.6",
+        "asin": "B0D5FRXYMJ",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-8919ed00"
+      },
+      {
+        "name": "Chefman Air Fryer \u2013 6 QT Compact Airfryer for Quick & Easy Meals, Features Hi-Fry Technology for Extra Crisp, Easy-View Wi...",
+        "price": "$55.63",
+        "rating": "4.6",
+        "asin": "B0D5FX6VRL",
+        "date_added": "15 September 2026",
+        "url": "https://go.kokal.co/amz-cb664c06"
+      },
+      {
         "name": "COMFEE' Compact 2.1-Quart Mini Air Fryer for Small Kitchens, Black | Compact size, knob control, perfect for 1\u20132 servings,...",
         "price": "$28.67",
         "rating": "4.6",
         "asin": "B0D86FNKDK",
         "date_added": "15 September 2026",
         "url": "https://go.kokal.co/amz-36130180"
+      },
+      {
+        "name": "bella Fits-Anywhere\u2122 6qt Slim Air Fryer with Non-Toxic Coating, Plum",
+        "price": "$68.61",
+        "rating": "4.6",
+        "asin": "B0DPNH2JPS",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-b6dec7e4"
+      },
+      {
+        "name": "bella Fits-Anywhere\u2122 6qt Slim Air Fryer, Non-Toxic Coating, Oatmilk",
+        "price": "$49.37",
+        "rating": "4.6",
+        "asin": "B0DPNJKMPX",
+        "date_added": "15 September 2026",
+        "url": "https://go.kokal.co/amz-ff4e99ce"
       },
       {
         "name": "Instant Pot 4Qt VORTEX 6-in-1 Mini Air Fryer, Custom Program Options, Air Fry, Broil, Roast, Dehydrate, Bake, Reheat, Sea ...",
@@ -175,206 +215,78 @@
         "url": "https://go.kokal.co/amz-9594412a"
       },
       {
-        "name": "bella Fits-Anywhere\u2122 6qt Slim Air Fryer, Non-Toxic Coating, Oatmilk",
-        "price": "$49.37",
+        "name": "Sweetcrispy Air Fryer 6 Quarts with Window, 12-in-1 Square Airfryer Oven for Family, 400\u00b0F Rapid Air Crispy Technology, Ro...",
+        "price": "$39.95",
         "rating": "4.6",
-        "asin": "B0DPNJKMPX",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-ff4e99ce"
+        "asin": "B0H4LFMYZB",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-81d46835"
       },
       {
-        "name": "Cosori TurboBlaze Air Fryer 6 Qt",
-        "price": "99.99",
-        "rating": "4.8",
-        "asin": "B0C33CHG99",
-        "date_added": "30 September 2026",
-        "url": "https://go.kokal.co/amz-b55b402a"
+        "name": "bella Fits-anywhere\u2122 Slim 4qt Air Fryer, Non-Toxic Ceramic Coating, Oatmilk | 3.3 lb basket. Non-toxic ceramic coating for...",
+        "price": "$35.82",
+        "rating": "4.5",
+        "asin": "B0CYJDVT31",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-fa93e6ac"
       },
       {
-        "name": "Ninja Air Fryer Pro 5 Qt",
-        "price": "129.99",
-        "rating": "4.7",
-        "asin": "B0CSZ7WBYW",
-        "date_added": "30 September 2026",
-        "url": "https://go.kokal.co/amz-deecacfd"
+        "name": "bella Fits-anywhere\u2122 Slim 4qt Air Fryer, Non-Toxic Coating, Surf | 3.3 lb basket. Non-toxic ceramic coating for safe, heal...",
+        "price": "$38.94",
+        "rating": "4.5",
+        "asin": "B0CZPGFCKZ",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-80522528"
       },
       {
-        "name": "Ninja Air Fryer with Air Crisp",
-        "price": "129.99",
-        "rating": "4.7",
-        "asin": "B0CSZ7WBYW",
-        "date_added": "11 October 2026",
-        "url": "https://go.kokal.co/amz-deecacfd"
+        "name": "Cuisinart Air Fryer, 2.6-Quart Compact Basket Fryer with 3 Cooking Functions to Air Fry, Roast, and Bake, 3 Airfryer Prese...",
+        "price": "$44.47",
+        "rating": "4.5",
+        "asin": "B0D98WLVTB",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-f7c00eea"
       },
       {
-        "name": "Emeril Lagasse Extra Large French Door Air Fryer Toaster Oven Combo",
-        "price": "199.99",
-        "rating": "4.4",
-        "asin": "B09B7SB46R",
-        "date_added": "11 October 2026",
-        "url": "https://go.kokal.co/amz-9e45e92f"
+        "name": "CHEFMAN 2 Qt Mini Air Fryer \u2013 Digital Space-Saving Compact Air Fryer with Nonstick and Dishwasher Safe Basket, Quick & Eas...",
+        "price": "$42.44",
+        "rating": "4.5",
+        "asin": "B0DC11YH4J",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-a6a05c8a"
       },
       {
-        "name": "COSORI TurboBlaze 9-in-1 Air Fryer 6 Qt",
-        "price": "109.99",
-        "rating": "4.8",
-        "asin": "B0DY1C8J81",
-        "date_added": "21 October 2026",
-        "url": "https://go.kokal.co/amz-b4e56cdb"
+        "name": "Chefman Crispinator Air Fryer 6-in-1 with 8 Qt capacity, 450\u00b0F Max Temp with TurboFry Pro Technology for Fast and Even Res...",
+        "price": "$99.91",
+        "rating": "4.5",
+        "asin": "B0DZ9VFWYN",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-2a8b3521"
       },
       {
-        "name": "Ninja Air Fryer Pro XL 6-in-1 with 6.5 QT Capacity",
-        "price": "109.99",
-        "rating": "4.8",
-        "asin": "B0CS3V8M9H",
-        "date_added": "21 October 2026",
-        "url": "https://go.kokal.co/amz-51a65b96"
+        "name": "bella Fits-anywhere\u2122 Slim 4qt Air Fryer, 4qt Non-Toxic Coating, Seaglass",
+        "price": "$59.98",
+        "rating": "4.5",
+        "asin": "B0FJH9LMZR",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-34214c36"
       },
       {
-        "name": "Chefman 4 Qt Compact Air Fryer",
-        "price": "49.99",
-        "rating": "4.6",
-        "asin": "B0CNY1F31S",
-        "date_added": "04 December 2026",
-        "url": "https://go.kokal.co/amz-cb01116e"
-      },
-      {
-        "name": "Cosori TurboBlaze 6 Qt Air Fryer",
-        "price": "89.99",
-        "rating": "4.8",
-        "asin": "B0C33CHG99",
-        "date_added": "04 December 2026",
-        "url": "https://go.kokal.co/amz-c3dd1d63"
-      },
-      {
-        "name": "Cosori TurboBlaze Air Fryer",
-        "price": "89.99",
-        "rating": "4.8",
-        "asin": "B0C33CHG99",
-        "date_added": "14 December 2026",
-        "url": "https://go.kokal.co/amz-c3dd1d63"
-      },
-      {
-        "name": "Ninja Flip Toaster Oven & Air Fryer",
-        "price": "248.29",
-        "rating": "4.3",
-        "asin": "B0D1CXL52G",
-        "date_added": "14 December 2026",
-        "url": "https://go.kokal.co/amz-b3e384d8"
+        "name": "Chefman Air Fryer 9 Qt | TurboFry 7-in-1 High-Powered 450\u00b0F Cooking for Crispier and Even Results | XL Basket with Viewing...",
+        "price": "$59.83",
+        "rating": "4.5",
+        "asin": "B0FZF445YL",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-db7ddc86"
       }
     ],
     "blenders": [
       {
-        "name": "magic bullet Blender, Small, Black, 11 Piece Set",
-        "price": "$25.21",
-        "rating": "4.4",
-        "asin": "B0BPDG1331",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-25595c85"
-      },
-      {
-        "name": "Colarlemo 1200W Smoothie Blender, Personal Kitchen Blender, Ice Crushing | 25000 RPM, Dishwasher Safe, 12Pcs, 6-Leaf Blad...",
-        "price": "$37.08",
-        "rating": "4.2",
-        "asin": "B0DNHR8T8G",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-17d36cb2"
-      },
-      {
-        "name": "Consciot 11-Piece Blender for Kitchen and Personal Size, 900 Peak Watts | Blend Shakes & Smoothies, Frozen Drinks, Baby Fo...",
-        "price": "$24.46",
-        "rating": "4.4",
-        "asin": "B0DDC6DNFF",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-727dc5f9"
-      },
-      {
-        "name": "KOIOS Smoothie Blender Kitchen, 900W Personal Blenders with 3 To-Go Cups | (2) 23oz & 16oz Cups, Blend Smoothies Shakes Ju...",
-        "price": "$37.08",
-        "rating": "4.3",
-        "asin": "B0CDW6J1W8",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-9c4c4998"
-      },
-      {
-        "name": "Mueller Smoothie Blender for Smoothies - Personal Blender for Shakes, Frozen Drinks, Baby Food & More, 15oz Travel Cup and...",
-        "price": "$16.22",
-        "rating": "4.0",
-        "asin": "B0DJH9T8ZZ",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-963e0116"
-      },
-      {
-        "name": "magic bullet Blender Set, 7-Piece Set, 250W Blender and Food Processor, 2 Blending Cups, Cross Blade, Compact Design, Smoo...",
-        "price": "$25.95",
-        "rating": "4.2",
-        "asin": "B0D1SJ7PMK",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-ad5eb2e8"
-      },
-      {
-        "name": "magic bullet Portable Blender MBPB50100 Silver",
-        "price": "$23.90",
-        "rating": "4.0",
-        "asin": "B0CFSD8DHF",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-5f20de71"
-      },
-      {
-        "name": "bella Rocket Blender 6-Piece Set with Stacking Cups, Oatmilk",
-        "price": "$22.25",
-        "rating": "4.1",
-        "asin": "B0CYJ6JZ9T",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-010a6ba2"
-      },
-      {
-        "name": "Smoothie Blender Grinder Combo, Countertop Blender Smoothies and Shakes | 16-in-1 Single Serve Smoothie Maker with 2x To-G...",
-        "price": "$37.08",
-        "rating": "4.4",
-        "asin": "B0HCNRZGS2",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-92faffae"
-      },
-      {
-        "name": "KOIOS Smoothie Blender Kitchen, 900W Personal Blender with 3 To-Go Cups | (2) 23oz & 16oz Cups, Blend Smoothies Shakes Jui...",
-        "price": "$22.25",
-        "rating": "4.3",
-        "asin": "B0FH1Q9GBF",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-f0195749"
-      },
-      {
-        "name": "magic bullet Combo Blender, 600W, 48oz Pitcher, 16oz Cup with To-Go Lid, Easy Cleaning, Cross Blade, for Smoothies, Sauce...",
-        "price": "$33.37",
-        "rating": "4.3",
-        "asin": "B0D3Y7T31M",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-3452502c"
-      },
-      {
-        "name": "Hamilton Beach Portable Blender for Smoothies With 14 oz. Travel Jar | BPA Free Jar & Lid | Durable Stainless Steel Blades...",
-        "price": "$18.51",
-        "rating": "4.3",
-        "asin": "B0CN3PZX5W",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-e7137886"
-      },
-      {
-        "name": "Vitamix Ascent X4 Blender",
-        "price": "699.95",
-        "rating": "4.6",
-        "asin": "B0D9ZVZWKX",
-        "date_added": "01 October 2026",
-        "url": "https://go.kokal.co/amz-9099a66f"
-      },
-      {
-        "name": "Ninja Mega Kitchen System 1500W",
-        "price": "179.99",
-        "rating": "4.5",
-        "asin": "B079ZBGQCG",
-        "date_added": "01 October 2026",
-        "url": "https://go.kokal.co/amz-75b09918"
+        "name": "Ninja Professional Blender",
+        "price": "102.99",
+        "rating": "4.7",
+        "asin": "B01L6UJRC4",
+        "date_added": "12 October 2026",
+        "url": "https://go.kokal.co/amz-f775facc"
       },
       {
         "name": "Ninja Professional Plus Blender",
@@ -385,12 +297,12 @@
         "url": "https://go.kokal.co/amz-39ae88d6"
       },
       {
-        "name": "Ninja Professional Blender",
-        "price": "102.99",
+        "name": "Ninja Foodi Personal Blender and Smoothie Maker, 1200PW, SS101 | smartTORQUE motor, Smooth nutrient extractor, (2) 24-oz c...",
+        "price": "$77.89",
         "rating": "4.7",
-        "asin": "B01L6UJRC4",
-        "date_added": "12 October 2026",
-        "url": "https://go.kokal.co/amz-f775facc"
+        "asin": "B08C1DJNR2",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-054194b6"
       },
       {
         "name": "Ninja Fit Compact Personal Blender QB3001SS",
@@ -409,20 +321,28 @@
         "url": "https://go.kokal.co/amz-b8ed9b90"
       },
       {
-        "name": "Ninja Professional Plus Blender, Auto-iQ, 1400W, 72oz Pitcher",
-        "price": "79.99",
+        "name": "Ninja Nutri-Blender Pro with Auto iQ, 1100PW, (2) 24oz Cups, BN401 | 1100-peak-watt motor + 2 Auto-iQ programs for smoothi...",
+        "price": "$58.41",
         "rating": "4.6",
-        "asin": "B0855B5Z6F",
-        "date_added": "05 December 2026",
-        "url": "https://go.kokal.co/amz-39ae88d6"
+        "asin": "B08QXJ31WR",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-235cbc9b"
       },
       {
-        "name": "Ninja Fit Compact Personal Blender, 700W, (2) 16oz Cups",
-        "price": "49.99",
-        "rating": "4.7",
-        "asin": "B01FHOWYA2",
-        "date_added": "05 December 2026",
-        "url": "https://go.kokal.co/amz-7ed213ff"
+        "name": "Ninja Nutri-Plus Personal Blender, 900PW, (3) 20oz Cups, Silver, BN301 | 900-peak-watt push-to-blend motor for smoothies &...",
+        "price": "$69.97",
+        "rating": "4.6",
+        "asin": "B08QZWDLP4",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-3f537397"
+      },
+      {
+        "name": "nutribullet Blender Combo 1200W",
+        "price": "89.99",
+        "rating": "4.6",
+        "asin": "B0BRDJ28B7",
+        "date_added": "15 December 2026",
+        "url": "https://go.kokal.co/amz-1bad409b"
       },
       {
         "name": "Vitamix Propel 750",
@@ -433,23 +353,127 @@
         "url": "https://go.kokal.co/amz-ebb393fe"
       },
       {
-        "name": "nutribullet Blender Combo 1200W",
-        "price": "89.99",
+        "name": "Vitamix Ascent X4 Blender",
+        "price": "699.95",
         "rating": "4.6",
-        "asin": "B0BRDJ28B7",
-        "date_added": "15 December 2026",
-        "url": "https://go.kokal.co/amz-1bad409b"
+        "asin": "B0D9ZVZWKX",
+        "date_added": "01 October 2026",
+        "url": "https://go.kokal.co/amz-9099a66f"
+      },
+      {
+        "name": "Ninja BlendBOSS Personal Blender, 26oz Tumbler, 1200PW, Pink, DB351PK1BRN | 1200-peak-watt BlendBOSS crushes ice to snow. ...",
+        "price": "$77.88",
+        "rating": "4.6",
+        "asin": "B0GN3B6B51",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-da1b881d"
+      },
+      {
+        "name": "Ninja Nutri-Plus Personal Blender, 900PW, (3) 20oz Cups, Blue, BN301BLBRN | 900-peak-watt push-to-blend motor, smoothies a...",
+        "price": "$50.62",
+        "rating": "4.6",
+        "asin": "B0HC753Q29",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-3ef7bf5e"
+      },
+      {
+        "name": "Ninja Nutri-Plus Personal Blender, 900PW, (3) 20oz Cups, Pink, BN301PKBRN | 900-peak-watt push-to-blend motor, smoothies a...",
+        "price": "$50.62",
+        "rating": "4.6",
+        "asin": "B0HC7BQSH2",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-8a31ec26"
+      },
+      {
+        "name": "Ninja Mega Kitchen System 1500W",
+        "price": "179.99",
+        "rating": "4.5",
+        "asin": "B079ZBGQCG",
+        "date_added": "01 October 2026",
+        "url": "https://go.kokal.co/amz-75b09918"
+      },
+      {
+        "name": "nutribullet Pro+ Personal Blender 1200W \u2013 Pulse Function, Auto Shut-Off, Nutrient Extractor for Smoothies, Shakes & Salsas...",
+        "price": "$119.99",
+        "rating": "4.5",
+        "asin": "B0BS76NRG3",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-053da5cb"
+      },
+      {
+        "name": "Sangcon 1000W Powerful Personal Smoothies Blender Frozen Fruit Ice Crushing | 3 To-Go Cups (37/32/22 oz) BPA-Free, 6-Leaf ...",
+        "price": "$33.60",
+        "rating": "4.5",
+        "asin": "B0D62BG33C",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-d7c5b795"
+      },
+      {
+        "name": "nutribullet Pro Personal Blender, Shakes, Smoothies, Food Prep, and Frozen Blending, 32 Ounce Cup, 24 Ounce Cup, Flip-top ...",
+        "price": "$85.00",
+        "rating": "4.5",
+        "asin": "B0FJF3P5GV",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-1b5bb0af"
+      },
+      {
+        "name": "nutribullet Pro Personal Blender, Shakes, Smoothies, Food Prep, and Frozen Blending, 32 Ounce Cup, 24 Ounce Cup, Flip-top ...",
+        "price": "$80.66",
+        "rating": "4.5",
+        "asin": "B0FRH7FG25",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-c4b4814a"
+      },
+      {
+        "name": "nutribullet\u00ae Turbo Tumbler Edition, Personal Blender, Dune Beige, NB30400DB | 1000 Watt Blender with 24 ounce tumbler cup ...",
+        "price": "$54.52",
+        "rating": "4.5",
+        "asin": "B0H8579ZH9",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-2c9aeee4"
+      },
+      {
+        "name": "nutribullet Personal Blender, 700W, 21 oz Tumbler Cup, 18 oz Cup, NB30150 | 700-watt base blends smoothies, shakes & froze...",
+        "price": "$42.83",
+        "rating": "4.5",
+        "asin": "B0HGHYL46H",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-2c7c2fd5"
+      },
+      {
+        "name": "magic bullet\u00ae Personal Blender, 18 oz Cup, 250 Watt, Silver, MBR-1101 | 250-watt base blends smoothies, shakes & frozen dr...",
+        "price": "$31.08",
+        "rating": "4.4",
+        "asin": "B012T634SM",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-5b4ccf87"
+      },
+      {
+        "name": "magic bullet Blender, Small, Black, 11 Piece Set",
+        "price": "$25.21",
+        "rating": "4.4",
+        "asin": "B0BPDG1331",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-c67d68c2"
+      },
+      {
+        "name": "Consciot 11-Piece Blender for Kitchen and Personal Size, 900 Peak Watts | Blend Shakes & Smoothies, Frozen Drinks, Baby Fo...",
+        "price": "$24.46",
+        "rating": "4.4",
+        "asin": "B0DDC6DNFF",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-cd095e39"
+      },
+      {
+        "name": "Hamilton Beach Portable Blender for Smoothies With 2 Blend & Go Jars | 2 14 oz. Personal Blender Jars and Lids | Powerful ...",
+        "price": "$19.86",
+        "rating": "4.4",
+        "asin": "B0GQVH7LWD",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-d0c54dc0"
       }
     ],
     "knife-sets": [
-      {
-        "name": "CADABY 19 PCS Black Kitchen Cooking Utensils Set Kitchen Tools Set | 6 Stainless Steel Knives, 11 Silicone Utensils with 1...",
-        "price": "$26.70",
-        "rating": "4.4",
-        "asin": "B0DGG8R1T6",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-3582aae0"
-      },
       {
         "name": "Stainless Steel Knife Block without Knives, Knife Storage with 9 Slot, Universal Knife Holder with Removable Drip Tray, Bu...",
         "price": "$20.02",
@@ -459,44 +483,12 @@
         "url": "https://go.kokal.co/amz-4846f04c"
       },
       {
-        "name": "CADABY 19PCS Green Kitchen Cooking Utensils Set Kitchen Tools Set | 6 Stainless Steel Knives, 11 Silicone Utensils with 1 ...",
-        "price": "$27.44",
-        "rating": "4.4",
-        "asin": "B0FVS2XPHP",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-d2275c5d"
-      },
-      {
-        "name": "KitchenCraft 3-Piece Kitchen Scissors Set and Storage Block",
-        "price": "$25.49",
-        "rating": "4.5",
-        "asin": "B000YJER92",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-d4572397"
-      },
-      {
-        "name": "RedCall Kitchen Knife Holder,Stainless Steel Universal Knife Block Without Knives for Countertop,Modern Knife Utensil Hold...",
-        "price": "$22.22",
-        "rating": "4.6",
-        "asin": "B08VJ9W4Y3",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-b5ec2101"
-      },
-      {
-        "name": "CADABY 19 PCS Pink Kitchen Cooking Utensils Set Kitchen Tools Set | 6 Stainless Steel Knives, 11 Silicone Utensils with 1 ...",
-        "price": "$25.95",
-        "rating": "4.4",
-        "asin": "B0DGG91756",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-f9cf2e50"
-      },
-      {
-        "name": "CADABY 19PCS White Kitchen Cooking Utensils Set Kitchen Tools Set | 6 Stainless Steel Knives, 11 Silicone Utensils with 1 ...",
-        "price": "$27.44",
-        "rating": "4.4",
-        "asin": "B0DGG94JVV",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-1977e94b"
+        "name": "Hampton Forge 897546 Keen 5-Piece Acacia Bristle Block Cutlery Set by Tomodachi",
+        "price": "$50.78",
+        "rating": "4.9",
+        "asin": "B0DLKDH43D",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-e08f5bc8"
       },
       {
         "name": "Pailexin Magnetic Knife Block Without Knives\u2014Black, Stainless Steel, 12\" | Double-Sided Magnetic Knife Holder Stand with S...",
@@ -507,36 +499,28 @@
         "url": "https://go.kokal.co/amz-aeac7b91"
       },
       {
-        "name": "Universal Knife Block Without Knives,Modern Knife Holder for Kitchen Counter,Stainless Steel Knife Organizer with Scissors...",
-        "price": "$13.31",
-        "rating": "4.2",
-        "asin": "B08Y16HRH7",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-6007abed"
-      },
-      {
-        "name": "Laguiole Jean Dubost 5/17572 Steak Knives, Pack of 6, Stainless Steel",
-        "price": "$36.07",
-        "rating": "4.2",
-        "asin": "B002ZRPWVS",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-cef60e28"
-      },
-      {
-        "name": "Dmore magnetic knife block without knives, 360\u00b0 rotatable black magnet knife holder stand made of stainless steel, Extra L...",
-        "price": "$28.18",
+        "name": "Gerlach Deco Black Knife Set Beech Wooden Block Knife Sharpener for Kitchen 5 Kinds of Knives Durable Hard Stainless Steel...",
+        "price": "$86.16",
         "rating": "4.8",
-        "asin": "B0FPCQJGGD",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-fd2c569c"
+        "asin": "B09S3LJW6Z",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-1c7d9208"
       },
       {
-        "name": "Jean Dubost Laguiole 6-Piece Steak Knife Set, Mineral Handles - 1.2 mm Blades - Rust-Resistant Stainless Steel - Includes ...",
-        "price": "$32.08",
-        "rating": "4.1",
-        "asin": "B002ZRPWX6",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-b8959077"
+        "name": "Astercook Knife Set for Kitchen with Block and Sharpener 15pcs German",
+        "price": "39.88",
+        "rating": "4.8",
+        "asin": "B0C1YBPJ43",
+        "date_added": "23 October 2026",
+        "url": "https://go.kokal.co/amz-3a56a5ab"
+      },
+      {
+        "name": "Cutluxe Kitchen Knife Set, 5-Piece Artisan Series",
+        "price": "79.99",
+        "rating": "4.8",
+        "asin": "B0CB6L31LZ",
+        "date_added": "16 September 2026",
+        "url": "https://go.kokal.co/amz-4b1edd67"
       },
       {
         "name": "Astercook Knife Set, 13 Pieces",
@@ -547,12 +531,12 @@
         "url": "https://go.kokal.co/amz-2ee6498a"
       },
       {
-        "name": "Cutluxe Kitchen Knife Set, 5-Piece Artisan Series",
-        "price": "79.99",
+        "name": "Dmore magnetic knife block without knives, 360\u00b0 rotatable black magnet knife holder stand made of stainless steel, Extra L...",
+        "price": "$28.18",
         "rating": "4.8",
-        "asin": "B0CB6L31LZ",
-        "date_added": "16 September 2026",
-        "url": "https://go.kokal.co/amz-4b1edd67"
+        "asin": "B0FPCQJGGD",
+        "date_added": "15 September 2026",
+        "url": "https://go.kokal.co/amz-fd2c569c"
       },
       {
         "name": "Astercook 15-Piece German Steel Kitchen Knife Set with Built-in Sharpener",
@@ -571,12 +555,20 @@
         "url": "https://go.kokal.co/amz-85f66db8"
       },
       {
-        "name": "Astercook Knife Set for Kitchen with Block and Sharpener 15pcs German",
-        "price": "39.88",
-        "rating": "4.8",
-        "asin": "B0C1YBPJ43",
-        "date_added": "23 October 2026",
-        "url": "https://go.kokal.co/amz-3a56a5ab"
+        "name": "RAXCO Kitchen Utensils,18-Piece Cooking Utensils and Kitchen Knife Set,Gray | Food-grade Silicone Heat-safe to 410\u00b0F, Deta...",
+        "price": "$31.15",
+        "rating": "4.7",
+        "asin": "B092M1NCGT",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-7356cb7b"
+      },
+      {
+        "name": "Jamie Oliver by Tefal 5-Piece Kitchen Knife Set, German Stainless Steel, Ice-Hardened Blades, Comfortable Grip \u2013 K267S556",
+        "price": "$89.68",
+        "rating": "4.7",
+        "asin": "B09W34H4HQ",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-6d8a674b"
       },
       {
         "name": "Astercook Knife Set, 6-Piece Kitchen Knife Set with Block",
@@ -587,20 +579,52 @@
         "url": "https://go.kokal.co/amz-75958e5c"
       },
       {
-        "name": "Astercook 13-Piece Kitchen Knife Set",
-        "price": "17.97",
-        "rating": "4.8",
-        "asin": "B0D9B96TBX",
-        "date_added": "06 December 2026",
-        "url": "https://go.kokal.co/amz-c41028e2"
+        "name": "Cuisinart 15-Piece Triple Rivet Forged Knife Set with Block",
+        "price": "77.97",
+        "rating": "4.6",
+        "asin": "B01ALYD1WI",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-5f2fd419"
       },
       {
-        "name": "Amazon Basics 12-Piece Colored Kitchen Knife Set",
-        "price": "20.79",
-        "rating": "4.7",
-        "asin": "B01B3GARVG",
-        "date_added": "06 December 2026",
-        "url": "https://go.kokal.co/amz-85f66db8"
+        "name": "RedCall Kitchen Knife Holder,Stainless Steel Universal Knife Block Without Knives for Countertop,Modern Knife Utensil Hold...",
+        "price": "$22.22",
+        "rating": "4.6",
+        "asin": "B08VJ9W4Y3",
+        "date_added": "15 September 2026",
+        "url": "https://go.kokal.co/amz-b5ec2101"
+      },
+      {
+        "name": "MAD SHARK 11Pcs Kitchen Knife Block Set with Drawer Organizer and Sharpener | Multi\u2011element Composite Stainless Steel Blad...",
+        "price": "$79.99",
+        "rating": "4.6",
+        "asin": "B0G25CLNYX",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-a014226d"
+      },
+      {
+        "name": "MAD SHARK 8Pcs In-Drawer Kitchen Knife Block Set with Storage Box | Multi\u2011element Composite Stainless Steel Blades, Suprem...",
+        "price": "$46.73",
+        "rating": "4.6",
+        "asin": "B0GQLFTZLD",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-fc9bd3eb"
+      },
+      {
+        "name": "KitchenCraft 3-Piece Kitchen Scissors Set and Storage Block",
+        "price": "$25.49",
+        "rating": "4.5",
+        "asin": "B000YJER92",
+        "date_added": "15 September 2026",
+        "url": "https://go.kokal.co/amz-d4572397"
+      },
+      {
+        "name": "Arcos 6 Piece Kitchen Knife Set with Block. 5 Chef Knives and 1 Scissors of Stainless Steel and Ergonomic Polypropylene Ha...",
+        "price": "$63.05",
+        "rating": "4.5",
+        "asin": "B005LR72SK",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-33590829"
       },
       {
         "name": "Henckels 14-Piece Statement Self-Sharpening Knife Block Set",
@@ -611,118 +635,46 @@
         "url": "https://go.kokal.co/amz-a93b7d5b"
       },
       {
-        "name": "Cuisinart 15-Piece Triple Rivet Forged Knife Set with Block",
-        "price": "77.97",
-        "rating": "4.6",
-        "asin": "B01ALYD1WI",
-        "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-5f2fd419"
+        "name": "CADABY 19 PCS Black Kitchen Cooking Utensils Set Kitchen Tools Set | 6 Stainless Steel Knives, 11 Silicone Utensils with 1...",
+        "price": "$26.70",
+        "rating": "4.4",
+        "asin": "B0DGG8R1T6",
+        "date_added": "15 September 2026",
+        "url": "https://go.kokal.co/amz-3582aae0"
+      },
+      {
+        "name": "CADABY 19 PCS Pink Kitchen Cooking Utensils Set Kitchen Tools Set | 6 Stainless Steel Knives, 11 Silicone Utensils with 1 ...",
+        "price": "$25.95",
+        "rating": "4.4",
+        "asin": "B0DGG91756",
+        "date_added": "15 September 2026",
+        "url": "https://go.kokal.co/amz-f9cf2e50"
+      },
+      {
+        "name": "CADABY 19PCS White Kitchen Cooking Utensils Set Kitchen Tools Set | 6 Stainless Steel Knives, 11 Silicone Utensils with 1 ...",
+        "price": "$27.44",
+        "rating": "4.4",
+        "asin": "B0DGG94JVV",
+        "date_added": "15 September 2026",
+        "url": "https://go.kokal.co/amz-1977e94b"
+      },
+      {
+        "name": "CADABY 19PCS Green Kitchen Cooking Utensils Set Kitchen Tools Set | 6 Stainless Steel Knives, 11 Silicone Utensils with 1 ...",
+        "price": "$27.44",
+        "rating": "4.4",
+        "asin": "B0FVS2XPHP",
+        "date_added": "15 September 2026",
+        "url": "https://go.kokal.co/amz-d2275c5d"
       }
     ],
     "slow-cookers": [
       {
-        "name": "Crock-Pot 8-Quart Manual Slow Cooker, XL Family Size Serves 10+ People, Removable Stoneware with Warming Setting, Dishwash...",
-        "price": "$37.00",
-        "rating": "4.6",
-        "asin": "B071777G81",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-d00adad7"
-      },
-      {
-        "name": "bella SAVOR 6qt Programmable Non-Toxic Slow Cooker, Surf",
-        "price": "$29.66",
-        "rating": "4.4",
-        "asin": "B0CZPHNLVT",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-1d67953d"
-      },
-      {
-        "name": "Crock-Pot 7-Quart Manual Slow Cooker, Family Size Serves 8+ People & Fits 6-lb Roast, Removable Stoneware with Warming Set...",
-        "price": "$37.08",
-        "rating": "4.6",
-        "asin": "B07B8P9JBQ",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-0232d919"
-      },
-      {
-        "name": "bella SAVOR 6qt Programmable Non-Toxic Slow Cooker, Oatmilk",
-        "price": "$29.66",
-        "rating": "4.4",
-        "asin": "B0CYJ7Z2Z1",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-6ca4aeac"
-      },
-      {
-        "name": "Original Power Cord Compatible with Crock-Pot Express 6 Quart Crock-Pot Express Crock Multicooker SCCPPC600-V1 Pressure Co...",
-        "price": "$9.64",
-        "rating": "4.7",
-        "asin": "B0D2GYJ6DL",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-6fc3ea27"
-      },
-      {
-        "name": "West Bend Slow Cooker 4-Quart Manual Crockery Style with Dishwasher Safe Oval Ceramic Crockpot and Glass Lid Two Temperatu...",
-        "price": "$22.06",
-        "rating": "4.6",
-        "asin": "B0DGRQHX31",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-d5b42f15"
-      },
-      {
-        "name": "Chefman Slow Cooker 7 Quart, Large Family Size Programmable Digital Slow Cooker with 24-Hour Timer, Low, High & Warm Setti...",
-        "price": "$37.08",
-        "rating": "4.4",
-        "asin": "B0H3MDCK4B",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-4944cacc"
-      },
-      {
-        "name": "LJHYSD Replacement Float Valve Seal for Crock-Pot,Pressure Cooker Model SCCPPC600-V1 and SCCPPC800-V1-2 Pack,Instapot acce...",
-        "price": "$4.95",
-        "rating": "4.4",
-        "asin": "B0CLZG98B7",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-82b36c86"
-      },
-      {
-        "name": "bella SAVOR 6qt Programmable Non-Toxic Slow Cooker, Plum",
-        "price": "$37.07",
-        "rating": "4.4",
-        "asin": "B0CZPGFT3M",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-0121f3d8"
-      },
-      {
-        "name": "Chefman Slow Cooker 7 Quart, Large Family Size Slow Cooker with Low, High & Warm Settings, Removable Ceramic Crock, Temper...",
-        "price": "$29.66",
-        "rating": "4.5",
-        "asin": "B0H3MGRBWT",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-08039299"
-      },
-      {
-        "name": "bella SAVOR 6qt Programmable Non-Toxic, Slow Cooker, Blossom",
-        "price": "$37.07",
-        "rating": "4.4",
-        "asin": "B0CZPDW2GY",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-934969e7"
-      },
-      {
-        "name": "Crock-Pot Design Series 4.5 Quart Manual Slow Cooker, Purple Potato",
-        "price": "$22.25",
-        "rating": "4.6",
-        "asin": "B0GYSYSDJ9",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-821cabb9"
-      },
-      {
-        "name": "Instant Pot Duo Plus 9-in-1 Multicooker",
-        "price": "139.99",
-        "rating": "4.6",
-        "asin": "B01NBKTPTS",
-        "date_added": "17 September 2026",
-        "url": "https://go.kokal.co/amz-6dc30564"
+        "name": "COSORI Electric Pressure Cooker 6 Quart 9-in-1",
+        "price": "80.94",
+        "rating": "4.8",
+        "asin": "B0BFX95J5P",
+        "date_added": "24 October 2026",
+        "url": "https://go.kokal.co/amz-4e626ba6"
       },
       {
         "name": "Instant Pot Duo 7-in-1 Electric Pressure Cooker",
@@ -733,20 +685,12 @@
         "url": "https://go.kokal.co/amz-fa05bdf9"
       },
       {
-        "name": "Bella SAVOR 6-Quart Programmable Slow Cooker",
-        "price": "39.99",
-        "rating": "4.5",
-        "asin": "B0CYJ7Z2Z1",
-        "date_added": "14 October 2026",
-        "url": "https://go.kokal.co/amz-6ca4aeac"
-      },
-      {
-        "name": "Instant Pot Ultra 10-in-1 Electric Pressure Cooker, 6 Quart",
-        "price": "139.99",
-        "rating": "4.6",
-        "asin": "B06Y1MP2PY",
-        "date_added": "14 October 2026",
-        "url": "https://go.kokal.co/amz-8b556341"
+        "name": "Instant Pot Duo 7-in-1 Mini Electric Pressure Cooker, Slow Rice Cooker, Steamer, Saut\u00e9, Yogurt Maker, Warmer & Sterilizer,...",
+        "price": "$66.75",
+        "rating": "4.7",
+        "asin": "B06Y1YD5W7",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-70740e50"
       },
       {
         "name": "Instant Pot Duo 7-in-1 Electric Pressure Cooker 6 Quart",
@@ -757,103 +701,167 @@
         "url": "https://go.kokal.co/amz-5c8c5a68"
       },
       {
-        "name": "COSORI Electric Pressure Cooker 6 Quart 9-in-1",
-        "price": "80.94",
-        "rating": "4.8",
-        "asin": "B0BFX95J5P",
-        "date_added": "24 October 2026",
-        "url": "https://go.kokal.co/amz-4e626ba6"
-      },
-      {
-        "name": "Instant Pot Duo Plus 9-in-1 Electric Pressure Cooker",
-        "price": "59.99",
+        "name": "Original Power Cord Compatible with Crock-Pot Express 6 Quart Crock-Pot Express Crock Multicooker SCCPPC600-V1 Pressure Co...",
+        "price": "$9.64",
         "rating": "4.7",
-        "asin": "B01NBKTPTS",
-        "date_added": "07 December 2026",
-        "url": "https://go.kokal.co/amz-50d80284"
+        "asin": "B0D2GYJ6DL",
+        "date_added": "15 September 2026",
+        "url": "https://go.kokal.co/amz-6fc3ea27"
       },
       {
-        "name": "Cosori Pressure Cooker 6QT 9-in-1 Electric Multi Cooker",
-        "price": "80.97",
-        "rating": "4.8",
-        "asin": "B0BFX95J5P",
-        "date_added": "07 December 2026",
-        "url": "https://go.kokal.co/amz-d777b1bf"
+        "name": "Crock-Pot 6 Quart Cook & Carry Programmable Slow Cooker with Digital Timer Stainless Steel (CPSCVC60LL-S) pack of 1",
+        "price": "$89.49",
+        "rating": "4.6",
+        "asin": "B004P2NG0K",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-a521cbce"
+      },
+      {
+        "name": "Presto 02141 6-Quart Electric Pressure Cooker",
+        "price": "$85.33",
+        "rating": "4.6",
+        "asin": "B01LZZ4WOK",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-c501e8f5"
+      },
+      {
+        "name": "Instant Pot Duo Plus 9-in-1 Multicooker",
+        "price": "139.99",
+        "rating": "4.6",
+        "asin": "B01NBKTPTS",
+        "date_added": "17 September 2026",
+        "url": "https://go.kokal.co/amz-6dc30564"
+      },
+      {
+        "name": "Instant Pot Ultra 10-in-1 Electric Pressure Cooker, 6 Quart",
+        "price": "139.99",
+        "rating": "4.6",
+        "asin": "B06Y1MP2PY",
+        "date_added": "14 October 2026",
+        "url": "https://go.kokal.co/amz-8b556341"
+      },
+      {
+        "name": "Crock-Pot 8-Quart Manual Slow Cooker, XL Family Size Serves 10+ People, Removable Stoneware with Warming Setting, Dishwash...",
+        "price": "$37.00",
+        "rating": "4.6",
+        "asin": "B071777G81",
+        "date_added": "15 September 2026",
+        "url": "https://go.kokal.co/amz-d00adad7"
+      },
+      {
+        "name": "Crock-Pot 10 Quart Manual Slow Cooker, Stainless Steel | Extra Large Capacity, Simple Operation, Big Batch Cooking, Soups ...",
+        "price": "$46.73",
+        "rating": "4.6",
+        "asin": "B07254T1ZS",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-525f22c2"
+      },
+      {
+        "name": "Crock-Pot 7-Quart Manual Slow Cooker, Family Size Serves 8+ People & Fits 6-lb Roast, Removable Stoneware with Warming Set...",
+        "price": "$37.08",
+        "rating": "4.6",
+        "asin": "B07B8P9JBQ",
+        "date_added": "15 September 2026",
+        "url": "https://go.kokal.co/amz-0232d919"
+      },
+      {
+        "name": "Instant Pot Rio 6 Qt 7-in-1 Electric Pressure Cooker, Black | Slow cooks, makes rice, steams, saut\u00e9s, makes yogurt and kee...",
+        "price": "$58.41",
+        "rating": "4.6",
+        "asin": "B0B4PQDFCL",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-d0a18361"
+      },
+      {
+        "name": "West Bend Slow Cooker 4-Quart Manual Crockery Style with Dishwasher Safe Oval Ceramic Crockpot and Glass Lid Two Temperatu...",
+        "price": "$22.06",
+        "rating": "4.6",
+        "asin": "B0DGRQHX31",
+        "date_added": "15 September 2026",
+        "url": "https://go.kokal.co/amz-d5b42f15"
+      },
+      {
+        "name": "COMFEE' 12-in-1 Electric Pressure Cooker, 6 Quarts, Nonstick Pot | 6QT, 12 menus, 9 cookers in one, 24H timer, Ceramic inn...",
+        "price": "$52.33",
+        "rating": "4.6",
+        "asin": "B0DJFJFSZ5",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-afb27523"
+      },
+      {
+        "name": "Crock-Pot\u00ae Design Series 7-Quart Programmable Slow Cooker, Morning Haze Blue",
+        "price": "$59.95",
+        "rating": "4.6",
+        "asin": "B0FMPHRGPC",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-302eaa0b"
+      },
+      {
+        "name": "COMFEE\u2019 7-in-1 Small Electric Pressure Cooker, Slow Cooker, Steamer, Saut\u00e9, Sous Vide, Warmer, Multi Cooker with Natural C...",
+        "price": "$53.96",
+        "rating": "4.6",
+        "asin": "B0FNC3PYK5",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-7e1cd014"
+      },
+      {
+        "name": "Midea 10-in-1 Electric Pressure Cooker, 6 Quarts, Stainless Steel Pot | 16 presets functions, stainless steel inner pot, s...",
+        "price": "$77.89",
+        "rating": "4.6",
+        "asin": "B0G1LWCY8Q",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-d16640b1"
+      },
+      {
+        "name": "BLACK+DECKER 7QT Digital Multicooker, 7-in-1 | 7-in-1 multicooker with ceramic nonstick pot, sous vide and dishwasher-safe...",
+        "price": "$76.99",
+        "rating": "4.6",
+        "asin": "B0GK33B2T9",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-99a44791"
+      },
+      {
+        "name": "Crock-Pot\u00ae Design Series 7-Quart Programmable Slow Cooker, Desert Sage Green",
+        "price": "$51.92",
+        "rating": "4.6",
+        "asin": "B0GQDGTB4N",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-f6e916ed"
+      },
+      {
+        "name": "Crock-Pot Design Series 4.5 Quart Manual Slow Cooker, Purple Potato",
+        "price": "$22.25",
+        "rating": "4.6",
+        "asin": "B0GYSYSDJ9",
+        "date_added": "15 September 2026",
+        "url": "https://go.kokal.co/amz-821cabb9"
+      },
+      {
+        "name": "Crock-Pot Programmable Slow Cooker with Black Stainless Steel, 8-Quart | 8-Quart Capacity for 10+ People, Digital Timer up...",
+        "price": "$46.73",
+        "rating": "4.5",
+        "asin": "B07DFVY29X",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-6d613846"
+      },
+      {
+        "name": "Instant Pot Pro 6 Qt 10-in-1 Electric Pressure Cooker, Black | Slow cooks, makes rice and grains, steams, saut\u00e9s, cooks so...",
+        "price": "$93.46",
+        "rating": "4.5",
+        "asin": "B08PQ2KWHS",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-91569ffc"
+      },
+      {
+        "name": "KINGBULL 8QT Electric Pressure Cooker, 12-in-1 Stainless Steel Multi Cooker with Nonstick Inner Pot, Slow Cooker, Rice Coo...",
+        "price": "$74.24",
+        "rating": "4.5",
+        "asin": "B09MCSVWPS",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-e43fa925"
       }
     ],
     "food-scales": [
-      {
-        "name": "Food Scale -33lb Digital Kitchen Scale for Food Ounces Grams Rechargeable | 304 Stainless Steel,Batteries and Type-C Charg...",
-        "price": "$17.98",
-        "rating": "4.4",
-        "asin": "B0BYN6Q8L7",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-d00b2fbd"
-      },
-      {
-        "name": "Nicewell Food Scale 22lb Digital Kitchen Scale for Cooking Baking | Tare Function, Stainless Steel, Grams and OZ, 1g/0.1oz...",
-        "price": "$25.99",
-        "rating": "4.7",
-        "asin": "B07S6F6LHQ",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-fef8bdaa"
-      },
-      {
-        "name": "Ultrean Food Scale, Digital Kitchen Scale with LCD Display, Weight Grams and Ounces for Baking Cooking and Meal Prep, 6 Un...",
-        "price": "$6.98",
-        "rating": "4.6",
-        "asin": "B08CZDYNF7",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-e4011345"
-      },
-      {
-        "name": "Toprime Digital Gram Scale 500g 0.01g Food Scale Kitchen High Precision | Multifunctional Pocket Scale with Back-Lit LCD D...",
-        "price": "$15.99",
-        "rating": "4.3",
-        "asin": "B06X6LW4V9",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-ddcd2152"
-      },
-      {
-        "name": "KUAIVO 0.001oz/33lbs Dual Platform Food Kitchen Scales Digital Weight Grams and Ounces, Two Precisions Kitchen Scale for S...",
-        "price": "$34.99",
-        "rating": "4.6",
-        "asin": "B0DP4RDWD7",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-d83aca87"
-      },
-      {
-        "name": "GRAM PRES Food Kitchen Scale Digital Weight Grams and Oz 3kg/0.1g | Professional Small Digital Kitchen Food Scales for Wei...",
-        "price": "$15.99",
-        "rating": "4.6",
-        "asin": "B0C8NK63NQ",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-c692519a"
-      },
-      {
-        "name": "KitchenAid KQ908 Glass Surface 11 Pound Capacity Digital Kitchen and Food Scale, Scale for Food Ounces and Grams, Dry and ...",
-        "price": "$24.99",
-        "rating": "4.5",
-        "asin": "B07YP9DCCM",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-94082651"
-      },
-      {
-        "name": "KitchenAid KQ909 Dual Platform Digital Kitchen and Food Scale, 11 pound capacity and Precision 16oz capacity, Black with S...",
-        "price": "$44.00",
-        "rating": "4.1",
-        "asin": "B07YP9KN8P",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-3dc694d2"
-      },
-      {
-        "name": "Tcsxady Food Scale, Digital Kitchen Scale with Grams & Ounces Units, 11lb | Digital Scale with 6 Units, LCD Display and Ta...",
-        "price": "$6.99",
-        "rating": "4.5",
-        "asin": "B0F3VZYTQS",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-9088a8e5"
-      },
       {
         "name": "Digital Dual Platform Kitchen Scale, 33 lb Large & 1.1 lb Mini Food Scale with Dual-Line LCD Display, Stainless Steel, Hig...",
         "price": "$31.48",
@@ -861,30 +869,6 @@
         "asin": "B0FNCXK6GN",
         "date_added": "15 September 2026",
         "url": "https://go.kokal.co/amz-c77c26e2"
-      },
-      {
-        "name": "Mik-Nana Food Scale, 22lb Digital Kitchen Scale with 6 Units Tare Function | LCD Display, Stainless Steel Weight Grams and...",
-        "price": "$9.99",
-        "rating": "4.6",
-        "asin": "B0F9PSXCPW",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-5b576fd3"
-      },
-      {
-        "name": "KKZ 0.001oz/33lb Kitchen Scale, Dual Platform Food Scale Grams and Ounces | for Weight Loss Baking Cooking Meal Prep Sourd...",
-        "price": "$29.99",
-        "rating": "4.6",
-        "asin": "B0GDFFMXFR",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-fed1ab19"
-      },
-      {
-        "name": "Etekcity Food Kitchen Scale",
-        "price": "10.99",
-        "rating": "4.6",
-        "asin": "B0113UZJE2",
-        "date_added": "18 September 2026",
-        "url": "https://go.kokal.co/amz-43a42563"
       },
       {
         "name": "Amazon Basics Digital Kitchen Scale",
@@ -895,102 +879,190 @@
         "url": "https://go.kokal.co/amz-d663bdd2"
       },
       {
-        "name": "Etekcity Food Kitchen Scale, Digital Grams and Ounces, 11lb",
-        "price": "13.99",
+        "name": "OXO Good Grips 11-Pound Digital Kitchen Food Scale | Meal Prep Essential, Features Pull-Out Display With Tare And Unit Con...",
+        "price": "$59.75",
+        "rating": "4.7",
+        "asin": "B079D9B82W",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-ab974b6b"
+      },
+      {
+        "name": "Nicewell Food Scale 22lb Digital Kitchen Scale for Cooking Baking | Tare Function, Stainless Steel, Grams and OZ, 1g/0.1oz...",
+        "price": "$25.99",
+        "rating": "4.7",
+        "asin": "B07S6F6LHQ",
+        "date_added": "15 September 2026",
+        "url": "https://go.kokal.co/amz-fef8bdaa"
+      },
+      {
+        "name": "Nicewell Digital Kitchen Food Scale 22lb for Cooking Baking | Tare Function, Grams and Ounce, 1g and 0.1oz Precise, Backli...",
+        "price": "$19.20",
+        "rating": "4.7",
+        "asin": "B0811RX62R",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-3888eb2c"
+      },
+      {
+        "name": "Etekcity Food Kitchen Scale",
+        "price": "10.99",
         "rating": "4.6",
         "asin": "B0113UZJE2",
-        "date_added": "15 October 2026",
+        "date_added": "18 September 2026",
         "url": "https://go.kokal.co/amz-43a42563"
       },
       {
-        "name": "Amazon Basics Digital Kitchen Scale with LCD Display",
-        "price": "9.89",
+        "name": "MAXUS Digital Pocket Gram Scale 500g x 0.01g High Precision with Tray | Weighs Small Food, Jewelry, Ounces, Grains, LCD Di...",
+        "price": "$8.98",
         "rating": "4.6",
-        "asin": "B06X9NQ8GX",
-        "date_added": "15 October 2026",
-        "url": "https://go.kokal.co/amz-d663bdd2"
+        "asin": "B07DJBDL6L",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-848d6a54"
+      },
+      {
+        "name": "Ultrean Food Scale, Digital Kitchen Scale with LCD Display, Weight Grams and Ounces for Baking Cooking and Meal Prep, 6 Un...",
+        "price": "$6.98",
+        "rating": "4.6",
+        "asin": "B08CZDYNF7",
+        "date_added": "15 September 2026",
+        "url": "https://go.kokal.co/amz-e4011345"
+      },
+      {
+        "name": "Greater Goods Digital Food Scale for Kitchen & Baking, 22lb High Capacity | Stainless Steel Platform, Hi-Def LCD, 1g Preci...",
+        "price": "$24.99",
+        "rating": "4.6",
+        "asin": "B09QFWXSD8",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-93dcf9f4"
+      },
+      {
+        "name": "Etekcity 22lb Food Kitchen Scale, USB Rechargeable, IPX6 Waterproof | Digital scale with grams & ounces, 1g precision, 5 w...",
+        "price": "$24.12",
+        "rating": "4.6",
+        "asin": "B0BB6MBR9C",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-4cfdce50"
+      },
+      {
+        "name": "GRAM PRES Food Kitchen Scale Digital Weight Grams and Oz 3kg/0.1g | Professional Small Digital Kitchen Food Scales for Wei...",
+        "price": "$15.99",
+        "rating": "4.6",
+        "asin": "B0C8NK63NQ",
+        "date_added": "15 September 2026",
+        "url": "https://go.kokal.co/amz-c692519a"
+      },
+      {
+        "name": "KUAIVO 0.001oz/33lbs Dual Platform Food Kitchen Scales Digital Weight Grams and Ounces, Two Precisions Kitchen Scale for S...",
+        "price": "$34.99",
+        "rating": "4.6",
+        "asin": "B0DP4RDWD7",
+        "date_added": "15 September 2026",
+        "url": "https://go.kokal.co/amz-d83aca87"
+      },
+      {
+        "name": "KitchenAid KQ914WH Glass Surface 11 Pound Capacity Digital Kitchen and Food Scale, Scale for Food Ounces and Grams, Dry an...",
+        "price": "$23.14",
+        "rating": "4.6",
+        "asin": "B0DTZT9MTZ",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-d0a8ba3c"
+      },
+      {
+        "name": "NUTRI FIT Food Scale Kitchen Scales Digital Weight Grams Oz for Weight Loss | Stainless Steel Panel, 1g Increment, Max 11l...",
+        "price": "$4.45",
+        "rating": "4.6",
+        "asin": "B0DYNDJ1HR",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-de84089e"
+      },
+      {
+        "name": "Mik-Nana Food Scale, 22lb Digital Kitchen Scale with 6 Units Tare Function | LCD Display, Stainless Steel Weight Grams and...",
+        "price": "$9.99",
+        "rating": "4.6",
+        "asin": "B0F9PSXCPW",
+        "date_added": "15 September 2026",
+        "url": "https://go.kokal.co/amz-5b576fd3"
+      },
+      {
+        "name": "BOMATA 13lb/0.1g Precision Digital Food Scale for Kitchen, Grams and Ounces | Removable Pan, Stainless Steel Pan, Backlit ...",
+        "price": "$12.30",
+        "rating": "4.6",
+        "asin": "B0FF4YSYZ1",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-d6868f13"
+      },
+      {
+        "name": "Atogou Food Scale Rechargeable - 33lb Digital Kitchen Scale Ounces Grams | Full-view Display, Water-Resistant, Batteries o...",
+        "price": "$13.36",
+        "rating": "4.6",
+        "asin": "B0FH4BS4KD",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-ebc9733f"
+      },
+      {
+        "name": "KKZ 0.001oz/33lb Kitchen Scale, Dual Platform Food Scale Grams and Ounces | for Weight Loss Baking Cooking Meal Prep Sourd...",
+        "price": "$29.99",
+        "rating": "4.6",
+        "asin": "B0GDFFMXFR",
+        "date_added": "15 September 2026",
+        "url": "https://go.kokal.co/amz-fed1ab19"
+      },
+      {
+        "name": "Cuisinart KML-KO3B Precision Chef Bowl Electronic Kitchen Scale",
+        "price": "$28.81",
+        "rating": "4.5",
+        "asin": "B001X53NC8",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-2f919a2c"
+      },
+      {
+        "name": "Taylor Digital Kitchen Food Scale 11 lb Max Capacity | Stainless Steel Platform, Tare and Hold Function, LCD Display, AC A...",
+        "price": "$40.89",
+        "rating": "4.5",
+        "asin": "B00CR29Q4U",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-a2ffe165"
+      },
+      {
+        "name": "KitchenAid KQ908 Glass Surface 11 Pound Capacity Digital Kitchen and Food Scale, Scale for Food Ounces and Grams, Dry and ...",
+        "price": "$24.99",
+        "rating": "4.5",
+        "asin": "B07YP9DCCM",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-775941a0"
+      },
+      {
+        "name": "Mik-Nana Food Scale, 10kg/22lb Digital Kitchen Scale Weight Grams and Ounces for Baking Cooking Coffee Package Postage, 6 ...",
+        "price": "$6.02",
+        "rating": "4.5",
+        "asin": "B0BN4H1X9L",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-a230d3cf"
+      },
+      {
+        "name": "Food Scale, 11lb Kitchen Scale with 6 Units Tare Function & LCD Display, 0.05oz/1g Stainless Steel Digital Food Scale Gram...",
+        "price": "$7.99",
+        "rating": "4.5",
+        "asin": "B0CXM7CY6F",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-e031e6c0"
+      },
+      {
+        "name": "Tcsxady Food Scale, Digital Kitchen Scale with Grams & Ounces Units, 11lb | Digital Scale with 6 Units, LCD Display and Ta...",
+        "price": "$6.99",
+        "rating": "4.5",
+        "asin": "B0F3VZYTQS",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-1f234e2d"
       }
     ],
     "meat-thermometers": [
       {
-        "name": "Meat Thermometer Digital, 1-2 Sec Instant Read, Grilling, Cooking, Food | Fast Response, Waterproof, Backlit Display for B...",
-        "price": "$7.41",
-        "rating": "4.7",
-        "asin": "B0H68MTJV6",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-53aa2d61"
-      },
-      {
-        "name": "Meat Thermometer Digital, 1-2 Sec Instant Read, Food, Cooking, Grilling | Bright Backlit Display, Waterproof for Air Frye...",
-        "price": "$11.86",
-        "rating": "4.7",
-        "asin": "B0GVM8N2CK",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-aeb8f67b"
-      },
-      {
-        "name": "0.5 Sec Instant Read Meat Thermometer Digital for Outdoor Fryer, Black | \u00b10.5\u00b0F Precision, Auto Flip Digital LCD Display, ...",
-        "price": "$5.93",
-        "rating": "4.8",
-        "asin": "B0GY4DC9CX",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-81a8f4c1"
-      },
-      {
-        "name": "ThermoMaven 0.5 Sec Professional Meat Thermometer Digital, \u00b10.5\u00b0F Accuracy | NIST&NSF Certified, IP67 Waterproof, Auto-Rot...",
-        "price": "$25.21",
-        "rating": "4.7",
-        "asin": "B0DNMTK56N",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-a0455f96"
-      },
-      {
-        "name": "ThermoMaven 1 Sec Professional Digital Meat Thermometer, \u00b10.5\u2109 Accuracy | NIST&NSF Certified, Auto-Rotating LED Display, W...",
-        "price": "$13.34",
-        "rating": "4.6",
-        "asin": "B0GL7Z4KP4",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-28cce141"
-      },
-      {
-        "name": "DOQAUS Meat Thermometer Digital \u2013 Instant Read Food Thermometer for Cooking | Backlight & Auto-Rotating Display, Temperatu...",
-        "price": "$5.19",
-        "rating": "4.5",
-        "asin": "B0H2HK4B47",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-fd1c4ccb"
-      },
-      {
-        "name": "Meat Thermometer Digital, Instant Read Meat ThermometerI for Grill and Cooking, Waterproof Food Thermometer for Kitchen an...",
-        "price": "$5.19",
-        "rating": "4.5",
-        "asin": "B09LSGPHT3",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-be8903b5"
-      },
-      {
-        "name": "Meat Thermometer Digital for Grilling and Cooking - ANDAXIN Waterproof Ultra-Fast Instant Read Food thermometers with Back...",
-        "price": "$7.40",
-        "rating": "4.4",
-        "asin": "B0BQ782XNW",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-a3a43491"
-      },
-      {
-        "name": "OXO Good Grips Chef's Precision Digital Instant Read Thermometer | Fast Read, Stainless Steel Probe, Accurate, Celsius & F...",
-        "price": "$19.25",
-        "rating": "4.5",
-        "asin": "B01HGLPVRW",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-731cd416"
-      },
-      {
-        "name": "LONICERA Digital Meat Thermometer, 1-2 s Instant Read, Foldable Probe, Red | IP67 waterproof design, backlit display, cali...",
-        "price": "$11.12",
-        "rating": "4.8",
-        "asin": "B0BW5VGF4M",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-8f6c8dfd"
+        "name": "KitchenAid KQ919MW Analog Instant Read Food and Meat Thermometer with 1.75-inch Dial, Recalibration Feature, Mineral Water...",
+        "price": "$17.13",
+        "rating": "5.0",
+        "asin": "B0DCD415MJ",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-25a3c22c"
       },
       {
         "name": "Meat Thermometer Digital, Instant Read Food Thermometer, Red | Backlit Display, Food, Cooking, Grilling, BBQ Essentials",
@@ -1001,52 +1073,36 @@
         "url": "https://go.kokal.co/amz-d87bfdf0"
       },
       {
-        "name": "ThermoMaven 1 Sec Professional Digital Meat Thermometer, \u00b10.5\u2109 Accuracy | NIST&NSF Certified Food Thermometer, Auto-Rotate...",
-        "price": "$17.05",
-        "rating": "4.6",
-        "asin": "B0DHZTCNR5",
+        "name": "Meat Thermometer Digital, 1 Sec Instant Read, IP67 Waterproof, Backlit | \u00b11\u00b0F Accuracy, -58\u00b0F to 572\u00b0F, IP67 Waterproof, B...",
+        "price": "$6.02",
+        "rating": "4.9",
+        "asin": "B0HDY4DKYB",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-100be8aa"
+      },
+      {
+        "name": "Big Green Egg Quick Read Digital Meat Thermometer",
+        "price": "$54.50",
+        "rating": "4.8",
+        "asin": "B07J2R3BH3",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-451c5e95"
+      },
+      {
+        "name": "LONICERA Digital Meat Thermometer, 1-2 s Instant Read, Foldable Probe, Red | IP67 waterproof design, backlit display, cali...",
+        "price": "$11.12",
+        "rating": "4.8",
+        "asin": "B0BW5VGF4M",
         "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-22b01d0c"
+        "url": "https://go.kokal.co/amz-8f6c8dfd"
       },
       {
-        "name": "MEATER Plus Smart Meat Thermometer",
-        "price": "99.95",
-        "rating": "4.5",
-        "asin": "B07H8WTFHW",
-        "date_added": "21 September 2026",
-        "url": "https://go.kokal.co/amz-29690420"
-      },
-      {
-        "name": "Alpha Grillers Instant Read Meat Thermometer",
-        "price": "14.99",
-        "rating": "4.7",
-        "asin": "B00S93EQUK",
-        "date_added": "21 September 2026",
-        "url": "https://go.kokal.co/amz-4f78ae6b"
-      },
-      {
-        "name": "ThermoWorks ThermoPop 2",
-        "price": "39.00",
-        "rating": "4.6",
-        "asin": "B0DC8KQC81",
-        "date_added": "05 October 2026",
-        "url": "https://go.kokal.co/amz-f6c9835a"
-      },
-      {
-        "name": "ThermoPro TP03B Digital Meat Thermometer",
-        "price": "7.98",
-        "rating": "4.4",
-        "asin": "B01IHHLB3W",
-        "date_added": "16 October 2026",
-        "url": "https://go.kokal.co/amz-0847a530"
-      },
-      {
-        "name": "ThermoPro TP19H Digital Instant Read Meat Thermometer",
-        "price": "14.99",
-        "rating": "4.5",
-        "asin": "B07XXSYLL8",
-        "date_added": "16 October 2026",
-        "url": "https://go.kokal.co/amz-4c5bd437"
+        "name": "0.5 Sec Instant Read Meat Thermometer Digital for Cooking, Blue | NIST \u00b10.5\u2109 Precision Food Thermometer, Kitchen Gadgets f...",
+        "price": "$19.47",
+        "rating": "4.8",
+        "asin": "B0F5X1MX57",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-2b8257a9"
       },
       {
         "name": "0.5 Sec Instant Read Meat Thermometer Digital",
@@ -1057,118 +1113,150 @@
         "url": "https://go.kokal.co/amz-0604ee0d"
       },
       {
-        "name": "ThermoPro TP25 650FT Wireless Bluetooth Meat Thermometer with 4 Probes",
-        "price": "44.99",
-        "rating": "4.5",
-        "asin": "B07Z7HDNC4",
-        "date_added": "09 December 2026",
-        "url": "https://go.kokal.co/amz-5f6dd723"
+        "name": "0.5 Sec Instant Read Meat Thermometer Digital for Outdoor Fryer, Black | \u00b10.5\u00b0F Precision, Auto Flip Digital LCD Display, ...",
+        "price": "$5.93",
+        "rating": "4.8",
+        "asin": "B0GY4DC9CX",
+        "date_added": "15 September 2026",
+        "url": "https://go.kokal.co/amz-81a8f4c1"
+      },
+      {
+        "name": "Maestri House Rechargeable Meat Thermometer, 1-Second Instant Read, IP65 | Food Thermometer Digital with \u00b10.9\u00b0F Accuracy, ...",
+        "price": "$14.82",
+        "rating": "4.8",
+        "asin": "B0H6MDTZX9",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-f3fd3b21"
+      },
+      {
+        "name": "Alpha Grillers Instant Read Meat Thermometer",
+        "price": "14.99",
+        "rating": "4.7",
+        "asin": "B00S93EQUK",
+        "date_added": "21 September 2026",
+        "url": "https://go.kokal.co/amz-4f78ae6b"
+      },
+      {
+        "name": "Lavatools Javelin\u00ae PRO Classic Ultra-Fast 2-Second Professional Digital Instant Read Meat Thermometer for Grill and Cookin...",
+        "price": "$32.84",
+        "rating": "4.7",
+        "asin": "B01F59K0KA",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-18a92729"
+      },
+      {
+        "name": "Inkbird Instant Read Thermometer IHT-1P | Digital Waterproof Rechargeable Food Thermometer with Calibration, Magnet, Backl...",
+        "price": "$17.83",
+        "rating": "4.7",
+        "asin": "B07X9ZSCD8",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-168aeda1"
+      },
+      {
+        "name": "ThermoMaven 0.5 Sec Professional Meat Thermometer Digital, \u00b10.5\u00b0F Accuracy | NIST&NSF Certified, IP67 Waterproof, Auto-Rot...",
+        "price": "$25.21",
+        "rating": "4.7",
+        "asin": "B0DNMTK56N",
+        "date_added": "15 September 2026",
+        "url": "https://go.kokal.co/amz-a0455f96"
+      },
+      {
+        "name": "ThermoMaven 0.5 Sec Professional Meat Thermometer Digital, \u00b10.5\u00b0F Accuracy | NIST&NSF Certified, IP67 Waterproof, Auto-Rot...",
+        "price": "$13.23",
+        "rating": "4.7",
+        "asin": "B0F28Y13NF",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-0e57687c"
+      },
+      {
+        "name": "Professional Meat Thermometer Digital, \u00b10.5\u2109 NIST Certified Accuracy, Instant Read Food Thermometer for Cooking Grill, Ful...",
+        "price": "$11.09",
+        "rating": "4.7",
+        "asin": "B0F3HRQX1W",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-ab7988a1"
+      },
+      {
+        "name": "Meat Thermometer Digital, 1-2 Sec Instant Read, Food, Cooking, Grilling | Bright Backlit Display, Waterproof for Air Frye...",
+        "price": "$11.86",
+        "rating": "4.7",
+        "asin": "B0GVM8N2CK",
+        "date_added": "15 September 2026",
+        "url": "https://go.kokal.co/amz-aeb8f67b"
+      },
+      {
+        "name": "Meat Thermometer Digital, 1-2 Sec Instant Read, Grilling, Cooking, Food | Fast Response, Waterproof, Backlit Display for B...",
+        "price": "$7.41",
+        "rating": "4.7",
+        "asin": "B0H68MTJV6",
+        "date_added": "15 September 2026",
+        "url": "https://go.kokal.co/amz-53aa2d61"
+      },
+      {
+        "name": "DOQAUS 0.5 Sec Instant Read Meat Thermometer Digital for Cooking, Red | \u00b10.5\u00b0F Precision Food Thermometer, Auto-Rotating B...",
+        "price": "$6.99",
+        "rating": "4.7",
+        "asin": "B0HDNXZ13C",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-3b9f819f"
+      },
+      {
+        "name": "Weber\u00ae Instant\u2011Read Thermometer Probe, Black/Silver | Fast Digital Grill & Kitchen Thermometer with 15\u2011Second Readout, Aut...",
+        "price": "$12.60",
+        "rating": "4.6",
+        "asin": "B01MCWS5C9",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-052cc5fd"
+      },
+      {
+        "name": "BRAPILOT Meat Thermometer Digital Instant Read, Waterproof for BBQ | Backlit food thermometer with 5.3\u201d probe for steak, t...",
+        "price": "$7.41",
+        "rating": "4.6",
+        "asin": "B08SWF6DV7",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-4afb92f0"
+      },
+      {
+        "name": "BOMATA 2 Pack Waterproof IPX7 Meat Thermometer, Food Thermometer | Instant Read, Long Probe, for Water, Liquid, Kitchen Co...",
+        "price": "$12.46",
+        "rating": "4.6",
+        "asin": "B0B1V4XFH1",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-4ce1abe6"
+      },
+      {
+        "name": "Meat Thermometer Digital, Instant Read Digital Meat Thermometer | IP67 Waterproof, Backlight, Hold Function, Magnet, LED s...",
+        "price": "$5.90",
+        "rating": "4.6",
+        "asin": "B0D9S1TK99",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-0a16a688"
+      },
+      {
+        "name": "ThermoMaven 1 Sec Professional Digital Meat Thermometer, \u00b10.5\u2109 Accuracy | NIST&NSF Certified Food Thermometer, Auto-Rotate...",
+        "price": "$17.05",
+        "rating": "4.6",
+        "asin": "B0DHZTCNR5",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-463c3ab8"
+      },
+      {
+        "name": "ThermoMaven Professional Digital Meat Thermometer, Ultra Fast 0.5 Sec Instant Read, NIST Certified Accurate to \u00b10.5\u00b0F, IP6...",
+        "price": "$21.80",
+        "rating": "4.6",
+        "asin": "B0DJY2PWTY",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-2d6bdd39"
       }
     ],
     "food-storage": [
       {
-        "name": "M MCIRCO 10 Pack,22 oz Glass Food Storage Containers with lids, Gray | Glass Meal Prep Containers,Airtight Lunch Container...",
-        "price": "$35.99",
-        "rating": "4.6",
-        "asin": "B07HRRV96C",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-c4281128"
-      },
-      {
-        "name": "Vtopmart 5Pack 22oz Glass Storage Containers with Lids, Grey | Glass Meal Prep Food Container Sets, Snap Airtight Lid, For...",
-        "price": "$24.99",
-        "rating": "4.6",
-        "asin": "B0D7P6XKNP",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-550b97d3"
-      },
-      {
-        "name": "Liuruiyu 8 Pack Glass Food Storage Containers with Lids, Meal Prep Containers, Airtight Bento Boxes with Leak Proof Lockin...",
-        "price": "$21.99",
-        "rating": "4.4",
-        "asin": "B0F9K2KXZV",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-5236288c"
-      },
-      {
-        "name": "M MCIRCO 8 Pack,30 oz Glass Food Storage Containers with Lids, Gray | Glass Meal Prep Containers,Airtight Lunch Containers...",
-        "price": "$39.99",
-        "rating": "4.7",
-        "asin": "B07Q498XSZ",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-8b6ca312"
-      },
-      {
-        "name": "M MCIRCO 30 Piece Extra Large Glass Food Storage Containers with Lids,Gray | Glass Meal Prep Containers,Airtight Lunch Con...",
-        "price": "$39.99",
-        "rating": "4.4",
-        "asin": "B095CDXSY5",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-85770b61"
-      },
-      {
-        "name": "M MCIRCO 10 Pack Glass Food Storage Containers with Lids, Gray | Glass Meal Prep Containers,Airtight Lunch Containers with...",
-        "price": "$34.99",
-        "rating": "4.6",
-        "asin": "B081JTZNRS",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-743d9cb5"
-      },
-      {
-        "name": "Skroam 10 Pack Glass Meal Prep Containers, 22 OZ Glass Airtight Food Storage Containers with Lids, Pantry Kitchen Storage ...",
-        "price": "$38.49",
-        "rating": "4.6",
-        "asin": "B0D4M1SMPR",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-65eb189b"
-      },
-      {
-        "name": "8 Pack 2 Compartment 36oz Borosilicate Glass Meal Prep Containers with Lids | Glass Food Storage Containers Set, Airtight ...",
-        "price": "$29.99",
-        "rating": "4.6",
-        "asin": "B0FKGTB99Y",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-a89cd2a4"
-      },
-      {
-        "name": "C CREST [10 Pack] Glass Meal Prep Containers, Food Storage Containers with Lids Airtight, Glass Lunch Boxes, Microwave, Ov...",
-        "price": "$34.99",
-        "rating": "4.6",
-        "asin": "B07R8BQD66",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-79dce521"
-      },
-      {
-        "name": "VERONES 30 Pieces Glass Food Storage Containers Set with Lids, Grey | Stackable Glass Meal Prep Containers Set, Airtight L...",
-        "price": "$38.99",
-        "rating": "4.4",
-        "asin": "B0DC645DGQ",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-87d86b19"
-      },
-      {
-        "name": "M MCIRCO 24 Piece Glass Food Storage Containers with Lids,Gray | Glass Meal Prep Containers,Airtight Lunch Containers with...",
-        "price": "$34.99",
-        "rating": "4.5",
-        "asin": "B07Z9Y1677",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-f980cd70"
-      },
-      {
-        "name": "HOMBERKING 10-Pack Glass Meal Prep Containers, 36 oz/14 oz, Locking Lid Set | Borosilicate Glass Food Storage Containers S...",
-        "price": "$35.99",
-        "rating": "4.6",
-        "asin": "B0DKFK9LTK",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-46029e80"
-      },
-      {
-        "name": "Vtopmart 8 Pack Glass Food Storage Containers with Lids",
-        "price": "21.99",
-        "rating": "4.4",
-        "asin": "B0B9S5HZ26",
-        "date_added": "22 September 2026",
-        "url": "https://go.kokal.co/amz-77f4764a"
+        "name": "Ello Duraglass Mixed Meal Prep Sets Leak-Proof Glass Food Storage Containers with Silicone Sleeves and Airtight BPA-Free L...",
+        "price": "$31.77",
+        "rating": "4.8",
+        "asin": "B08B45VVVT",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-c03f56dd"
       },
       {
         "name": "Rubbermaid Brilliance Tritan Plastic Food Storage Containers BPA Free Airtight Lids (Set of 5, 3.2 Cup)",
@@ -1179,20 +1267,12 @@
         "url": "https://go.kokal.co/amz-9c693bf7"
       },
       {
-        "name": "Vtopmart 8 Pack Glass Food Storage Containers with Airtight Lids",
-        "price": "21.99",
-        "rating": "4.4",
-        "asin": "B0B9S5HZ26",
-        "date_added": "06 October 2026",
-        "url": "https://go.kokal.co/amz-77f4764a"
-      },
-      {
-        "name": "Rubbermaid Brilliance Tritan Plastic Food Storage Containers",
-        "price": "24.99",
+        "name": "M Mcirco Glass Meal Prep Containers",
+        "price": "29.98",
         "rating": "4.7",
-        "asin": "B079M8FPTW",
-        "date_added": "06 October 2026",
-        "url": "https://go.kokal.co/amz-9c693bf7"
+        "asin": "B07CMRFZ9S",
+        "date_added": "17 October 2026",
+        "url": "https://go.kokal.co/amz-b489cbb7"
       },
       {
         "name": "Rubbermaid 60-Piece Food Storage Set",
@@ -1203,20 +1283,12 @@
         "url": "https://go.kokal.co/amz-2e14be12"
       },
       {
-        "name": "M Mcirco Glass Meal Prep Containers",
-        "price": "29.98",
+        "name": "M MCIRCO 8 Pack,30 oz Glass Food Storage Containers with Lids, Gray | Glass Meal Prep Containers,Airtight Lunch Containers...",
+        "price": "$39.99",
         "rating": "4.7",
-        "asin": "B07CMRFZ9S",
-        "date_added": "17 October 2026",
-        "url": "https://go.kokal.co/amz-b489cbb7"
-      },
-      {
-        "name": "Rubbermaid Brilliance Tritan Plastic Food Storage Containers (5-Piece Set, 3.2 Cup)",
-        "price": "32.48",
-        "rating": "4.7",
-        "asin": "B079M8FPTW",
-        "date_added": "30 November 2026",
-        "url": "https://go.kokal.co/amz-9c693bf7"
+        "asin": "B07Q498XSZ",
+        "date_added": "15 September 2026",
+        "url": "https://go.kokal.co/amz-8b6ca312"
       },
       {
         "name": "Vtopmart 24-Piece Airtight Food Storage Container Set with Lids",
@@ -1225,56 +1297,176 @@
         "asin": "B08ZK5WDWN",
         "date_added": "30 November 2026",
         "url": "https://go.kokal.co/amz-675807e8"
+      },
+      {
+        "name": "VERONES 10 PACK 22 OZ Glass Meal Prep Containers Set with Lids, Grey | Airtight Glass Lunch Containers Set, Glass Food Sto...",
+        "price": "$27.26",
+        "rating": "4.7",
+        "asin": "B0C595YHF5",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-0a58dce7"
+      },
+      {
+        "name": "8-Pack 36oz Large Glass Meal Prep Containers with Leak Proof Snap-Lock Lids | Borosilicate Glass Food Storage Containers a...",
+        "price": "$26.00",
+        "rating": "4.7",
+        "asin": "B0DK951K6K",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-eb1df668"
+      },
+      {
+        "name": "Snuvid 4 Pack 8 Cups/ 63oz Large Glass Storage Containers with Lids, Meal Prep Containers, Glass Food Storage with Airtigh...",
+        "price": "$22.25",
+        "rating": "4.7",
+        "asin": "B0FWK194JH",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-f54350e0"
+      },
+      {
+        "name": "M MCIRCO 5 Pack 36 oz Glass Food Storage Containers with Lids,4.5 Cups,Gray | Glass Meal Prep Containers,Airtight Lunch Co...",
+        "price": "$22.25",
+        "rating": "4.6",
+        "asin": "B07BSB87FL",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-2cfc7c16"
+      },
+      {
+        "name": "M MCIRCO 10 Pack,22 oz Glass Food Storage Containers with lids, Gray | Glass Meal Prep Containers,Airtight Lunch Container...",
+        "price": "$35.99",
+        "rating": "4.6",
+        "asin": "B07HRRV96C",
+        "date_added": "15 September 2026",
+        "url": "https://go.kokal.co/amz-c4281128"
+      },
+      {
+        "name": "C CREST [10 Pack] Glass Meal Prep Containers, Food Storage Containers with Lids Airtight, Glass Lunch Boxes, Microwave, Ov...",
+        "price": "$34.99",
+        "rating": "4.6",
+        "asin": "B07R8BQD66",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-1f414e7c"
+      },
+      {
+        "name": "M MCIRCO 10 Pack Glass Food Storage Containers with Lids, Gray | Glass Meal Prep Containers,Airtight Lunch Containers with...",
+        "price": "$34.99",
+        "rating": "4.6",
+        "asin": "B081JTZNRS",
+        "date_added": "15 September 2026",
+        "url": "https://go.kokal.co/amz-743d9cb5"
+      },
+      {
+        "name": "Rubbermaid Brilliance Glass Food Storage Containers, 3.2-Cup, 4-Count | Oven-Safe up to 450 Degrees F, 100% Airtight and L...",
+        "price": "$29.13",
+        "rating": "4.6",
+        "asin": "B08B7GLYZC",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-e1b3bb09"
+      },
+      {
+        "name": "Rubbermaid Brilliance Glass Food Storage Containers, Clear/Grey, 8-Count | Oven-Safe up to 450 Degrees F, 100% Airtight an...",
+        "price": "$25.63",
+        "rating": "4.6",
+        "asin": "B08B7MYPKS",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-71d1e968"
+      },
+      {
+        "name": "VERONES 10 PACK Glass Meal Prep Containers Set with Lids, Grey | Airtight & Stackable Glass Food Storage Containers Set wi...",
+        "price": "$24.47",
+        "rating": "4.6",
+        "asin": "B0C3GZKGRF",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-b1d529d9"
+      },
+      {
+        "name": "Skroam 10 Pack Glass Meal Prep Containers, 22 OZ Glass Airtight Food Storage Containers with Lids, Pantry Kitchen Storage ...",
+        "price": "$38.49",
+        "rating": "4.6",
+        "asin": "B0D4M1SMPR",
+        "date_added": "15 September 2026",
+        "url": "https://go.kokal.co/amz-65eb189b"
+      },
+      {
+        "name": "Nestl 48pc Glass Storage Containers with Lids, 24 Glass Food Storage Containers with 24 Airtight Lids for Pantry & Kitche...",
+        "price": "$49.07",
+        "rating": "4.6",
+        "asin": "B0D7K1G6DZ",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-0d7e50a9"
+      },
+      {
+        "name": "Vtopmart 5Pack 22oz Glass Storage Containers with Lids, Grey | Glass Meal Prep Food Container Sets, Snap Airtight Lid, For...",
+        "price": "$24.99",
+        "rating": "4.6",
+        "asin": "B0D7P6XKNP",
+        "date_added": "15 September 2026",
+        "url": "https://go.kokal.co/amz-550b97d3"
+      },
+      {
+        "name": "18 Piece Glass Food Storage Containers with Snap Locking Lids for Meal Prep | Borosilicate Glass Meal Prep Containers, Lun...",
+        "price": "$19.98",
+        "rating": "4.6",
+        "asin": "B0DKF4MVY5",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-b4315308"
+      },
+      {
+        "name": "HOMBERKING 10-Pack Glass Meal Prep Containers, 36 oz/14 oz, Locking Lid Set | Borosilicate Glass Food Storage Containers S...",
+        "price": "$35.99",
+        "rating": "4.6",
+        "asin": "B0DKFK9LTK",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-d7922615"
+      },
+      {
+        "name": "KOMUEE 10 Pack Glass Food Storage Containers with Lids | Meal Prep Containers Set, Airtight Glass Lunch Boxes, BPA-Free, F...",
+        "price": "$28.03",
+        "rating": "4.6",
+        "asin": "B0DLB57XWW",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-f1c97b5c"
+      },
+      {
+        "name": "8 Pack Glass Food Storage Containers with Snap Locking Lids for Meal Prep | Borosilicate Glass Meal Prep Containers, Lunch...",
+        "price": "$20.98",
+        "rating": "4.6",
+        "asin": "B0DWLHPM8Q",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-a587661d"
+      },
+      {
+        "name": "8 Pack Glass Food Storage Containers with Snap Locking Lids for Meal Prep | Borosilicate Glass Meal Prep Containers, Lunch...",
+        "price": "$16.34",
+        "rating": "4.6",
+        "asin": "B0F7QPN73V",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-95381905"
       }
     ],
     "coffee-makers": [
       {
-        "name": "Nostalgia Classic Retro 10 Cup Coffee Maker, Black | One-Touch Drip Brew, Reusable Filter - Anti-Drip, Auto Shutoff, & Tim...",
-        "price": "$49.99",
-        "rating": "4.4",
-        "asin": "B0GGLXDQM8",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-f4cbd6a0"
+        "name": "Nespresso Vertuo Pop Pepper Red Coffee Maker",
+        "price": "99.99",
+        "rating": "5.0",
+        "asin": "B0BXBDP84Z",
+        "date_added": "27 September 2026",
+        "url": "https://go.kokal.co/amz-2ccf26fa"
       },
       {
-        "name": "BLACK+DECKER 12-Cup Drip Coffee Maker with Vortex Brewing | 12-cup drip coffee maker with Vortex brewing for rich coffee e...",
-        "price": "$34.99",
-        "rating": "4.4",
-        "asin": "B01GJOMWVA",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-822e17bf"
+        "name": "Mr. Coffee\u00ae 4-Shot Steam Espresso Machine, Cappuccino Maker, and Latte Maker with Glass Carafe",
+        "price": "$47.61",
+        "rating": "5.0",
+        "asin": "B0HB99MX4L",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-f793697b"
       },
       {
-        "name": "Tasty 5-Cup Coffee Maker with Auto Pause & Pour, Reusable Filter, Easy View Water Reservoir and Warming Plate, Glass Caraf...",
-        "price": "$24.99",
-        "rating": "4.1",
-        "asin": "B0FCNXPHCN",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-fe966d42"
-      },
-      {
-        "name": "BLACK+DECKER 12-Cup Coffee Maker with Easy On/Off Switch, Easy Pour, Non-Drip Carafe with Removable Filter Basket, Vortex ...",
-        "price": "$24.99",
-        "rating": "4.3",
-        "asin": "B0C8B9V7HR",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-c47d0dbf"
-      },
-      {
-        "name": "IMUSA 6 or 3 Cup Electric Espresso Maker with Cool-touch Handle, Black | Bare Cast Aluminum Finish, Detachable Cool-Touch ...",
-        "price": "$39.99",
-        "rating": "4.6",
-        "asin": "B0BTR46TJM",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-12e32365"
-      },
-      {
-        "name": "Amazon Basics 5 Cup Drip Coffee Maker with Glass Coffee Pot (0.8 Qt), Auto Shut-off, Auto Pause, Removable Filter Basket, ...",
-        "price": "$18.89",
-        "rating": "4.2",
-        "asin": "B0D9QFRJMX",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-69b073d4"
+        "name": "10 Cup Programmable Coffee Maker, Regular & Strong Brew Drip Coffee Machine | Pause & Serve, Keep Warm, Heat Resistant Gla...",
+        "price": "$31.36",
+        "rating": "4.9",
+        "asin": "B0HJW122D6",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-554ee475"
       },
       {
         "name": "SHARDOR 3.5 Bar Espresso Machine with Milk Frother for Cappuccino and Latte | Die-Cast Aluminum Boiler, 800W Fast Heating,...",
@@ -1285,60 +1477,20 @@
         "url": "https://go.kokal.co/amz-4fb64214"
       },
       {
-        "name": "Nostalgia Classic Retro 10 Cup Coffee Maker, Pink | One-Touch Drip Brew, Reusable Filter - Anti-Drip, Auto Shutoff, & Time...",
-        "price": "$49.99",
-        "rating": "4.4",
-        "asin": "B0GGLXFCHX",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-fd3fd069"
+        "name": "Silicone Coffee Maker Mat with Lip for Countertops, 19.7'' x 15'', Black | Multi leak-proof coffee tray for countertop, no...",
+        "price": "$10.44",
+        "rating": "4.7",
+        "asin": "B0CWH4Q7MV",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-ecb1accc"
       },
       {
-        "name": "Kismile 5-Cup Drip Coffee Maker, LED Display, Timer,Anti-Drip & Shut-Off | Small Coffee Maker with Dry-Boil Protection, Re...",
-        "price": "$30.96",
-        "rating": "4.4",
-        "asin": "B0GWHNMD94",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-69bc099b"
-      },
-      {
-        "name": "Nostalgia Classic Retro 10 Cup Coffee Maker, Red | One-Touch Drip Brew, Reusable Filter - Anti-Drip, Auto Shutoff, & Time ...",
-        "price": "$49.99",
-        "rating": "4.4",
-        "asin": "B0GGLXLZJZ",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-33cdc340"
-      },
-      {
-        "name": "ecozy 12-Cup Drip Coffee Maker with Electric Coffee Grinder Combos | Programmable Coffee Machine with Washable Basket Filt...",
-        "price": "$35.99",
-        "rating": "4.2",
-        "asin": "B0GFJQQM14",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-777c9d77"
-      },
-      {
-        "name": "Mueller 12-Cup Drip Coffee Maker | Borosilicate Carafe, Auto-Off, Reusable Filter, Anti-Drip, Keep-Warm Function",
-        "price": "$27.97",
-        "rating": "4.2",
-        "asin": "B0BM3C13B6",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-891819fd"
-      },
-      {
-        "name": "Keurig K-Classic Single Serve K-Cup Pod Coffee Maker",
-        "price": "119.99",
-        "rating": "4.4",
-        "asin": "B018UQ5AMS",
-        "date_added": "27 September 2026",
-        "url": "https://go.kokal.co/amz-a9a07ccd"
-      },
-      {
-        "name": "Nespresso Vertuo Pop Pepper Red Coffee Maker",
-        "price": "99.99",
-        "rating": "5.0",
-        "asin": "B0BXBDP84Z",
-        "date_added": "27 September 2026",
-        "url": "https://go.kokal.co/amz-2ccf26fa"
+        "name": "Arecovas Espresso Machine, 20 Bar Pressure, Touch Screen, Milk Frother | 41oz Water Tank, PID Temperature Control, Pre-Inf...",
+        "price": "$51.79",
+        "rating": "4.7",
+        "asin": "B0H28QK5N9",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-d4c14e2e"
       },
       {
         "name": "Keurig K-Elite Single Serve K-Cup Pod Coffee Maker",
@@ -1349,14 +1501,6 @@
         "url": "https://go.kokal.co/amz-85611ce2"
       },
       {
-        "name": "Bunn HB Heat N Brew Programmable Coffee Maker",
-        "price": "175.00",
-        "rating": "4.2",
-        "asin": "B01N05O5GW",
-        "date_added": "18 October 2026",
-        "url": "https://go.kokal.co/amz-0bf07018"
-      },
-      {
         "name": "Technivorm Moccamaster 53954 KBG 10-Cup Coffee Maker",
         "price": "330.00",
         "rating": "4.6",
@@ -1365,111 +1509,135 @@
         "url": "https://go.kokal.co/amz-b7c2d605"
       },
       {
-        "name": "BLACK+DECKER 12-Cup Digital Coffee Maker",
-        "price": "34.99",
-        "rating": "4.3",
-        "asin": "B01GJOMWVA",
-        "date_added": "01 December 2026",
-        "url": "https://go.kokal.co/amz-822e17bf"
+        "name": "IMUSA 6 or 3 Cup Electric Espresso Maker with Cool-touch Handle, Black | Bare Cast Aluminum Finish, Detachable Cool-Touch ...",
+        "price": "$39.99",
+        "rating": "4.6",
+        "asin": "B0BTR46TJM",
+        "date_added": "15 September 2026",
+        "url": "https://go.kokal.co/amz-12e32365"
       },
       {
-        "name": "BLACK+DECKER 12-Cup Drip Coffee Maker with Vortex Brewing",
-        "price": "34.99",
+        "name": "SECPOEDR 3.5Bar Espreeso Machine 4-Cup Compact Coffee Maker 800W Black | Beginner-friendly Espresso Maker with Milk Frothe...",
+        "price": "$47.47",
+        "rating": "4.6",
+        "asin": "B0H6XRXPJW",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-8b576bdc"
+      },
+      {
+        "name": "Hamilton Beach 2-Way Programmable Coffee Maker & Single Serve Coffee Maker | 12 Cup Glass Carafe | Black with Stainless St...",
+        "price": "$46.70",
+        "rating": "4.5",
+        "asin": "B00EI7DPPI",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-52bf0beb"
+      },
+      {
+        "name": "Hamilton Beach 2-Way Programmable Coffee Maker & Single Serve Coffee Maker | 12 Cup Glass Carafe | White with Stainless St...",
+        "price": "$50.58",
+        "rating": "4.5",
+        "asin": "B0896NP59N",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-7698e430"
+      },
+      {
+        "name": "CHULUX Slim Espresso Machine with Milk Frother for Home Cappuccino, Black | Precise Pressure Gauge, Food-Grade Materials, ...",
+        "price": "$66.73",
+        "rating": "4.5",
+        "asin": "B0DG8X6481",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-8b7d4430"
+      },
+      {
+        "name": "AERCANA Espresso Machine 20 Bar, Compact Espresso Coffee Machine with Milk Frother, Stainless Steel Coffee Maker with 34oz...",
+        "price": "$77.88",
+        "rating": "4.5",
+        "asin": "B0GY74JMX3",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-6691afbe"
+      },
+      {
+        "name": "AYCHIRO 20-Bar Espresso Machine with Milk Frother, Professional Espresso Coffee Machine for Home, Stainless Steel Cappucci...",
+        "price": "$52.30",
+        "rating": "4.5",
+        "asin": "B0H5CMV38T",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-524b880b"
+      },
+      {
+        "name": "AYCHIRO 20 Bar Espresso Machine with Pressure Gauge, Compact Semi-Automatic Espresso Maker with Steam Wand, 1350W Fast Hea...",
+        "price": "$51.92",
+        "rating": "4.5",
+        "asin": "B0HB9F3LCG",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-857b4fd9"
+      },
+      {
+        "name": "SECPOEDR 20 Bar Espresso Machine with Milk Frother, Cold Brew, Touch Screen | Create Barista-style Espresso, Latte, Cappuc...",
+        "price": "$77.69",
+        "rating": "4.5",
+        "asin": "B0HDB4RN4W",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-6e174a5a"
+      },
+      {
+        "name": "Keurig K-Classic Single Serve K-Cup Pod Coffee Maker",
+        "price": "119.99",
+        "rating": "4.4",
+        "asin": "B018UQ5AMS",
+        "date_added": "27 September 2026",
+        "url": "https://go.kokal.co/amz-a9a07ccd"
+      },
+      {
+        "name": "BLACK+DECKER 12-Cup Drip Coffee Maker with Vortex Brewing | 12-cup drip coffee maker with Vortex brewing for rich coffee e...",
+        "price": "$34.99",
         "rating": "4.4",
         "asin": "B01GJOMWVA",
-        "date_added": "11 December 2026",
+        "date_added": "16 December 2026",
         "url": "https://go.kokal.co/amz-97af57cd"
+      },
+      {
+        "name": "Ninja Fresh Brew Coffee Maker, 12 Cup Glass Carafe, Stainless Steel, CE251 | Programmable, Classic & Rich brew, 70-oz. Rem...",
+        "price": "$54.52",
+        "rating": "4.4",
+        "asin": "B07S98411N",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-d969d253"
+      },
+      {
+        "name": "XIXUBX Espresso Machine, Compact Espresso Maker with Milk Frother, White | 20-Bar Pump, PID Control, Low Vibration Coffee ...",
+        "price": "$60.08",
+        "rating": "4.4",
+        "asin": "B0GFW5GHM8",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-1e220c83"
+      },
+      {
+        "name": "Nostalgia Classic Retro 10 Cup Coffee Maker, Black | One-Touch Drip Brew, Reusable Filter - Anti-Drip, Auto Shutoff, & Tim...",
+        "price": "$49.99",
+        "rating": "4.4",
+        "asin": "B0GGLXDQM8",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-0379a16e"
+      },
+      {
+        "name": "Nostalgia Classic Retro 10 Cup Coffee Maker, Pink | One-Touch Drip Brew, Reusable Filter - Anti-Drip, Auto Shutoff, & Time...",
+        "price": "$49.99",
+        "rating": "4.4",
+        "asin": "B0GGLXFCHX",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-dbb45570"
+      },
+      {
+        "name": "Nostalgia Classic Retro 10 Cup Coffee Maker, Red | One-Touch Drip Brew, Reusable Filter - Anti-Drip, Auto Shutoff, & Time ...",
+        "price": "$49.99",
+        "rating": "4.4",
+        "asin": "B0GGLXLZJZ",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-a59a3606"
       }
     ],
     "toasters": [
-      {
-        "name": "Elite Gourmet ETO236 Compact 2-Slice Toaster Oven, 15-Min Timer, Black | Bake, Broil, Toast & Adjustable Temperature, Coun...",
-        "price": "$21.13",
-        "rating": "4.0",
-        "asin": "B09XWG4LW5",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-96e9121b"
-      },
-      {
-        "name": "Elite Gourmet ETO490 9L/4-Slice Oven, 30-Min Timer, Adj. Temp, Black | Includes Baking Pan & Wire Rack - Bake, Broil & Toa...",
-        "price": "$29.66",
-        "rating": "4.3",
-        "asin": "B0DDWPX76J",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-7635c959"
-      },
-      {
-        "name": "Elite Gourmet ETO449X Toaster Oven, 9.5Qt/4-Slice, 800W Quartz, Black | Fits 8\" Pizza, 200-450F Adjustable Temp, 30-Min Ti...",
-        "price": "$25.95",
-        "rating": "4.2",
-        "asin": "B0GVVJRFQ4",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-f558ed6b"
-      },
-      {
-        "name": "Hamilton Beach 4 Slice Countertop Air Fryer Toaster Oven Combo | Air Fry, Bake, Broil, Toast | 30 Minute Timer | Automatic...",
-        "price": "$37.05",
-        "rating": "4.1",
-        "asin": "B08CW95ZFR",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-6be252ed"
-      },
-      {
-        "name": "Proctor Silex 4 Slice Countertop Toaster Oven | Bake, Broil, Toast | 200-450\u2070F Adjustable Temp | 30 Minute Timer | Automat...",
-        "price": "$37.05",
-        "rating": "4.2",
-        "asin": "B08V215VFP",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-903b8c73"
-      },
-      {
-        "name": "Amazon Basics 2 Slice Toaster, Extra Wide Slots for Bagels, 6 Browning Settings, Removable Crumb Tray, Defrost/Cancel/Bage...",
-        "price": "$18.30",
-        "rating": "4.3",
-        "asin": "B072P11H8L",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-9ce6e524"
-      },
-      {
-        "name": "Dash Mini Toaster Oven | Small Toaster Oven for Dorms, Apartments, & Small Kitchens, Adjustable Timer Dial with Auto Shuto...",
-        "price": "$18.54",
-        "rating": "4.1",
-        "asin": "B07N9K17QC",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-4cff906c"
-      },
-      {
-        "name": "Dash Mini Toaster Oven | Small Toaster Oven for Dorms, Apartments, & Small Kitchens, Adjustable Timer Dial with Auto Shuto...",
-        "price": "$22.25",
-        "rating": "4.1",
-        "asin": "B07N9K87XB",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-2573e172"
-      },
-      {
-        "name": "GE 2 Slice Toaster, Extra Wide Slots for Toasting Bagels, Breads, Waffles & More, 7 Adjustable Shade Settings, Removable C...",
-        "price": "$36.35",
-        "rating": "4.3",
-        "asin": "B0FJL71GH8",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-bbe67ed4"
-      },
-      {
-        "name": "BLACK+DECKER 2-Slice Toaster with Extra-Wide Slots | 2-slice toaster with bagel mode, 7 shade settings, extra lift lever a...",
-        "price": "$20.76",
-        "rating": "4.3",
-        "asin": "B00V5VEYBE",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-a3ffb9a4"
-      },
-      {
-        "name": "Cuisinart CPT-122BK 2-Slice Compact Plastic Toaster",
-        "price": "39.95",
-        "rating": "4.0",
-        "asin": "B00K0ZT1BO",
-        "date_added": "28 September 2026",
-        "url": "https://go.kokal.co/amz-c98a58ab"
-      },
       {
         "name": "Elite Gourmet ECT-3100 Long Slot 4 Slice Toaster",
         "price": "30.79",
@@ -1479,20 +1647,12 @@
         "url": "https://go.kokal.co/amz-3ad61579"
       },
       {
-        "name": "Bella 2-Slice Slim Toaster",
-        "price": "24.99",
-        "rating": "4.4",
-        "asin": "B0CYJBB2JQ",
-        "date_added": "09 October 2026",
-        "url": "https://go.kokal.co/amz-44ad5575"
-      },
-      {
-        "name": "Amazon Basics 2-Slice Toaster with Extra Wide Slots",
-        "price": "24.90",
-        "rating": "4.3",
-        "asin": "B072P11H8L",
-        "date_added": "09 October 2026",
-        "url": "https://go.kokal.co/amz-9ce6e524"
+        "name": "Hamilton Beach Easy Reach 6 Slice Countertop Toaster Oven | Roll-Top Door For Easy Access | Bake, Broil & Toast Functions...",
+        "price": "$73.45",
+        "rating": "4.5",
+        "asin": "B06WGNC8Q4",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-bf297e23"
       },
       {
         "name": "Breville Die-Cast Smart Toaster BTA820XL",
@@ -1503,12 +1663,36 @@
         "url": "https://go.kokal.co/amz-549b9feb"
       },
       {
-        "name": "Cuisinart 2-Slice Compact Plastic Toaster CPT-122",
-        "price": "29.99",
-        "rating": "3.9",
-        "asin": "B009GQ034C",
-        "date_added": "19 October 2026",
-        "url": "https://go.kokal.co/amz-62c52248"
+        "name": "Hamilton Beach 2-in-1 Countertop Toaster Oven and Long Slot 2 Slice Toaster | Bake, Broil Toast | 2 Rack Positions | 60 Mi...",
+        "price": "$99.95",
+        "rating": "4.4",
+        "asin": "B0758B74DS",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-4fbefdf9"
+      },
+      {
+        "name": "Hamilton Beach Easy Reach 4 Slice Countertop Toaster Oven | Roll-Top Door For Easy Access | Bake, Broil & Toast Functions...",
+        "price": "$59.95",
+        "rating": "4.4",
+        "asin": "B07CP7JN79",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-499ad9a9"
+      },
+      {
+        "name": "Bella 2-Slice Slim Toaster",
+        "price": "24.99",
+        "rating": "4.4",
+        "asin": "B0CYJBB2JQ",
+        "date_added": "09 October 2026",
+        "url": "https://go.kokal.co/amz-44ad5575"
+      },
+      {
+        "name": "Hamilton Beach 2-in-1 Countertop Toaster Oven and Long Slot 2 Slice Toaster | Bake, Broil Toast | 2 Rack Positions | 60 Mi...",
+        "price": "$99.95",
+        "rating": "4.4",
+        "asin": "B0GQCDJBRH",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-328f244e"
       },
       {
         "name": "Cuisinart 4-Slice Compact Stainless Steel Toaster (CPT-180P1)",
@@ -1519,63 +1703,135 @@
         "url": "https://go.kokal.co/amz-cbb1a2c5"
       },
       {
-        "name": "Elite Gourmet ECT-3100 Long Slot 4-Slice Toaster",
-        "price": "34.99",
+        "name": "BLACK+DECKER TO1313SBD Toaster Oven, 15.47 Inch, Silver | Compact convection oven fits a 9-inch pizza with timer, stay-on ...",
+        "price": "$59.99",
         "rating": "4.3",
-        "asin": "B07HYW76FK",
-        "date_added": "02 December 2026",
-        "url": "https://go.kokal.co/amz-1e3355fc"
+        "asin": "B00GGFHH4U",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-1145cb08"
       },
       {
-        "name": "Elite Gourmet ECT-3100 Toaster",
-        "price": "34.99",
+        "name": "BLACK+DECKER TO3250XSBD 8-Slice Extra Wide Convection Countertop Toaster Oven, Includes Bake Pan, Broil Rack & Toasting Ra...",
+        "price": "$86.87",
         "rating": "4.3",
-        "asin": "B07HYW76FK",
-        "date_added": "12 December 2026",
-        "url": "https://go.kokal.co/amz-1e3355fc"
+        "asin": "B00LU2I428",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-b1c3d93d"
       },
       {
-        "name": "Amazon Basics KT-3680 Toaster",
-        "price": "22.04",
+        "name": "BLACK+DECKER 2-Slice Toaster with Extra-Wide Slots | 2-slice toaster with bagel mode, 7 shade settings, extra lift lever a...",
+        "price": "$20.76",
+        "rating": "4.3",
+        "asin": "B00V5VEYBE",
+        "date_added": "15 September 2026",
+        "url": "https://go.kokal.co/amz-a3ffb9a4"
+      },
+      {
+        "name": "Hamilton Beach Countertop Toaster Oven & Pizza Maker Large 4-Slice Capacity, Stainless Steel (31401)",
+        "price": "$54.99",
+        "rating": "4.3",
+        "asin": "B015YUDYVM",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-3bcdd4d0"
+      },
+      {
+        "name": "BLACK+DECKER 4-Slice Toaster Oven with Natural Convection, Stainless Steel, TO1760SS (TO1760SST-1)",
+        "price": "$64.99",
+        "rating": "4.3",
+        "asin": "B0721CGB5F",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-7b169cf2"
+      },
+      {
+        "name": "Amazon Basics 2 Slice Toaster, Extra Wide Slots for Bagels, 6 Browning Settings, Removable Crumb Tray, Defrost/Cancel/Bage...",
+        "price": "$18.30",
         "rating": "4.3",
         "asin": "B072P11H8L",
-        "date_added": "12 December 2026",
-        "url": "https://go.kokal.co/amz-daf58cdd"
+        "date_added": "15 September 2026",
+        "url": "https://go.kokal.co/amz-9ce6e524"
+      },
+      {
+        "name": "GE 2 Slice Stainless Steel Toaster with Extra Wide Slots, 7 Shades | 1,500 Watts Even Toasting, Slots Measure 1.38 x 5.50 ...",
+        "price": "$48.99",
+        "rating": "4.3",
+        "asin": "B08NWGNQPS",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-67922111"
+      },
+      {
+        "name": "Elite Gourmet ETO147M Retro Diner Toaster Oven, Fits 8\" Pizza, 1000W, Mint | 60-Min Adjustable Timer & Temp Control, Bake...",
+        "price": "$59.99",
+        "rating": "4.3",
+        "asin": "B0B8TKN37M",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-36c18d74"
+      },
+      {
+        "name": "Elite Gourmet ETO490 9L/4-Slice Oven, 30-Min Timer, Adj. Temp, Black | Includes Baking Pan & Wire Rack - Bake, Broil & Toa...",
+        "price": "$29.66",
+        "rating": "4.3",
+        "asin": "B0DDWPX76J",
+        "date_added": "15 September 2026",
+        "url": "https://go.kokal.co/amz-7635c959"
+      },
+      {
+        "name": "GE 2 Slice Toaster, Extra Wide Slots for Toasting Bagels, Breads, Waffles & More, 7 Adjustable Shade Settings, Removable C...",
+        "price": "$36.35",
+        "rating": "4.3",
+        "asin": "B0FJL71GH8",
+        "date_added": "15 September 2026",
+        "url": "https://go.kokal.co/amz-bbe67ed4"
+      },
+      {
+        "name": "Cuisinart Toaster Oven Broiler, 1800W Countertop Design, 0.5 cu. ft. | Custom Classic small toaster oven, nonstick interio...",
+        "price": "$74.61",
+        "rating": "4.2",
+        "asin": "B004JMZGM2",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-7d61a65c"
+      },
+      {
+        "name": "Hamilton Beach 4 Slice Countertop Toaster Oven with 5 Cooking Modes | Bake, Broil, Toast, Keep Warm, Bagel | Stay On & Aut...",
+        "price": "$64.95",
+        "rating": "4.2",
+        "asin": "B06X3T8D1R",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-11123459"
+      },
+      {
+        "name": "Proctor Silex 4 Slice Countertop Toaster Oven | Bake, Broil, Toast | 200-450\u2070F Adjustable Temp | 30 Minute Timer | Automat...",
+        "price": "$37.05",
+        "rating": "4.2",
+        "asin": "B08V215VFP",
+        "date_added": "15 September 2026",
+        "url": "https://go.kokal.co/amz-903b8c73"
+      },
+      {
+        "name": "Hamilton Beach 2-in-1 Countertop Toaster Oven & Long Slot 2 Slice Toaster | Versatile Toasting & Baking | Auto Shut Off | ...",
+        "price": "$64.99",
+        "rating": "4.2",
+        "asin": "B0G5S171J6",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-cf4130f7"
+      },
+      {
+        "name": "Elite Gourmet ETO449X Toaster Oven, 9.5Qt/4-Slice, 800W Quartz, Black | Fits 8\" Pizza, 200-450F Adjustable Temp, 30-Min Ti...",
+        "price": "$25.95",
+        "rating": "4.2",
+        "asin": "B0GVVJRFQ4",
+        "date_added": "15 September 2026",
+        "url": "https://go.kokal.co/amz-f558ed6b"
+      },
+      {
+        "name": "Dash Mini Toaster Oven | Small Toaster Oven for Dorms, Apartments, & Small Kitchens, Adjustable Timer Dial with Auto Shuto...",
+        "price": "$18.54",
+        "rating": "4.1",
+        "asin": "B07N9K17QC",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-4d496c16"
       }
     ],
     "stand-mixers": [
-      {
-        "name": "Hamilton Beach Classic Stand and Hand Mixer, 4 Quarts, 6 Speeds with QuickBurst, Bowl Rest, 290 Watts Peak Power, Black an...",
-        "price": "$49.95",
-        "rating": "4.2",
-        "asin": "B07VJSSDV9",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-c0650f8c"
-      },
-      {
-        "name": "bella 3.5 Qt Hand & Stand Mixer, 2 in 1 Electric Mixer with Bowl, Plum",
-        "price": "$49.99",
-        "rating": "4.6",
-        "asin": "B0DPNL9SHR",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-5db8e67c"
-      },
-      {
-        "name": "600W Powerful Hand Mixer Electric 10 Speed Powerful with Turbo | Kitchen Handheld Mixer for Baking Cake Lightweight & Pers...",
-        "price": "$37.40",
-        "rating": "4.4",
-        "asin": "B08YQYB7VF",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-c20c6243"
-      },
-      {
-        "name": "Hand Mixer, 5-Speed Electric Whisk with Turbo Boost Includes 5 Stainless Steel Attachments - Great Stand Mixer Alternative...",
-        "price": "$13.49",
-        "rating": "4.1",
-        "asin": "B0G8HSP1J5",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-6a252f6d"
-      },
       {
         "name": "Stand Mixers, 7 Speeds With 3QT Stainless Steel Bowl, Stand and Hand Mixer with Dough Hook, Whisk, Mixing Beater for Bakin...",
         "price": "$39.99",
@@ -1585,60 +1841,12 @@
         "url": "https://go.kokal.co/amz-edfe1a02"
       },
       {
-        "name": "Hamilton Beach Power Deluxe 6-Speed Electric Hand Mixer With QuickBurst | Powerful 250 Watt Motor | Traditional Beaters | ...",
-        "price": "$24.97",
-        "rating": "4.5",
-        "asin": "B00O4XVV66",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-7da78d71"
-      },
-      {
-        "name": "NARIIK Electric Hand Mixer, 660W Kitchen Hand Mixer Electric Handheld, 5 Speed Self Control Whisk, 304 Stainless Steel, On...",
-        "price": "$31.34",
-        "rating": "4.4",
-        "asin": "B0HDN7LZP1",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-62e57e15"
-      },
-      {
-        "name": "Yomelo 9-Speed Digital Hand Mixer Electric, 400W Powerful DC Motor, Hand Mixer Electric Handheld with Snap-On Storage Cas...",
-        "price": "$32.76",
-        "rating": "4.4",
-        "asin": "B0B397TM76",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-936a8837"
-      },
-      {
-        "name": "OVENTE 5-Speed Electric Hand Mixer with Storage Case,150W, Black HM151B | Stainless Steel Whisks, Compact Portable Design,...",
-        "price": "$14.99",
-        "rating": "4.5",
-        "asin": "B07DD385JN",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-69654873"
-      },
-      {
-        "name": "Betty Crocker 7-Speed Power-Up\u2122 Hand Mixer with Stand, BC-4208S, Silver | 300 Watt Electric Mixer with Beaters and Dough H...",
-        "price": "$29.99",
-        "rating": "4.6",
-        "asin": "B0CJTVX6SL",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-433e23f5"
-      },
-      {
-        "name": "Hand Mixer Electric Handheld, 6 Speed & Turbo Electric Mixer, 300W Handheld Mixer with 2 Stainless Steel Whisk and 2 Dough...",
-        "price": "$16.99",
-        "rating": "4.4",
-        "asin": "B0FPQ96TWT",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-b3634dad"
-      },
-      {
-        "name": "Hamilton Beach Professional 5-Speed Electric Hand Mixer | High-Performance DC Motor | Slow Start | Snap-On Storage Case | ...",
-        "price": "$41.99",
-        "rating": "4.6",
-        "asin": "B07DKXR6VC",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-29bf5cba"
+        "name": "Hand Mixer Electric Handheld 660W Powerful Motor 5-Speed with Turbo 2026 | Kitchen Electric Stand Hand Mixers for Baking,3...",
+        "price": "$38.93",
+        "rating": "5.0",
+        "asin": "B0HJVY7YD6",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-c93e4233"
       },
       {
         "name": "KitchenAid Artisan Series 5-Quart Tilt-Head Stand Mixer",
@@ -1649,44 +1857,12 @@
         "url": "https://go.kokal.co/amz-1573d247"
       },
       {
-        "name": "Cuisinart Precision Master 5.5-Quart Stand Mixer",
-        "price": "249.95",
-        "rating": "4.7",
-        "asin": "B01K2FQ4DE",
-        "date_added": "29 September 2026",
-        "url": "https://go.kokal.co/amz-ee74bdf1"
-      },
-      {
         "name": "KitchenAid Classic Series 4.5-Quart Tilt-Head Stand Mixer",
         "price": "279.95",
         "rating": "4.7",
         "asin": "B00004SGFW",
         "date_added": "10 October 2026",
         "url": "https://go.kokal.co/amz-95d0da4f"
-      },
-      {
-        "name": "KitchenAid Artisan Series 5 Quart Tilt Head Stand Mixer with Pouring Shield",
-        "price": "379.95",
-        "rating": "4.7",
-        "asin": "B0769ZQWH7",
-        "date_added": "20 October 2026",
-        "url": "https://go.kokal.co/amz-ed97eb2f"
-      },
-      {
-        "name": "Hamilton Beach Electric Stand Mixer, 4 Quarts",
-        "price": "151.95",
-        "rating": "4.5",
-        "asin": "B0758BQPY8",
-        "date_added": "20 October 2026",
-        "url": "https://go.kokal.co/amz-98befb0c"
-      },
-      {
-        "name": "Cuisinart Precision Master 5.5-Quart Tilt-Head Stand Mixer",
-        "price": "264.99",
-        "rating": "4.7",
-        "asin": "B01N6X20B1",
-        "date_added": "03 December 2026",
-        "url": "https://go.kokal.co/amz-6b502794"
       },
       {
         "name": "KitchenAid Artisan 5-Quart Tilt-Head Stand Mixer",
@@ -1697,12 +1873,156 @@
         "url": "https://go.kokal.co/amz-a6d8b0f4"
       },
       {
-        "name": "Cuisinart Stand Mixer 12-Speed 5.5-Quart (SM-50BCNAS)",
-        "price": "189.99",
+        "name": "Cuisinart Precision Master 5.5-Quart Stand Mixer",
+        "price": "249.95",
         "rating": "4.7",
         "asin": "B01K2FQ4DE",
-        "date_added": "13 December 2026",
-        "url": "https://go.kokal.co/amz-99d2e389"
+        "date_added": "29 September 2026",
+        "url": "https://go.kokal.co/amz-ee74bdf1"
+      },
+      {
+        "name": "Cuisinart Precision Master 5.5-Quart Tilt-Head Stand Mixer",
+        "price": "264.99",
+        "rating": "4.7",
+        "asin": "B01N6X20B1",
+        "date_added": "03 December 2026",
+        "url": "https://go.kokal.co/amz-6b502794"
+      },
+      {
+        "name": "KitchenAid Artisan Series 5 Quart Tilt Head Stand Mixer with Pouring Shield",
+        "price": "379.95",
+        "rating": "4.7",
+        "asin": "B0769ZQWH7",
+        "date_added": "20 October 2026",
+        "url": "https://go.kokal.co/amz-ed97eb2f"
+      },
+      {
+        "name": "West Bend Two Sweet 2-in-1 Hand & Stand Mixer, 11 Speeds with Turbo Boost, 4.4 Qt Rotating Bowl, Dough Hooks, Beaters & Wh...",
+        "price": "$52.90",
+        "rating": "4.7",
+        "asin": "B0H6CCMVC2",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-6772c685"
+      },
+      {
+        "name": "Cuisinart 6-Piece 9-Speed Electric Hand Mixer with Storage Case, HM-90BCS | 220 W. motor with SmoothStart anti-splatter te...",
+        "price": "$77.85",
+        "rating": "4.6",
+        "asin": "B003922L12",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-1ee9f45a"
+      },
+      {
+        "name": "Hamilton Beach Professional 5-Speed Electric Hand Mixer | High-Performance DC Motor | Slow Start | Snap-On Storage Case | ...",
+        "price": "$41.99",
+        "rating": "4.6",
+        "asin": "B07DKXR6VC",
+        "date_added": "15 September 2026",
+        "url": "https://go.kokal.co/amz-29bf5cba"
+      },
+      {
+        "name": "Betty Crocker 7-Speed Power-Up\u2122 Hand Mixer with Stand, BC-4208S, Silver | 300 Watt Electric Mixer with Beaters and Dough H...",
+        "price": "$29.99",
+        "rating": "4.6",
+        "asin": "B0CJTVX6SL",
+        "date_added": "15 September 2026",
+        "url": "https://go.kokal.co/amz-433e23f5"
+      },
+      {
+        "name": "Cuisinart Power Advantage 7-Speed Hand Mixer, HM-7BCS",
+        "price": "$50.59",
+        "rating": "4.6",
+        "asin": "B0CKLV7TZ3",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-1369e783"
+      },
+      {
+        "name": "bella 3.5 Qt Hand & Stand Mixer, 2 in 1 Electric Mixer with Bowl, Blossom",
+        "price": "$44.50",
+        "rating": "4.6",
+        "asin": "B0DPNJTSX4",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-d9b0cfc6"
+      },
+      {
+        "name": "bella 3.5 Qt Hand & Stand Mixer, 2 in 1 Electric Mixer with Bowl, Seaglass",
+        "price": "$44.50",
+        "rating": "4.6",
+        "asin": "B0DPNK5K7D",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-da6fdf3c"
+      },
+      {
+        "name": "bella 3.5 Qt Hand & Stand Mixer, 2 in 1 Electric Mixer with Bowl, Surf",
+        "price": "$59.99",
+        "rating": "4.6",
+        "asin": "B0DPNKPHN5",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-b03f91d9"
+      },
+      {
+        "name": "bella 3.5 Qt Hand & Stand Mixer, 2 in 1 Electric Mixer with Bowl, Oatmilk",
+        "price": "$44.50",
+        "rating": "4.6",
+        "asin": "B0DPNKPWK2",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-19933dda"
+      },
+      {
+        "name": "bella 3.5 Qt Hand & Stand Mixer, 2 in 1 Electric Mixer with Bowl, Plum",
+        "price": "$49.99",
+        "rating": "4.6",
+        "asin": "B0DPNL9SHR",
+        "date_added": "15 September 2026",
+        "url": "https://go.kokal.co/amz-5db8e67c"
+      },
+      {
+        "name": "bella STIR 5.3Qt Tilt-Head Stand Mixer, 12-Speed Countertop Mixer, Oatmilk | 1500W, 2-speed planetary mixer reaches entire...",
+        "price": "$70.10",
+        "rating": "4.6",
+        "asin": "B0G4T5KPR6",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-08f77fda"
+      },
+      {
+        "name": "Hamilton Beach Power Deluxe 6-Speed Electric Hand Mixer With QuickBurst | Powerful 250 Watt Motor | Traditional Beaters | ...",
+        "price": "$24.97",
+        "rating": "4.5",
+        "asin": "B00O4XVV66",
+        "date_added": "15 September 2026",
+        "url": "https://go.kokal.co/amz-7da78d71"
+      },
+      {
+        "name": "Hamilton Beach Electric Stand Mixer, 4 Quarts",
+        "price": "151.95",
+        "rating": "4.5",
+        "asin": "B0758BQPY8",
+        "date_added": "20 October 2026",
+        "url": "https://go.kokal.co/amz-98befb0c"
+      },
+      {
+        "name": "OVENTE 5-Speed Electric Hand Mixer with Storage Case,150W, Black HM151B | Stainless Steel Whisks, Compact Portable Design,...",
+        "price": "$14.99",
+        "rating": "4.5",
+        "asin": "B07DD385JN",
+        "date_added": "15 September 2026",
+        "url": "https://go.kokal.co/amz-69654873"
+      },
+      {
+        "name": "WEPSEN 5-Speed Electric Hand Mixer, 4 Large Mixing Bowls Set, Handheld Mixers with Whisks Beater, Stainless Steel Metal Ne...",
+        "price": "$28.81",
+        "rating": "4.4",
+        "asin": "B08FB31NH5",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-8fa15e76"
+      },
+      {
+        "name": "600W Powerful Hand Mixer Electric 10 Speed Powerful with Turbo | Kitchen Handheld Mixer for Baking Cake Lightweight & Pers...",
+        "price": "$37.40",
+        "rating": "4.4",
+        "asin": "B08YQYB7VF",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-753bafc8"
       }
     ]
   },
