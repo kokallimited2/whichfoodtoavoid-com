@@ -11,7 +11,7 @@
     "toasters",
     "stand-mixers"
   ],
-  "last_index": 1,
+  "last_index": 2,
   "categories": {
     "air-fryers": {
       "name": "Air Fryers",
@@ -601,6 +601,22 @@
         "asin": "B01B3GARVG",
         "date_added": "06 December 2026",
         "url": "https://go.kokal.co/amz-85f66db8"
+      },
+      {
+        "name": "Henckels 14-Piece Statement Self-Sharpening Knife Block Set",
+        "price": "149.99",
+        "rating": "4.5",
+        "asin": "B07FM9Y8VS",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-a93b7d5b"
+      },
+      {
+        "name": "Cuisinart 15-Piece Triple Rivet Forged Knife Set with Block",
+        "price": "77.97",
+        "rating": "4.6",
+        "asin": "B01ALYD1WI",
+        "date_added": "16 December 2026",
+        "url": "https://go.kokal.co/amz-5f2fd419"
       }
     ],
     "slow-cookers": [
@@ -1692,14 +1708,6 @@
   },
   "comparisons": [
     {
-      "category": "knife-sets",
-      "file": "comparison-knife-sets.html",
-      "title": "Astercook 13-Piece vs Amazon Basics 12-Piece Kitchen Knife Set: Which Should You Buy? (UK 2026)",
-      "date": "2026-12-06",
-      "product1": "Astercook 13-Piece Kitchen Knife Set",
-      "product2": "Amazon Basics 12-Piece Colored Kitchen Knife Set"
-    },
-    {
       "category": "slow-cookers",
       "file": "comparison-slow-cookers.html",
       "title": "Instant Pot Duo Plus 9-in-1 vs Cosori Pressure Cooker 6QT 9-in-1: Which Should You Buy? (UK 2026)",
@@ -1770,6 +1778,14 @@
       "date": "2026-12-15",
       "product1": "Vitamix Propel 750",
       "product2": "nutribullet Blender Combo 1200W"
+    },
+    {
+      "category": "knife-sets",
+      "file": "comparison-knife-sets.html",
+      "title": "Henckels 14-Piece Statement vs Cuisinart 15-Piece Triple Rivet: Which Should You Buy? (UK 2026)",
+      "date": "2026-12-16",
+      "product1": "Henckels 14-Piece Statement Self-Sharpening Knife Block Set",
+      "product2": "Cuisinart 15-Piece Triple Rivet Forged Knife Set with Block"
     }
   ],
   "offers": [
