@@ -11,7 +11,7 @@
     "toasters",
     "stand-mixers"
   ],
-  "last_index": 2,
+  "last_index": 3,
   "categories": {
     "air-fryers": {
       "name": "Air Fryers",
@@ -859,6 +859,22 @@
         "asin": "B09MCSVWPS",
         "date_added": "16 December 2026",
         "url": "https://go.kokal.co/amz-e43fa925"
+      },
+      {
+        "name": "Instant Pot Duo Plus 6-Quart 9-in-1 Electric Pressure Cooker",
+        "price": "128.95",
+        "rating": "4.6",
+        "asin": "B01NBKTPTS",
+        "date_added": "17 December 2026",
+        "url": "https://go.kokal.co/amz-50d80284"
+      },
+      {
+        "name": "COSORI 9-in-1 Instant Multi Cooker 6-Quart Electric Pressure Cooker",
+        "price": "83.06",
+        "rating": "4.8",
+        "asin": "B0CNRV14GM",
+        "date_added": "17 December 2026",
+        "url": "https://go.kokal.co/amz-f5fca556"
       }
     ],
     "food-scales": [
@@ -2028,14 +2044,6 @@
   },
   "comparisons": [
     {
-      "category": "slow-cookers",
-      "file": "comparison-slow-cookers.html",
-      "title": "Instant Pot Duo Plus 9-in-1 vs Cosori Pressure Cooker 6QT 9-in-1: Which Should You Buy? (UK 2026)",
-      "date": "2026-12-07",
-      "product1": "Instant Pot Duo Plus 9-in-1 Electric Pressure Cooker",
-      "product2": "Cosori Pressure Cooker 6QT 9-in-1 Electric Multi Cooker"
-    },
-    {
       "category": "food-scales",
       "file": "comparison-food-scales.html",
       "title": "Etekcity Food Kitchen Scale vs Amazon Basics Digital Kitchen Scale: Which Should You Buy? (UK 2026)",
@@ -2106,6 +2114,14 @@
       "date": "2026-12-16",
       "product1": "Henckels 14-Piece Statement Self-Sharpening Knife Block Set",
       "product2": "Cuisinart 15-Piece Triple Rivet Forged Knife Set with Block"
+    },
+    {
+      "category": "slow-cookers",
+      "file": "comparison-slow-cookers.html",
+      "title": "Instant Pot Duo Plus 9-in-1 vs COSORI 9-in-1 Multi Cooker: Which Should You Buy? (UK 2026)",
+      "date": "2026-12-17",
+      "product1": "Instant Pot Duo Plus 6-Quart 9-in-1 Electric Pressure Cooker",
+      "product2": "COSORI 9-in-1 Instant Multi Cooker 6-Quart Electric Pressure Cooker"
     }
   ],
   "offers": [
