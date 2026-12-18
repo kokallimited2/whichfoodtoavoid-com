@@ -1,0 +1,6 @@
+# Which Food To Avoid
+
+> Which Food To Avoid is an independent food-shopping guide: ingredient and label red flags, healthier swaps, and product picks worth checking.
+
+## Feeds
+RSS: https://whichfoodtoavoid.com/feed.xml
