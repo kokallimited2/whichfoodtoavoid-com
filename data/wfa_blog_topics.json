@@ -1,5 +1,5 @@
 {
-  "last_index": 1,
+  "last_index": 2,
   "posts": [
     {
       "slug": "hidden-sugar-uk-foods",
@@ -115,6 +115,11 @@
       "slug": "ultra-processed-foods-to-avoid",
       "title": "Ultra-Processed Foods to Avoid: What They Are and Simple Swaps That Work",
       "date": "16 December 2026"
+    },
+    {
+      "slug": "good-fats-vs-bad-fats",
+      "title": "Good Fats vs Bad Fats: What to Eat, What to Limit, and Why It Matters",
+      "date": "18 December 2026"
     }
   ]
 }
