@@ -11,7 +11,7 @@
     "toasters",
     "stand-mixers"
   ],
-  "last_index": 4,
+  "last_index": 5,
   "categories": {
     "air-fryers": {
       "name": "Air Fryers",
@@ -281,6 +281,14 @@
     ],
     "blenders": [
       {
+        "name": "Ninja Nutri Power Blender, 24oz, 110PW, Auto iQ, Blue, BQ401BL | Powerful Ninja blending power with 1100 peak watt motor,...",
+        "price": "$58.93",
+        "rating": "4.8",
+        "asin": "B0HFTH226D",
+        "date_added": "19 December 2026",
+        "url": "https://go.kokal.co/amz-8535ad63"
+      },
+      {
         "name": "Ninja Professional Blender",
         "price": "102.99",
         "rating": "4.7",
@@ -359,6 +367,14 @@
         "asin": "B0D9ZVZWKX",
         "date_added": "01 October 2026",
         "url": "https://go.kokal.co/amz-9099a66f"
+      },
+      {
+        "name": "Ninja BlendBOSS Personal Blender, 26oz Tumbler, 1200PW, Stone Mint, DB351ST | 1200-peak-watt BlendBOSS crushes ice to sno...",
+        "price": "$78.58",
+        "rating": "4.6",
+        "asin": "B0FSGDNFJY",
+        "date_added": "19 December 2026",
+        "url": "https://go.kokal.co/amz-382bfa86"
       },
       {
         "name": "Ninja BlendBOSS Personal Blender, 26oz Tumbler, 1200PW, Pink, DB351PK1BRN | 1200-peak-watt BlendBOSS crushes ice to snow. ...",
@@ -455,22 +471,6 @@
         "asin": "B012T634SM",
         "date_added": "16 December 2026",
         "url": "https://go.kokal.co/amz-5b4ccf87"
-      },
-      {
-        "name": "magic bullet Blender, Small, Black, 11 Piece Set",
-        "price": "$25.21",
-        "rating": "4.4",
-        "asin": "B0BPDG1331",
-        "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-c67d68c2"
-      },
-      {
-        "name": "Consciot 11-Piece Blender for Kitchen and Personal Size, 900 Peak Watts | Blend Shakes & Smoothies, Frozen Drinks, Baby Fo...",
-        "price": "$24.46",
-        "rating": "4.4",
-        "asin": "B0DDC6DNFF",
-        "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-cd095e39"
       }
     ],
     "knife-sets": [
@@ -1053,22 +1053,6 @@
         "asin": "B0F3VZYTQS",
         "date_added": "16 December 2026",
         "url": "https://go.kokal.co/amz-1f234e2d"
-      },
-      {
-        "name": "Etekcity Food Kitchen Scale, Digital Grams and Ounces, 11lb",
-        "price": "9.99",
-        "rating": "4.6",
-        "asin": "B0113UZJE2",
-        "date_added": "18 December 2026",
-        "url": "https://go.kokal.co/amz-747996c5"
-      },
-      {
-        "name": "Ozeri Touch Digital Kitchen Scale (12 lbs Edition) in Tempered Glass",
-        "price": "36.94",
-        "rating": "4.2",
-        "asin": "B003MSZBSI",
-        "date_added": "18 December 2026",
-        "url": "https://go.kokal.co/amz-d6120071"
       }
     ],
     "meat-thermometers": [
@@ -1257,12 +1241,28 @@
         "url": "https://go.kokal.co/amz-4ce1abe6"
       },
       {
-        "name": "Meat Thermometer Digital, Instant Read Digital Meat Thermometer | IP67 Waterproof, Backlight, Hold Function, Magnet, LED s...",
-        "price": "$5.90",
+        "name": "Weber\u00ae Griddle Infrared Thermometer, Black | Wireless Digital Temperature Reader for Accurate Griddle & Grill Surface Temp...",
+        "price": "$51.06",
         "rating": "4.6",
-        "asin": "B0D9S1TK99",
-        "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-0a16a688"
+        "asin": "B0CJG496BL",
+        "date_added": "19 December 2026",
+        "url": "https://go.kokal.co/amz-76ebf1c4"
+      },
+      {
+        "name": "Alpha Grillers Instant Read Meat Thermometer Digital",
+        "price": "14.97",
+        "rating": "4.8",
+        "asin": "B00S93EQUK",
+        "date_added": "19 December 2026",
+        "url": "https://go.kokal.co/amz-c8d07e8e"
+      },
+      {
+        "name": "ThermoPro TP19H Digital Meat Thermometer",
+        "price": "14.99",
+        "rating": "4.7",
+        "asin": "B07XXSYLL8",
+        "date_added": "19 December 2026",
+        "url": "https://go.kokal.co/amz-4c5bd437"
       }
     ],
     "food-storage": [
@@ -1273,6 +1273,14 @@
         "asin": "B08B45VVVT",
         "date_added": "16 December 2026",
         "url": "https://go.kokal.co/amz-c03f56dd"
+      },
+      {
+        "name": "HKHD 5-Pack 4.5 Cups/36oz Glass Food Storage Containers with Lids, Gray | Glass Meal Prep Food Container Sets, Airtight, R...",
+        "price": "$24.99",
+        "rating": "4.8",
+        "asin": "B0GVN4CB4B",
+        "date_added": "19 December 2026",
+        "url": "https://go.kokal.co/amz-5ab0c0eb"
       },
       {
         "name": "Rubbermaid Brilliance Tritan Plastic Food Storage Containers BPA Free Airtight Lids (Set of 5, 3.2 Cup)",
@@ -1419,6 +1427,14 @@
         "url": "https://go.kokal.co/amz-65eb189b"
       },
       {
+        "name": "EATEX 48pc Glass Storage Containers with Lids, 24 Set Glass Food Storage Containers with 24 Airtight Lids, Pantry Kitchen ...",
+        "price": "$60.53",
+        "rating": "4.6",
+        "asin": "B0D7JZDG7J",
+        "date_added": "19 December 2026",
+        "url": "https://go.kokal.co/amz-9e6e5e3f"
+      },
+      {
         "name": "Nestl 48pc Glass Storage Containers with Lids, 24 Glass Food Storage Containers with 24 Airtight Lids for Pantry & Kitche...",
         "price": "$49.07",
         "rating": "4.6",
@@ -1441,22 +1457,6 @@
         "asin": "B0DKF4MVY5",
         "date_added": "16 December 2026",
         "url": "https://go.kokal.co/amz-b4315308"
-      },
-      {
-        "name": "HOMBERKING 10-Pack Glass Meal Prep Containers, 36 oz/14 oz, Locking Lid Set | Borosilicate Glass Food Storage Containers S...",
-        "price": "$35.99",
-        "rating": "4.6",
-        "asin": "B0DKFK9LTK",
-        "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-d7922615"
-      },
-      {
-        "name": "KOMUEE 10 Pack Glass Food Storage Containers with Lids | Meal Prep Containers Set, Airtight Glass Lunch Boxes, BPA-Free, F...",
-        "price": "$28.03",
-        "rating": "4.6",
-        "asin": "B0DLB57XWW",
-        "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-f1c97b5c"
       }
     ],
     "coffee-makers": [
@@ -1621,6 +1621,14 @@
         "url": "https://go.kokal.co/amz-d969d253"
       },
       {
+        "name": "CHULUX 20 Bar Stainless Steel Espresso Machine with Milk Frother, Pink | 1350W Instant Heating, PID & NTC Temp Control, Bu...",
+        "price": "$78.51",
+        "rating": "4.4",
+        "asin": "B0FM3NF976",
+        "date_added": "19 December 2026",
+        "url": "https://go.kokal.co/amz-682eca40"
+      },
+      {
         "name": "Hamilton Beach FlexBrew Trio 2-Way Drip & Single Serve Coffee Maker | Single Serve Coffee Maker & 12 Cup Coffee Maker | Co...",
         "price": "$85.86",
         "rating": "4.4",
@@ -1643,14 +1651,6 @@
         "asin": "B0GGLXDQM8",
         "date_added": "16 December 2026",
         "url": "https://go.kokal.co/amz-0379a16e"
-      },
-      {
-        "name": "Nostalgia Classic Retro 10 Cup Coffee Maker, Pink | One-Touch Drip Brew, Reusable Filter - Anti-Drip, Auto Shutoff, & Time...",
-        "price": "$49.99",
-        "rating": "4.4",
-        "asin": "B0GGLXFCHX",
-        "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-dbb45570"
       }
     ],
     "toasters": [
@@ -1823,6 +1823,14 @@
         "url": "https://go.kokal.co/amz-903b8c73"
       },
       {
+        "name": "BLACK+DECKER 6-Slice Air Fry Toaster Oven, 5-in-1 Countertop Oven | Large toaster oven with air fry, EvenToast technology ...",
+        "price": "$78.58",
+        "rating": "4.2",
+        "asin": "B0B4T992R8",
+        "date_added": "19 December 2026",
+        "url": "https://go.kokal.co/amz-7e02de56"
+      },
+      {
         "name": "Hamilton Beach 2-in-1 Countertop Toaster Oven & Long Slot 2 Slice Toaster | Versatile Toasting & Baking | Auto Shut Off | ...",
         "price": "$64.99",
         "rating": "4.2",
@@ -1831,20 +1839,12 @@
         "url": "https://go.kokal.co/amz-cf4130f7"
       },
       {
-        "name": "Elite Gourmet ETO449X Toaster Oven, 9.5Qt/4-Slice, 800W Quartz, Black | Fits 8\" Pizza, 200-450F Adjustable Temp, 30-Min Ti...",
-        "price": "$25.95",
+        "name": "Elite Gourmet 2-Slice Slim Toaster, 1 Long Slot, Extra-Wide, Warming Rack | 6 Settings, Defrost, Stainless/Black, ECT3200",
+        "price": "$26.33",
         "rating": "4.2",
-        "asin": "B0GVVJRFQ4",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-f558ed6b"
-      },
-      {
-        "name": "Dash Mini Toaster Oven | Small Toaster Oven for Dorms, Apartments, & Small Kitchens, Adjustable Timer Dial with Auto Shuto...",
-        "price": "$18.54",
-        "rating": "4.1",
-        "asin": "B07N9K17QC",
-        "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-4d496c16"
+        "asin": "B0G5WPK797",
+        "date_added": "19 December 2026",
+        "url": "https://go.kokal.co/amz-fc313872"
       }
     ],
     "stand-mixers": [
@@ -2044,14 +2044,6 @@
   },
   "comparisons": [
     {
-      "category": "meat-thermometers",
-      "file": "comparison-meat-thermometers.html",
-      "title": "MEATER Plus vs ThermoPro TP25: Which Should You Buy? (UK 2026)",
-      "date": "2026-12-09",
-      "product1": "MEATER Plus Smart Meat Thermometer",
-      "product2": "ThermoPro TP25 650FT Wireless Bluetooth Meat Thermometer with 4 Probes"
-    },
-    {
       "category": "food-storage",
       "file": "comparison-food-storage.html",
       "title": "Rubbermaid 60-Piece Food Storage Set vs M Mcirco Glass Meal Prep Containers: Which Should You Buy? (UK 2026)",
@@ -2122,6 +2114,14 @@
       "date": "2026-12-18",
       "product1": "Etekcity Food Kitchen Scale, Digital Grams and Ounces, 11lb",
       "product2": "Ozeri Touch Digital Kitchen Scale (12 lbs Edition) in Tempered Glass"
+    },
+    {
+      "category": "meat-thermometers",
+      "file": "comparison-meat-thermometers.html",
+      "title": "Alpha Grillers vs ThermoPro TP19H: Which Should You Buy? (UK 2026)",
+      "date": "2026-12-19",
+      "product1": "Alpha Grillers Instant Read Meat Thermometer Digital",
+      "product2": "ThermoPro TP19H Digital Meat Thermometer"
     }
   ],
   "offers": [
