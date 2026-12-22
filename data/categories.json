@@ -11,7 +11,7 @@
     "toasters",
     "stand-mixers"
   ],
-  "last_index": 7,
+  "last_index": 8,
   "categories": {
     "air-fryers": {
       "name": "Air Fryers",
@@ -919,6 +919,14 @@
         "url": "https://go.kokal.co/amz-848d6a54"
       },
       {
+        "name": "Etekcity Food Kitchen Scale with Nutritional Calculator, Smart App, 11lb | Free app with 19 nutrients Tracking, Calorie an...",
+        "price": "$31.34",
+        "rating": "4.6",
+        "asin": "B07FCZSC41",
+        "date_added": "22 December 2026",
+        "url": "https://go.kokal.co/amz-a5156072"
+      },
+      {
         "name": "Ultrean Food Scale, Digital Kitchen Scale with LCD Display, Weight Grams and Ounces for Baking Cooking and Meal Prep, 6 Un...",
         "price": "$6.98",
         "rating": "4.6",
@@ -1045,14 +1053,6 @@
         "asin": "B09SK95LPM",
         "date_added": "20 December 2026",
         "url": "https://go.kokal.co/amz-ea227d25"
-      },
-      {
-        "name": "Mik-Nana Food Scale, 10kg/22lb Digital Kitchen Scale Weight Grams and Ounces for Baking Cooking Coffee Package Postage, 6 ...",
-        "price": "$6.02",
-        "rating": "4.5",
-        "asin": "B0BN4H1X9L",
-        "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-a230d3cf"
       }
     ],
     "meat-thermometers": [
@@ -1071,6 +1071,14 @@
         "asin": "B0HC2H739V",
         "date_added": "15 September 2026",
         "url": "https://go.kokal.co/amz-d87bfdf0"
+      },
+      {
+        "name": "LABSHARK Digital Meat Thermometer, Foldable Instant Read Probe for Kitchen | 2\u20133s Instant Read, \u00b10.9\u00b0F Accuracy, 105mm Fol...",
+        "price": "$15.67",
+        "rating": "5.0",
+        "asin": "B0HGB4HQ8N",
+        "date_added": "22 December 2026",
+        "url": "https://go.kokal.co/amz-4052fb6d"
       },
       {
         "name": "Meat Thermometer Digital, 1 Sec Instant Read, IP67 Waterproof, Backlit | \u00b11\u00b0F Accuracy, -58\u00b0F to 572\u00b0F, IP67 Waterproof, B...",
@@ -1239,14 +1247,6 @@
         "asin": "B0HDNXZ13C",
         "date_added": "16 December 2026",
         "url": "https://go.kokal.co/amz-3b9f819f"
-      },
-      {
-        "name": "Weber\u00ae Instant\u2011Read Thermometer Probe, Black/Silver | Fast Digital Grill & Kitchen Thermometer with 15\u2011Second Readout, Aut...",
-        "price": "$12.60",
-        "rating": "4.6",
-        "asin": "B01MCWS5C9",
-        "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-052cc5fd"
       }
     ],
     "food-storage": [
@@ -1337,6 +1337,14 @@
         "asin": "B0FWK194JH",
         "date_added": "16 December 2026",
         "url": "https://go.kokal.co/amz-f54350e0"
+      },
+      {
+        "name": "Chef Preserve Glass Vacuum Seal Containers for Meal Prep, Food Storage, Made For Compact Vacuum Sealer, 3pcs set [3x Larg...",
+        "price": "$78.36",
+        "rating": "4.7",
+        "asin": "B0GF725S1J",
+        "date_added": "22 December 2026",
+        "url": "https://go.kokal.co/amz-406baed0"
       },
       {
         "name": "M MCIRCO 5 Pack 36 oz Glass Food Storage Containers with Lids,4.5 Cups,Gray | Glass Meal Prep Containers,Airtight Lunch Co...",
@@ -1433,14 +1441,6 @@
         "asin": "B0D7K1G6DZ",
         "date_added": "16 December 2026",
         "url": "https://go.kokal.co/amz-0d7e50a9"
-      },
-      {
-        "name": "Vtopmart 5Pack 22oz Glass Storage Containers with Lids, Grey | Glass Meal Prep Food Container Sets, Snap Airtight Lid, For...",
-        "price": "$24.99",
-        "rating": "4.6",
-        "asin": "B0D7P6XKNP",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-550b97d3"
       }
     ],
     "coffee-makers": [
@@ -1589,6 +1589,14 @@
         "url": "https://go.kokal.co/amz-6e174a5a"
       },
       {
+        "name": "Breville Barista Express Espresso Machine",
+        "price": "499.95",
+        "rating": "4.5",
+        "asin": "B0HP5WLG2H",
+        "date_added": "21 December 2026",
+        "url": "https://go.kokal.co/amz-76a697f3"
+      },
+      {
         "name": "Keurig K-Classic Single Serve K-Cup Pod Coffee Maker",
         "price": "119.99",
         "rating": "4.4",
@@ -1613,30 +1621,6 @@
         "url": "https://go.kokal.co/amz-d969d253"
       },
       {
-        "name": "CHULUX 20 Bar Stainless Steel Espresso Machine with Milk Frother, Pink | 1350W Instant Heating, PID & NTC Temp Control, Bu...",
-        "price": "$78.51",
-        "rating": "4.4",
-        "asin": "B0FM3NF976",
-        "date_added": "19 December 2026",
-        "url": "https://go.kokal.co/amz-682eca40"
-      },
-      {
-        "name": "Hamilton Beach FlexBrew Trio 2-Way Drip & Single Serve Coffee Maker | Single Serve Coffee Maker & 12 Cup Coffee Maker | Co...",
-        "price": "$85.86",
-        "rating": "4.4",
-        "asin": "B0FTZZYP24",
-        "date_added": "18 December 2026",
-        "url": "https://go.kokal.co/amz-93d62a69"
-      },
-      {
-        "name": "XIXUBX Espresso Machine, Compact Espresso Maker with Milk Frother, White | 20-Bar Pump, PID Control, Low Vibration Coffee ...",
-        "price": "$60.08",
-        "rating": "4.4",
-        "asin": "B0GFW5GHM8",
-        "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-1e220c83"
-      },
-      {
         "name": "BLACK+DECKER 12-Cup Coffee Maker with Easy On/Off Switch",
         "price": "24.99",
         "rating": "4.4",
@@ -1645,12 +1629,12 @@
         "url": "https://go.kokal.co/amz-2c338739"
       },
       {
-        "name": "Breville Barista Express Espresso Machine",
-        "price": "499.95",
-        "rating": "4.5",
-        "asin": "B0HP5WLG2H",
-        "date_added": "21 December 2026",
-        "url": "https://go.kokal.co/amz-76a697f3"
+        "name": "CHULUX 20 Bar Stainless Steel Espresso Machine with Milk Frother, Pink | 1350W Instant Heating, PID & NTC Temp Control, Bu...",
+        "price": "$78.51",
+        "rating": "4.4",
+        "asin": "B0FM3NF976",
+        "date_added": "19 December 2026",
+        "url": "https://go.kokal.co/amz-682eca40"
       }
     ],
     "toasters": [
@@ -1845,6 +1829,22 @@
         "asin": "B0G5WPK797",
         "date_added": "19 December 2026",
         "url": "https://go.kokal.co/amz-fc313872"
+      },
+      {
+        "name": "Cuisinart 4-Slice Compact Stainless Steel Toaster",
+        "price": "69.95",
+        "rating": "4.4",
+        "asin": "B0000A1ZN1",
+        "date_added": "22 December 2026",
+        "url": "https://go.kokal.co/amz-cbb1a2c5"
+      },
+      {
+        "name": "Elite Gourmet 4-Slice Long Slot Toaster",
+        "price": "34.99",
+        "rating": "4.3",
+        "asin": "B07HYW76FK",
+        "date_added": "22 December 2026",
+        "url": "https://go.kokal.co/amz-1e3355fc"
       }
     ],
     "stand-mixers": [
@@ -2044,14 +2044,6 @@
   },
   "comparisons": [
     {
-      "category": "toasters",
-      "file": "comparison-toasters.html",
-      "title": "Elite Gourmet ECT-3100 vs Amazon Basics KT-3680: Which Should You Buy? (UK 2026)",
-      "date": "2026-12-12",
-      "product1": "Elite Gourmet ECT-3100 Toaster",
-      "product2": "Amazon Basics KT-3680 Toaster"
-    },
-    {
       "category": "stand-mixers",
       "file": "comparison-stand-mixers.html",
       "title": "KitchenAid Artisan 5-Quart vs Cuisinart SM-50: Which Should You Buy? (UK 2026)",
@@ -2122,6 +2114,14 @@
       "date": "2026-12-21",
       "product1": "BLACK+DECKER 12-Cup Coffee Maker with Easy On/Off Switch",
       "product2": "Breville Barista Express Espresso Machine"
+    },
+    {
+      "category": "toasters",
+      "file": "comparison-toasters.html",
+      "title": "Cuisinart 4-Slice Compact Stainless Steel Toaster vs Elite Gourmet 4-Slice Long Slot Toaster: Which Should You Buy? (UK 2026)",
+      "date": "2026-12-22",
+      "product1": "Cuisinart 4-Slice Compact Stainless Steel Toaster",
+      "product2": "Elite Gourmet 4-Slice Long Slot Toaster"
     }
   ],
   "offers": [
