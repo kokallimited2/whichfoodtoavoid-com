@@ -11,7 +11,7 @@
     "toasters",
     "stand-mixers"
   ],
-  "last_index": 8,
+  "last_index": 9,
   "categories": {
     "air-fryers": {
       "name": "Air Fryers",
@@ -111,12 +111,28 @@
         "url": "https://go.kokal.co/amz-b4e56cdb"
       },
       {
+        "name": "Ninja Air Fryer, 4 Qt, 4-in-1, Black/Grey, AF101 | Crisps, roasts, reheats, dehydrates, 1550W, High-gloss finish, Fits 2 l...",
+        "price": "$70.53",
+        "rating": "4.7",
+        "asin": "B07FDJMC9Q",
+        "date_added": "23 December 2026",
+        "url": "https://go.kokal.co/amz-8ace3613"
+      },
+      {
         "name": "Ninja Air Fryer Pro 5 Qt",
         "price": "129.99",
         "rating": "4.7",
         "asin": "B0CSZ7WBYW",
         "date_added": "30 September 2026",
         "url": "https://go.kokal.co/amz-deecacfd"
+      },
+      {
+        "name": "Cuisinart Air Fryer, 4.5-Quart Basket Fryer with 4 Cooking Functions to Air Fry, Roast, Bake, and Keep Warm, 4 Airfryer Pr...",
+        "price": "$47.01",
+        "rating": "4.7",
+        "asin": "B0D98VT7VX",
+        "date_added": "23 December 2026",
+        "url": "https://go.kokal.co/amz-7d05969e"
       },
       {
         "name": "Instant Pot Vortex Plus Mini 4 Qt 6-in-1 Air Fryer, Stainless Steel | Crisps, broils, roasts, dehydrates, bakes and reheat...",
@@ -261,22 +277,6 @@
         "asin": "B0DZ9VFWYN",
         "date_added": "16 December 2026",
         "url": "https://go.kokal.co/amz-2a8b3521"
-      },
-      {
-        "name": "bella Fits-anywhere\u2122 Slim 4qt Air Fryer, 4qt Non-Toxic Coating, Seaglass",
-        "price": "$59.98",
-        "rating": "4.5",
-        "asin": "B0FJH9LMZR",
-        "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-34214c36"
-      },
-      {
-        "name": "Chefman Air Fryer 9 Qt | TurboFry 7-in-1 High-Powered 450\u00b0F Cooking for Crispier and Even Results | XL Basket with Viewing...",
-        "price": "$59.83",
-        "rating": "4.5",
-        "asin": "B0FZF445YL",
-        "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-db7ddc86"
       }
     ],
     "blenders": [
@@ -1081,6 +1081,14 @@
         "url": "https://go.kokal.co/amz-4052fb6d"
       },
       {
+        "name": "0.5s Instant Read Meat Thermometer, Digital Food Thermometer for Cooking with \u00b10.5 \u2109 Accuracy, IP67 Waterproof for Grill, ...",
+        "price": "$4.69",
+        "rating": "5.0",
+        "asin": "B0HHRW9ZBH",
+        "date_added": "23 December 2026",
+        "url": "https://go.kokal.co/amz-5e0797cb"
+      },
+      {
         "name": "Meat Thermometer Digital, 1 Sec Instant Read, IP67 Waterproof, Backlit | \u00b11\u00b0F Accuracy, -58\u00b0F to 572\u00b0F, IP67 Waterproof, B...",
         "price": "$6.02",
         "rating": "4.9",
@@ -1239,14 +1247,6 @@
         "asin": "B0H68MTJV6",
         "date_added": "15 September 2026",
         "url": "https://go.kokal.co/amz-53aa2d61"
-      },
-      {
-        "name": "DOQAUS 0.5 Sec Instant Read Meat Thermometer Digital for Cooking, Red | \u00b10.5\u00b0F Precision Food Thermometer, Auto-Rotating B...",
-        "price": "$6.99",
-        "rating": "4.7",
-        "asin": "B0HDNXZ13C",
-        "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-3b9f819f"
       }
     ],
     "food-storage": [
@@ -1265,6 +1265,14 @@
         "asin": "B0GVN4CB4B",
         "date_added": "19 December 2026",
         "url": "https://go.kokal.co/amz-5ab0c0eb"
+      },
+      {
+        "name": "Glass Meal Prep Containers, 10 Pack Glass Food Storage Containers with Lids | HKJ Chef 35oz &12.5oz Airtight Glass Lunch C...",
+        "price": "$29.99",
+        "rating": "4.8",
+        "asin": "B0H5CBKTF8",
+        "date_added": "23 December 2026",
+        "url": "https://go.kokal.co/amz-4fb23dfd"
       },
       {
         "name": "Rubbermaid Brilliance Tritan Plastic Food Storage Containers BPA Free Airtight Lids (Set of 5, 3.2 Cup)",
@@ -1379,6 +1387,14 @@
         "url": "https://go.kokal.co/amz-743d9cb5"
       },
       {
+        "name": "Rubbermaid Brilliance Glass Food Storage Containers, 4.7-Cup, 3-Count | Oven-Safe up to 450\u00b0F, Airtight and Leakproof, Spl...",
+        "price": "$43.41",
+        "rating": "4.6",
+        "asin": "B08B7DT91L",
+        "date_added": "23 December 2026",
+        "url": "https://go.kokal.co/amz-048745f2"
+      },
+      {
         "name": "Rubbermaid Brilliance Glass Food Storage Containers, 3.2-Cup, 4-Count | Oven-Safe up to 450 Degrees F, 100% Airtight and L...",
         "price": "$29.13",
         "rating": "4.6",
@@ -1425,22 +1441,6 @@
         "asin": "B0D4M1SMPR",
         "date_added": "15 September 2026",
         "url": "https://go.kokal.co/amz-65eb189b"
-      },
-      {
-        "name": "EATEX 48pc Glass Storage Containers with Lids, 24 Set Glass Food Storage Containers with 24 Airtight Lids, Pantry Kitchen ...",
-        "price": "$60.53",
-        "rating": "4.6",
-        "asin": "B0D7JZDG7J",
-        "date_added": "19 December 2026",
-        "url": "https://go.kokal.co/amz-9e6e5e3f"
-      },
-      {
-        "name": "Nestl 48pc Glass Storage Containers with Lids, 24 Glass Food Storage Containers with 24 Airtight Lids for Pantry & Kitche...",
-        "price": "$49.07",
-        "rating": "4.6",
-        "asin": "B0D7K1G6DZ",
-        "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-0d7e50a9"
       }
     ],
     "coffee-makers": [
@@ -1475,6 +1475,14 @@
         "asin": "B0H73WNJD4",
         "date_added": "15 September 2026",
         "url": "https://go.kokal.co/amz-4fb64214"
+      },
+      {
+        "name": "ecozy 2-in-1 Espresso Machine, Real Drip Coffee Maker & 36s Heat-Up | Guided Color Touchscreen, 20-Bar Pump, Hands-Free Mi...",
+        "price": "$116.99",
+        "rating": "4.8",
+        "asin": "B0HGXB9CGT",
+        "date_added": "23 December 2026",
+        "url": "https://go.kokal.co/amz-13d1722c"
       },
       {
         "name": "Silicone Coffee Maker Mat with Lip for Countertops, 19.7'' x 15'', Black | Multi leak-proof coffee tray for countertop, no...",
@@ -1627,14 +1635,6 @@
         "asin": "B0C8B9V7HR",
         "date_added": "21 December 2026",
         "url": "https://go.kokal.co/amz-2c338739"
-      },
-      {
-        "name": "CHULUX 20 Bar Stainless Steel Espresso Machine with Milk Frother, Pink | 1350W Instant Heating, PID & NTC Temp Control, Bu...",
-        "price": "$78.51",
-        "rating": "4.4",
-        "asin": "B0FM3NF976",
-        "date_added": "19 December 2026",
-        "url": "https://go.kokal.co/amz-682eca40"
       }
     ],
     "toasters": [
@@ -1829,22 +1829,6 @@
         "asin": "B0G5WPK797",
         "date_added": "19 December 2026",
         "url": "https://go.kokal.co/amz-fc313872"
-      },
-      {
-        "name": "Cuisinart 4-Slice Compact Stainless Steel Toaster",
-        "price": "69.95",
-        "rating": "4.4",
-        "asin": "B0000A1ZN1",
-        "date_added": "22 December 2026",
-        "url": "https://go.kokal.co/amz-cbb1a2c5"
-      },
-      {
-        "name": "Elite Gourmet 4-Slice Long Slot Toaster",
-        "price": "34.99",
-        "rating": "4.3",
-        "asin": "B07HYW76FK",
-        "date_added": "22 December 2026",
-        "url": "https://go.kokal.co/amz-1e3355fc"
       }
     ],
     "stand-mixers": [
@@ -2039,18 +2023,18 @@
         "asin": "B07DD385JN",
         "date_added": "15 September 2026",
         "url": "https://go.kokal.co/amz-69654873"
+      },
+      {
+        "name": "Hamilton Beach 4-Quart Electric Stand Mixer With 7 Speeds",
+        "price": "91.99",
+        "rating": "4.4",
+        "asin": "B0758BQPY8",
+        "date_added": "23 December 2026",
+        "url": "https://go.kokal.co/amz-aa7d9fa8"
       }
     ]
   },
   "comparisons": [
-    {
-      "category": "stand-mixers",
-      "file": "comparison-stand-mixers.html",
-      "title": "KitchenAid Artisan 5-Quart vs Cuisinart SM-50: Which Should You Buy? (UK 2026)",
-      "date": "2026-12-13",
-      "product1": "KitchenAid Artisan 5-Quart Tilt-Head Stand Mixer",
-      "product2": "Cuisinart Stand Mixer 12-Speed 5.5-Quart (SM-50BCNAS)"
-    },
     {
       "category": "air-fryers",
       "file": "comparison-air-fryers.html",
@@ -2122,6 +2106,14 @@
       "date": "2026-12-22",
       "product1": "Cuisinart 4-Slice Compact Stainless Steel Toaster",
       "product2": "Elite Gourmet 4-Slice Long Slot Toaster"
+    },
+    {
+      "category": "stand-mixers",
+      "file": "comparison-stand-mixers.html",
+      "title": "KitchenAid Artisan 5-Quart Tilt-Head Stand Mixer vs Hamilton Beach 4-Quart Electric Stand Mixer With 7 Speeds: Which Should You Buy? (UK 2026)",
+      "date": "2026-12-23",
+      "product1": "KitchenAid Artisan 5-Quart Tilt-Head Stand Mixer",
+      "product2": "Hamilton Beach 4-Quart Electric Stand Mixer With 7 Speeds"
     }
   ],
   "offers": [
