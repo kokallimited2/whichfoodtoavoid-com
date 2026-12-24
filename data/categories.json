@@ -11,7 +11,7 @@
     "toasters",
     "stand-mixers"
   ],
-  "last_index": 9,
+  "last_index": 0,
   "categories": {
     "air-fryers": {
       "name": "Air Fryers",
@@ -277,6 +277,22 @@
         "asin": "B0DZ9VFWYN",
         "date_added": "16 December 2026",
         "url": "https://go.kokal.co/amz-2a8b3521"
+      },
+      {
+        "name": "Instant Vortex Plus 6-Quart Air Fryer",
+        "price": "129.95",
+        "rating": "4.6",
+        "asin": "B096N3FTZP",
+        "date_added": "24 December 2026",
+        "url": "https://go.kokal.co/amz-4e32404d"
+      },
+      {
+        "name": "Cosori Smart Air Fryer Toaster Oven",
+        "price": "152.82",
+        "rating": "4.3",
+        "asin": "B08K8T3W2V",
+        "date_added": "24 December 2026",
+        "url": "https://go.kokal.co/amz-d9ea2379"
       }
     ],
     "blenders": [
@@ -1783,6 +1799,14 @@
         "url": "https://go.kokal.co/amz-bbe67ed4"
       },
       {
+        "name": "BLACK+DECKER Crisp 'N Bake Pro 4-Slice Digital Air Fry Oven | 5 cooking functions, convection air fry, fits 10-inch pizza ...",
+        "price": "$47.06",
+        "rating": "4.3",
+        "asin": "B0G2TJ34TS",
+        "date_added": "24 December 2026",
+        "url": "https://go.kokal.co/amz-959c77dc"
+      },
+      {
         "name": "Cuisinart Toaster Oven Broiler, 1800W Countertop Design, 0.5 cu. ft. | Custom Classic small toaster oven, nonstick interio...",
         "price": "$74.61",
         "rating": "4.2",
@@ -1821,14 +1845,6 @@
         "asin": "B0G5S171J6",
         "date_added": "16 December 2026",
         "url": "https://go.kokal.co/amz-cf4130f7"
-      },
-      {
-        "name": "Elite Gourmet 2-Slice Slim Toaster, 1 Long Slot, Extra-Wide, Warming Rack | 6 Settings, Defrost, Stainless/Black, ECT3200",
-        "price": "$26.33",
-        "rating": "4.2",
-        "asin": "B0G5WPK797",
-        "date_added": "19 December 2026",
-        "url": "https://go.kokal.co/amz-fc313872"
       }
     ],
     "stand-mixers": [
@@ -2023,26 +2039,10 @@
         "asin": "B07DD385JN",
         "date_added": "15 September 2026",
         "url": "https://go.kokal.co/amz-69654873"
-      },
-      {
-        "name": "Hamilton Beach 4-Quart Electric Stand Mixer With 7 Speeds",
-        "price": "91.99",
-        "rating": "4.4",
-        "asin": "B0758BQPY8",
-        "date_added": "23 December 2026",
-        "url": "https://go.kokal.co/amz-aa7d9fa8"
       }
     ]
   },
   "comparisons": [
-    {
-      "category": "air-fryers",
-      "file": "comparison-air-fryers.html",
-      "title": "Cosori TurboBlaze Air Fryer vs Ninja Flip Toaster Oven: Which Should You Buy? (UK 2026)",
-      "date": "2026-12-14",
-      "product1": "Cosori TurboBlaze Air Fryer",
-      "product2": "Ninja Flip Toaster Oven & Air Fryer"
-    },
     {
       "category": "blenders",
       "file": "comparison-blenders.html",
@@ -2114,6 +2114,14 @@
       "date": "2026-12-23",
       "product1": "KitchenAid Artisan 5-Quart Tilt-Head Stand Mixer",
       "product2": "Hamilton Beach 4-Quart Electric Stand Mixer With 7 Speeds"
+    },
+    {
+      "category": "air-fryers",
+      "file": "comparison-air-fryers.html",
+      "title": "Instant Vortex Plus 6-Quart vs Cosori Smart Air Fryer Toaster Oven: Which Should You Buy? (UK 2026)",
+      "date": "2026-12-24",
+      "product1": "Instant Vortex Plus 6-Quart Air Fryer",
+      "product2": "Cosori Smart Air Fryer Toaster Oven"
     }
   ],
   "offers": [
