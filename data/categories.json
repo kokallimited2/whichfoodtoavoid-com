@@ -11,7 +11,7 @@
     "toasters",
     "stand-mixers"
   ],
-  "last_index": 0,
+  "last_index": 1,
   "categories": {
     "air-fryers": {
       "name": "Air Fryers",
@@ -143,6 +143,14 @@
         "url": "https://go.kokal.co/amz-fcc26bc7"
       },
       {
+        "name": "Instant Vortex Plus 6-Quart Air Fryer",
+        "price": "129.95",
+        "rating": "4.6",
+        "asin": "B096N3FTZP",
+        "date_added": "24 December 2026",
+        "url": "https://go.kokal.co/amz-4e32404d"
+      },
+      {
         "name": "Gourmia Air Fryer - 6 Qt Basket Capacity, 12 Cooking Presets, Black | Digital Display, Touch Controls, 90\u2013400\u00b0F Adjustable...",
         "price": "$69.99",
         "rating": "4.6",
@@ -269,30 +277,6 @@
         "asin": "B0DC11YH4J",
         "date_added": "16 December 2026",
         "url": "https://go.kokal.co/amz-a6a05c8a"
-      },
-      {
-        "name": "Chefman Crispinator Air Fryer 6-in-1 with 8 Qt capacity, 450\u00b0F Max Temp with TurboFry Pro Technology for Fast and Even Res...",
-        "price": "$99.91",
-        "rating": "4.5",
-        "asin": "B0DZ9VFWYN",
-        "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-2a8b3521"
-      },
-      {
-        "name": "Instant Vortex Plus 6-Quart Air Fryer",
-        "price": "129.95",
-        "rating": "4.6",
-        "asin": "B096N3FTZP",
-        "date_added": "24 December 2026",
-        "url": "https://go.kokal.co/amz-4e32404d"
-      },
-      {
-        "name": "Cosori Smart Air Fryer Toaster Oven",
-        "price": "152.82",
-        "rating": "4.3",
-        "asin": "B08K8T3W2V",
-        "date_added": "24 December 2026",
-        "url": "https://go.kokal.co/amz-d9ea2379"
       }
     ],
     "blenders": [
@@ -487,6 +471,22 @@
         "asin": "B0HGHYL46H",
         "date_added": "16 December 2026",
         "url": "https://go.kokal.co/amz-2c7c2fd5"
+      },
+      {
+        "name": "Magic Bullet 11-Piece Set",
+        "price": "34.99",
+        "rating": "4.4",
+        "asin": "B08QZWDLP4",
+        "date_added": "25 December 2026",
+        "url": "https://go.kokal.co/amz-3f537397"
+      },
+      {
+        "name": "Ninja Professional Plus",
+        "price": "89.98",
+        "rating": "4.7",
+        "asin": "B0855B5Z6F",
+        "date_added": "25 December 2026",
+        "url": "https://go.kokal.co/amz-39ae88d6"
       }
     ],
     "knife-sets": [
@@ -2009,6 +2009,22 @@
         "url": "https://go.kokal.co/amz-08f77fda"
       },
       {
+        "name": "bella STIR 5.3Qt Tilt-Head Stand Mixer, 12-Speed Countertop Mixer, Denim | 1500W, 2-speed planetary mixer reaches entire ...",
+        "price": "$70.65",
+        "rating": "4.6",
+        "asin": "B0G6GWY7X8",
+        "date_added": "25 December 2026",
+        "url": "https://go.kokal.co/amz-c1317c67"
+      },
+      {
+        "name": "Hamilton Beach Power Deluxe 6-Speed Electric Hand Mixer With QuickBurst | Powerful 250 Watt Motor | Traditional Beaters | ...",
+        "price": "$19.59",
+        "rating": "4.5",
+        "asin": "B00004X12R",
+        "date_added": "25 December 2026",
+        "url": "https://go.kokal.co/amz-a22f00dc"
+      },
+      {
         "name": "Hamilton Beach 6-Speed Electric Hand Mixer With QuickBurst and Bowl Rest | Powerful 250 Watt Motor | Traditional Beaters |...",
         "price": "$21.82",
         "rating": "4.5",
@@ -2023,34 +2039,10 @@
         "asin": "B00O4XVV66",
         "date_added": "15 September 2026",
         "url": "https://go.kokal.co/amz-7da78d71"
-      },
-      {
-        "name": "Hamilton Beach Electric Stand Mixer, 4 Quarts",
-        "price": "151.95",
-        "rating": "4.5",
-        "asin": "B0758BQPY8",
-        "date_added": "20 October 2026",
-        "url": "https://go.kokal.co/amz-98befb0c"
-      },
-      {
-        "name": "OVENTE 5-Speed Electric Hand Mixer with Storage Case,150W, Black HM151B | Stainless Steel Whisks, Compact Portable Design,...",
-        "price": "$14.99",
-        "rating": "4.5",
-        "asin": "B07DD385JN",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-69654873"
       }
     ]
   },
   "comparisons": [
-    {
-      "category": "blenders",
-      "file": "comparison-blenders.html",
-      "title": "Vitamix Propel 750 vs nutribullet Blender Combo 1200W: Which Should You Buy? (UK 2026)",
-      "date": "2026-12-15",
-      "product1": "Vitamix Propel 750",
-      "product2": "nutribullet Blender Combo 1200W"
-    },
     {
       "category": "knife-sets",
       "file": "comparison-knife-sets.html",
@@ -2122,6 +2114,14 @@
       "date": "2026-12-24",
       "product1": "Instant Vortex Plus 6-Quart Air Fryer",
       "product2": "Cosori Smart Air Fryer Toaster Oven"
+    },
+    {
+      "category": "blenders",
+      "file": "comparison-blenders.html",
+      "title": "Magic Bullet 11-Piece Set vs Ninja Professional Plus: Which Should You Buy? (UK 2026)",
+      "date": "2026-12-25",
+      "product1": "Magic Bullet 11-Piece Set",
+      "product2": "Ninja Professional Plus"
     }
   ],
   "offers": [
