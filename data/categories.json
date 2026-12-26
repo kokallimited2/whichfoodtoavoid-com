@@ -11,7 +11,7 @@
     "toasters",
     "stand-mixers"
   ],
-  "last_index": 1,
+  "last_index": 2,
   "categories": {
     "air-fryers": {
       "name": "Air Fryers",
@@ -449,6 +449,14 @@
         "url": "https://go.kokal.co/amz-c4b4814a"
       },
       {
+        "name": "nutribullet\u00ae Turbo Personal Blender, 1000 Watt, Gunmetal, NB50400 | Perfect for Shakes, Smoothies, Food Prep, and Frozen B...",
+        "price": "$62.86",
+        "rating": "4.5",
+        "asin": "B0GZJ28GWJ",
+        "date_added": "26 December 2026",
+        "url": "https://go.kokal.co/amz-51f8ea31"
+      },
+      {
         "name": "nutribullet\u00ae Turbo Tumbler Edition, Personal Blender, Dune Beige, NB30400DB | 1000 Watt Blender with 24 ounce tumbler cup ...",
         "price": "$54.52",
         "rating": "4.5",
@@ -463,30 +471,6 @@
         "asin": "B0H859Y2P4",
         "date_added": "18 December 2026",
         "url": "https://go.kokal.co/amz-f693d009"
-      },
-      {
-        "name": "nutribullet Personal Blender, 700W, 21 oz Tumbler Cup, 18 oz Cup, NB30150 | 700-watt base blends smoothies, shakes & froze...",
-        "price": "$42.83",
-        "rating": "4.5",
-        "asin": "B0HGHYL46H",
-        "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-2c7c2fd5"
-      },
-      {
-        "name": "Magic Bullet 11-Piece Set",
-        "price": "34.99",
-        "rating": "4.4",
-        "asin": "B08QZWDLP4",
-        "date_added": "25 December 2026",
-        "url": "https://go.kokal.co/amz-3f537397"
-      },
-      {
-        "name": "Ninja Professional Plus",
-        "price": "89.98",
-        "rating": "4.7",
-        "asin": "B0855B5Z6F",
-        "date_added": "25 December 2026",
-        "url": "https://go.kokal.co/amz-39ae88d6"
       }
     ],
     "knife-sets": [
@@ -681,6 +665,22 @@
         "asin": "B0FVS2XPHP",
         "date_added": "15 September 2026",
         "url": "https://go.kokal.co/amz-d2275c5d"
+      },
+      {
+        "name": "Astercook Knife Set, 13-Piece Kitchen Knives Set with 6 Blade Guards",
+        "price": "19.97",
+        "rating": "4.8",
+        "asin": "B0GDWDLLVD",
+        "date_added": "26 December 2026",
+        "url": "https://go.kokal.co/amz-6ad3f71c"
+      },
+      {
+        "name": "McCook Kitchen Knife Set 15PC Knife Block Set with Built-in Sharpener",
+        "price": "52.99",
+        "rating": "4.6",
+        "asin": "B07RTH8LM7",
+        "date_added": "26 December 2026",
+        "url": "https://go.kokal.co/amz-668d453b"
       }
     ],
     "slow-cookers": [
@@ -2044,14 +2044,6 @@
   },
   "comparisons": [
     {
-      "category": "knife-sets",
-      "file": "comparison-knife-sets.html",
-      "title": "Henckels 14-Piece Statement vs Cuisinart 15-Piece Triple Rivet: Which Should You Buy? (UK 2026)",
-      "date": "2026-12-16",
-      "product1": "Henckels 14-Piece Statement Self-Sharpening Knife Block Set",
-      "product2": "Cuisinart 15-Piece Triple Rivet Forged Knife Set with Block"
-    },
-    {
       "category": "slow-cookers",
       "file": "comparison-slow-cookers.html",
       "title": "Instant Pot Duo Plus 9-in-1 vs COSORI 9-in-1 Multi Cooker: Which Should You Buy? (UK 2026)",
@@ -2122,6 +2114,14 @@
       "date": "2026-12-25",
       "product1": "Magic Bullet 11-Piece Set",
       "product2": "Ninja Professional Plus"
+    },
+    {
+      "category": "knife-sets",
+      "file": "comparison-knife-sets.html",
+      "title": "Astercook 13-Piece vs McCook 15-Piece Knife Set: Which Should You Buy? (UK 2026)",
+      "date": "2026-12-26",
+      "product1": "Astercook Knife Set, 13-Piece Kitchen Knives Set with 6 Blade Guards",
+      "product2": "McCook Kitchen Knife Set 15PC Knife Block Set with Built-in Sharpener"
     }
   ],
   "offers": [
