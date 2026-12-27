@@ -11,7 +11,7 @@
     "toasters",
     "stand-mixers"
   ],
-  "last_index": 2,
+  "last_index": 3,
   "categories": {
     "air-fryers": {
       "name": "Air Fryers",
@@ -539,6 +539,14 @@
         "url": "https://go.kokal.co/amz-fd2c569c"
       },
       {
+        "name": "Astercook Knife Set, 13-Piece Kitchen Knives Set with 6 Blade Guards",
+        "price": "19.97",
+        "rating": "4.8",
+        "asin": "B0GDWDLLVD",
+        "date_added": "26 December 2026",
+        "url": "https://go.kokal.co/amz-6ad3f71c"
+      },
+      {
         "name": "Astercook 15-Piece German Steel Kitchen Knife Set with Built-in Sharpener",
         "price": "40.00",
         "rating": "4.8",
@@ -585,6 +593,14 @@
         "asin": "B01ALYD1WI",
         "date_added": "16 December 2026",
         "url": "https://go.kokal.co/amz-5f2fd419"
+      },
+      {
+        "name": "McCook Kitchen Knife Set 15PC Knife Block Set with Built-in Sharpener",
+        "price": "52.99",
+        "rating": "4.6",
+        "asin": "B07RTH8LM7",
+        "date_added": "26 December 2026",
+        "url": "https://go.kokal.co/amz-668d453b"
       },
       {
         "name": "RedCall Kitchen Knife Holder,Stainless Steel Universal Knife Block Without Knives for Countertop,Modern Knife Utensil Hold...",
@@ -649,38 +665,6 @@
         "asin": "B0DGG91756",
         "date_added": "15 September 2026",
         "url": "https://go.kokal.co/amz-f9cf2e50"
-      },
-      {
-        "name": "CADABY 19PCS White Kitchen Cooking Utensils Set Kitchen Tools Set | 6 Stainless Steel Knives, 11 Silicone Utensils with 1 ...",
-        "price": "$27.44",
-        "rating": "4.4",
-        "asin": "B0DGG94JVV",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-1977e94b"
-      },
-      {
-        "name": "CADABY 19PCS Green Kitchen Cooking Utensils Set Kitchen Tools Set | 6 Stainless Steel Knives, 11 Silicone Utensils with 1 ...",
-        "price": "$27.44",
-        "rating": "4.4",
-        "asin": "B0FVS2XPHP",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-d2275c5d"
-      },
-      {
-        "name": "Astercook Knife Set, 13-Piece Kitchen Knives Set with 6 Blade Guards",
-        "price": "19.97",
-        "rating": "4.8",
-        "asin": "B0GDWDLLVD",
-        "date_added": "26 December 2026",
-        "url": "https://go.kokal.co/amz-6ad3f71c"
-      },
-      {
-        "name": "McCook Kitchen Knife Set 15PC Knife Block Set with Built-in Sharpener",
-        "price": "52.99",
-        "rating": "4.6",
-        "asin": "B07RTH8LM7",
-        "date_added": "26 December 2026",
-        "url": "https://go.kokal.co/amz-668d453b"
       }
     ],
     "slow-cookers": [
@@ -875,6 +859,22 @@
         "asin": "B0GYSYSDJ9",
         "date_added": "15 September 2026",
         "url": "https://go.kokal.co/amz-821cabb9"
+      },
+      {
+        "name": "COSORI 9-in-1 Pressure Cooker 6QT",
+        "price": "80.99",
+        "rating": "4.8",
+        "asin": "B0BFX95J5P",
+        "date_added": "27 December 2026",
+        "url": "https://go.kokal.co/amz-d777b1bf"
+      },
+      {
+        "name": "Instant Pot Duo 7-in-1 Electric Pressure Cooker 6QT",
+        "price": "99.99",
+        "rating": "4.7",
+        "asin": "B00FLYWNYQ",
+        "date_added": "27 December 2026",
+        "url": "https://go.kokal.co/amz-79d94311"
       }
     ],
     "food-scales": [
@@ -941,6 +941,14 @@
         "asin": "B07FCZSC41",
         "date_added": "22 December 2026",
         "url": "https://go.kokal.co/amz-a5156072"
+      },
+      {
+        "name": "Greater Goods Digital Espresso Scale with 0.1g Precision, 750g Capacity | Precision Gram Scale for Dosing Shots, Real-Time...",
+        "price": "$14.12",
+        "rating": "4.6",
+        "asin": "B07SJTXGN7",
+        "date_added": "27 December 2026",
+        "url": "https://go.kokal.co/amz-694bb88d"
       },
       {
         "name": "Ultrean Food Scale, Digital Kitchen Scale with LCD Display, Weight Grams and Ounces for Baking Cooking and Meal Prep, 6 Un...",
@@ -1061,14 +1069,6 @@
         "asin": "B07YP9DCCM",
         "date_added": "16 December 2026",
         "url": "https://go.kokal.co/amz-775941a0"
-      },
-      {
-        "name": "KitchenAid KQ908 Glass Surface 11 Pound Capacity Digital Kitchen and Food Scale, White",
-        "price": "$19.66",
-        "rating": "4.5",
-        "asin": "B09SK95LPM",
-        "date_added": "20 December 2026",
-        "url": "https://go.kokal.co/amz-ea227d25"
       }
     ],
     "meat-thermometers": [
@@ -1873,6 +1873,14 @@
         "url": "https://go.kokal.co/amz-1573d247"
       },
       {
+        "name": "Cuisinart 9 Speed Hand Mixer with Storage Case, HM-190S",
+        "price": "$62.75",
+        "rating": "4.8",
+        "asin": "B0GWFPLCLY",
+        "date_added": "27 December 2026",
+        "url": "https://go.kokal.co/amz-c730ffc9"
+      },
+      {
         "name": "KitchenAid Classic Series 4.5-Quart Tilt-Head Stand Mixer",
         "price": "279.95",
         "rating": "4.7",
@@ -1919,6 +1927,14 @@
         "asin": "B0H6CCMVC2",
         "date_added": "16 December 2026",
         "url": "https://go.kokal.co/amz-6772c685"
+      },
+      {
+        "name": "Cuisinart Power Advantage Plus 9-Speed Hand Mixer, Electric Mixer, HM-90S | Snap-on storage case, SmoothStart anti-splatte...",
+        "price": "$78.44",
+        "rating": "4.6",
+        "asin": "B0034A8C4O",
+        "date_added": "27 December 2026",
+        "url": "https://go.kokal.co/amz-1637c381"
       },
       {
         "name": "Cuisinart 6-Piece 9-Speed Electric Hand Mixer with Storage Case, HM-90BCS | 220 W. motor with SmoothStart anti-splatter te...",
@@ -2023,34 +2039,10 @@
         "asin": "B00004X12R",
         "date_added": "25 December 2026",
         "url": "https://go.kokal.co/amz-a22f00dc"
-      },
-      {
-        "name": "Hamilton Beach 6-Speed Electric Hand Mixer With QuickBurst and Bowl Rest | Powerful 250 Watt Motor | Traditional Beaters |...",
-        "price": "$21.82",
-        "rating": "4.5",
-        "asin": "B001CH0ZLE",
-        "date_added": "18 December 2026",
-        "url": "https://go.kokal.co/amz-e08635b5"
-      },
-      {
-        "name": "Hamilton Beach Power Deluxe 6-Speed Electric Hand Mixer With QuickBurst | Powerful 250 Watt Motor | Traditional Beaters | ...",
-        "price": "$24.97",
-        "rating": "4.5",
-        "asin": "B00O4XVV66",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-7da78d71"
       }
     ]
   },
   "comparisons": [
-    {
-      "category": "slow-cookers",
-      "file": "comparison-slow-cookers.html",
-      "title": "Instant Pot Duo Plus 9-in-1 vs COSORI 9-in-1 Multi Cooker: Which Should You Buy? (UK 2026)",
-      "date": "2026-12-17",
-      "product1": "Instant Pot Duo Plus 6-Quart 9-in-1 Electric Pressure Cooker",
-      "product2": "COSORI 9-in-1 Instant Multi Cooker 6-Quart Electric Pressure Cooker"
-    },
     {
       "category": "food-scales",
       "file": "comparison-food-scales.html",
@@ -2122,6 +2114,14 @@
       "date": "2026-12-26",
       "product1": "Astercook Knife Set, 13-Piece Kitchen Knives Set with 6 Blade Guards",
       "product2": "McCook Kitchen Knife Set 15PC Knife Block Set with Built-in Sharpener"
+    },
+    {
+      "category": "slow-cookers",
+      "file": "comparison-slow-cookers.html",
+      "title": "COSORI 9-in-1 vs Instant Pot Duo 7-in-1: Which Should You Buy? (UK 2026)",
+      "date": "2026-12-27",
+      "product1": "COSORI 9-in-1 Pressure Cooker 6QT",
+      "product2": "Instant Pot Duo 7-in-1 Electric Pressure Cooker 6QT"
     }
   ],
   "offers": [
