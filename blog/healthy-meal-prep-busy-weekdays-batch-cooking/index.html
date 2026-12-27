@@ -155,13 +155,21 @@ footer a{color:var(--green);text-decoration:none}
 .ar-rail .ar-cons{display:flex;gap:4px;align-items:flex-start;font-size:9px;color:#475569;line-height:1.3}
 .ar-rail .ar-msg{font-size:9.5px;min-height:11px;color:#0f766e}
 .ar-hp{position:absolute;left:-9999px}
-@media (max-width:1460px){.ar-rail{display:none}}
+@media (max-width:1460px){
+ .ar-rail{display:none}
+ .ar-right.ar-inline{display:block;position:static;transform:none;width:auto;max-width:1100px;
+  margin:20px auto 0;padding:14px 16px;box-shadow:none;max-height:none;overflow:visible;border-radius:14px}
+ .ar-right.ar-inline .ar-x{display:none}
+ .ar-right.ar-inline .ar-body{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+ .ar-right.ar-inline .ar-c{margin:0}
+ .ar-right.ar-inline .ar-c img{height:110px}
+}
 @media print{.ar-rail{display:none}}
 </style>
 <aside class="ar-rail ar-right" aria-label="Related Amazon products">
 <button class="ar-x" type="button" aria-label="Hide panel" onclick="this.parentNode.remove();try{sessionStorage.setItem('ar-hide-r','1')}catch(e){}">&times;</button>
 <p class="ar-h">Related on Amazon</p>
-<a class="ar-c" href="https://go.kokal.co/amz-8d75e68f" target="_blank" rel="sponsored nofollow noopener"><img src="https://m.media-amazon.com/images/I/7160sKnK+lL._AC_UY218_.jpg" alt="Ninja Nutri-Plus Personal Blender, 900PW, (3) 20oz Cups, Silver, BN301 | 900-peak-watt pus" loading="lazy" width="160" height="86"><span class="ar-t">Ninja Nutri-Plus Personal Blender, 900PW, (3) 20oz Cups, Silver, BN301 | 900-peak-watt pus</span><span class="ar-cta">View on Amazon →</span></a><a class="ar-c" href="https://go.kokal.co/amz-91ff1b4c" target="_blank" rel="sponsored nofollow noopener"><img src="https://m.media-amazon.com/images/I/41NO7PbH49L._AC_UY218_.jpg" alt="nutribullet Pro Personal Blender, Shakes, Smoothies, Food Prep, and Frozen Blending, 32 Ou" loading="lazy" width="160" height="86"><span class="ar-t">nutribullet Pro Personal Blender, Shakes, Smoothies, Food Prep, and Frozen Blending, 32 Ou</span><span class="ar-cta">View on Amazon →</span></a><a class="ar-c" href="https://go.kokal.co/amz-e19fea13" target="_blank" rel="sponsored nofollow noopener"><img src="https://m.media-amazon.com/images/I/41ZMD3ry9ZL._AC_UY218_.jpg" alt="nutribullet Pro Personal Blender, Shakes, Smoothies, Food Prep, and Frozen Blending, 32 Ou" loading="lazy" width="160" height="86"><span class="ar-t">nutribullet Pro Personal Blender, Shakes, Smoothies, Food Prep, and Frozen Blending, 32 Ou</span><span class="ar-cta">View on Amazon →</span></a>
+<div class="ar-body"><a class="ar-c" href="https://go.kokal.co/amz-8d75e68f" target="_blank" rel="sponsored nofollow noopener"><img src="https://m.media-amazon.com/images/I/7160sKnK+lL._AC_UY218_.jpg" alt="Ninja Nutri-Plus Personal Blender, 900PW, (3) 20oz Cups, Silver, BN301 | 900-peak-watt pus" loading="lazy" width="160" height="86"><span class="ar-t">Ninja Nutri-Plus Personal Blender, 900PW, (3) 20oz Cups, Silver, BN301 | 900-peak-watt pus</span><span class="ar-cta">View on Amazon →</span></a><a class="ar-c" href="https://go.kokal.co/amz-91ff1b4c" target="_blank" rel="sponsored nofollow noopener"><img src="https://m.media-amazon.com/images/I/41NO7PbH49L._AC_UY218_.jpg" alt="nutribullet Pro Personal Blender, Shakes, Smoothies, Food Prep, and Frozen Blending, 32 Ou" loading="lazy" width="160" height="86"><span class="ar-t">nutribullet Pro Personal Blender, Shakes, Smoothies, Food Prep, and Frozen Blending, 32 Ou</span><span class="ar-cta">View on Amazon →</span></a><a class="ar-c" href="https://go.kokal.co/amz-e19fea13" target="_blank" rel="sponsored nofollow noopener"><img src="https://m.media-amazon.com/images/I/41ZMD3ry9ZL._AC_UY218_.jpg" alt="nutribullet Pro Personal Blender, Shakes, Smoothies, Food Prep, and Frozen Blending, 32 Ou" loading="lazy" width="160" height="86"><span class="ar-t">nutribullet Pro Personal Blender, Shakes, Smoothies, Food Prep, and Frozen Blending, 32 Ou</span><span class="ar-cta">View on Amazon →</span></a></div>
 <p class="ar-disc">As an Amazon Associate we earn from qualifying purchases.</p>
 </aside>
 <aside class="ar-rail ar-left" aria-label="Related offers">
@@ -170,6 +178,23 @@ footer a{color:var(--green);text-decoration:none}
 <p class="ar-disc" style="margin:0 0 8px">Ad · Affiliate links — we may earn a commission at no extra cost to you.</p>
 <a class="ar-c" href="https://www.digistore24.com/redir/48480/kokal1/" target="_blank" rel="sponsored nofollow noopener"><span class="ar-net">Ad · Digistore24</span><span class="ar-t">Encyclopedia of Power Foods</span><span class="ar-d">Food/healthy eating</span><span class="ar-cta">Learn more →</span></a><a class="ar-c" href="https://www.digistore24.com/redir/41805/kokal1/" target="_blank" rel="sponsored nofollow noopener"><span class="ar-net">Ad · Digistore24</span><span class="ar-t">Medicinal Garden Kit</span><span class="ar-d">Food/healthy eating</span><span class="ar-cta">Learn more →</span></a><a class="ar-c" href="https://www.digistore24.com/redir/40914/kokal1/" target="_blank" rel="sponsored nofollow noopener"><span class="ar-net">Ad · Digistore24</span><span class="ar-t">The Self-Sufficient Backyard</span><span class="ar-d">Food/healthy eating</span><span class="ar-cta">Learn more →</span></a>
 </aside>
+<script>
+(function(){
+ var r=document.querySelector('.ar-right'), f=document.querySelector('footer.site-footer')||document.querySelector('footer');
+ if(!r) return;
+ function fit(){
+  var narrow=window.innerWidth<=1460;
+  if(narrow){
+   r.classList.add('ar-inline');
+   if(f && f.parentNode && r.nextElementSibling!==f) f.parentNode.insertBefore(r,f);
+  } else {
+   r.classList.remove('ar-inline');
+   if(r.parentNode!==document.body) document.body.appendChild(r);
+  }
+ }
+ fit(); window.addEventListener('resize', fit);
+})();
+</script>
 <!-- AFF-RAILS:END -->
 </body>
 </html>
