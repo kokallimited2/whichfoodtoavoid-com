@@ -11,7 +11,7 @@
     "toasters",
     "stand-mixers"
   ],
-  "last_index": 3,
+  "last_index": 4,
   "categories": {
     "air-fryers": {
       "name": "Air Fryers",
@@ -499,6 +499,14 @@
         "url": "https://go.kokal.co/amz-aeac7b91"
       },
       {
+        "name": "Magnetic Knife Block with Built-in Sharpener, Double-Sided Countertop Magnetic Knife Holder, Holds Up to 12 Knives & Metal...",
+        "price": "$23.54",
+        "rating": "4.9",
+        "asin": "B0GD6XQ3QS",
+        "date_added": "28 December 2026",
+        "url": "https://go.kokal.co/amz-d1f81094"
+      },
+      {
         "name": "Gerlach Deco Black Knife Set Beech Wooden Block Knife Sharpener for Kitchen 5 Kinds of Knives Durable Hard Stainless Steel...",
         "price": "$86.16",
         "rating": "4.8",
@@ -657,14 +665,6 @@
         "asin": "B0DGG8R1T6",
         "date_added": "15 September 2026",
         "url": "https://go.kokal.co/amz-3582aae0"
-      },
-      {
-        "name": "CADABY 19 PCS Pink Kitchen Cooking Utensils Set Kitchen Tools Set | 6 Stainless Steel Knives, 11 Silicone Utensils with 1 ...",
-        "price": "$25.95",
-        "rating": "4.4",
-        "asin": "B0DGG91756",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-f9cf2e50"
       }
     ],
     "slow-cookers": [
@@ -859,22 +859,6 @@
         "asin": "B0GYSYSDJ9",
         "date_added": "15 September 2026",
         "url": "https://go.kokal.co/amz-821cabb9"
-      },
-      {
-        "name": "COSORI 9-in-1 Pressure Cooker 6QT",
-        "price": "80.99",
-        "rating": "4.8",
-        "asin": "B0BFX95J5P",
-        "date_added": "27 December 2026",
-        "url": "https://go.kokal.co/amz-d777b1bf"
-      },
-      {
-        "name": "Instant Pot Duo 7-in-1 Electric Pressure Cooker 6QT",
-        "price": "99.99",
-        "rating": "4.7",
-        "asin": "B00FLYWNYQ",
-        "date_added": "27 December 2026",
-        "url": "https://go.kokal.co/amz-79d94311"
       }
     ],
     "food-scales": [
@@ -2044,14 +2028,6 @@
   },
   "comparisons": [
     {
-      "category": "food-scales",
-      "file": "comparison-food-scales.html",
-      "title": "Etekcity Food Kitchen Scale vs Ozeri Touch: Which Should You Buy? (UK 2026)",
-      "date": "2026-12-18",
-      "product1": "Etekcity Food Kitchen Scale, Digital Grams and Ounces, 11lb",
-      "product2": "Ozeri Touch Digital Kitchen Scale (12 lbs Edition) in Tempered Glass"
-    },
-    {
       "category": "meat-thermometers",
       "file": "comparison-meat-thermometers.html",
       "title": "Alpha Grillers vs ThermoPro TP19H: Which Should You Buy? (UK 2026)",
@@ -2122,6 +2098,14 @@
       "date": "2026-12-27",
       "product1": "COSORI 9-in-1 Pressure Cooker 6QT",
       "product2": "Instant Pot Duo 7-in-1 Electric Pressure Cooker 6QT"
+    },
+    {
+      "category": "food-scales",
+      "file": "comparison-food-scales.html",
+      "title": "Etekcity Food Kitchen Scale vs Amazon Basics Digital Kitchen Scale: Which Should You Buy? (UK 2026)",
+      "date": "2026-12-28",
+      "product1": "Etekcity Food Kitchen Scale",
+      "product2": "Amazon Basics Digital Kitchen Scale"
     }
   ],
   "offers": [
