@@ -1,5 +1,5 @@
 {
-  "last_index": 5,
+  "last_index": 6,
   "posts": [
     {
       "slug": "hidden-sugar-uk-foods",
@@ -135,6 +135,11 @@
       "slug": "healthy-snacks-work-couch-blood-sugar",
       "title": "The Best Healthy Snacks for Work and the Couch That Won't Spike Your Blood Sugar",
       "date": "25 December 2026"
+    },
+    {
+      "slug": "how-much-protein-do-you-need-per-day",
+      "title": "How Much Protein Do You Need Per Day? Best Sources for Americans",
+      "date": "28 December 2026"
     }
   ]
 }
