@@ -11,7 +11,7 @@
     "toasters",
     "stand-mixers"
   ],
-  "last_index": 4,
+  "last_index": 5,
   "categories": {
     "air-fryers": {
       "name": "Air Fryers",
@@ -1247,6 +1247,22 @@
         "asin": "B0H68MTJV6",
         "date_added": "15 September 2026",
         "url": "https://go.kokal.co/amz-53aa2d61"
+      },
+      {
+        "name": "Alpha Grillers Meat Thermometer Digital",
+        "price": "12.31",
+        "rating": "4.8",
+        "asin": "B00S93EQUK",
+        "date_added": "29 December 2026",
+        "url": "https://go.kokal.co/amz-c8d07e8e"
+      },
+      {
+        "name": "ThermoPro Digital Instant Read Meat Thermometer",
+        "price": "13.99",
+        "rating": "4.7",
+        "asin": "B07XXSYLL8",
+        "date_added": "29 December 2026",
+        "url": "https://go.kokal.co/amz-4c5bd437"
       }
     ],
     "food-storage": [
@@ -2028,14 +2044,6 @@
   },
   "comparisons": [
     {
-      "category": "meat-thermometers",
-      "file": "comparison-meat-thermometers.html",
-      "title": "Alpha Grillers vs ThermoPro TP19H: Which Should You Buy? (UK 2026)",
-      "date": "2026-12-19",
-      "product1": "Alpha Grillers Instant Read Meat Thermometer Digital",
-      "product2": "ThermoPro TP19H Digital Meat Thermometer"
-    },
-    {
       "category": "food-storage",
       "file": "comparison-food-storage.html",
       "title": "Rubbermaid Brilliance Glass Food Storage Containers vs Vtopmart 8 Pack Glass Food Storage Containers: Which Should You Buy? (UK 2026)",
@@ -2106,6 +2114,14 @@
       "date": "2026-12-28",
       "product1": "Etekcity Food Kitchen Scale",
       "product2": "Amazon Basics Digital Kitchen Scale"
+    },
+    {
+      "category": "meat-thermometers",
+      "file": "comparison-meat-thermometers.html",
+      "title": "Alpha Grillers vs ThermoPro TP19H: Which Should You Buy? (UK 2026)",
+      "date": "2026-12-29",
+      "product1": "Alpha Grillers Meat Thermometer Digital",
+      "product2": "ThermoPro Digital Instant Read Meat Thermometer"
     }
   ],
   "offers": [
