@@ -11,7 +11,7 @@
     "toasters",
     "stand-mixers"
   ],
-  "last_index": 5,
+  "last_index": 6,
   "categories": {
     "air-fryers": {
       "name": "Air Fryers",
@@ -1247,22 +1247,6 @@
         "asin": "B0H68MTJV6",
         "date_added": "15 September 2026",
         "url": "https://go.kokal.co/amz-53aa2d61"
-      },
-      {
-        "name": "Alpha Grillers Meat Thermometer Digital",
-        "price": "12.31",
-        "rating": "4.8",
-        "asin": "B00S93EQUK",
-        "date_added": "29 December 2026",
-        "url": "https://go.kokal.co/amz-c8d07e8e"
-      },
-      {
-        "name": "ThermoPro Digital Instant Read Meat Thermometer",
-        "price": "13.99",
-        "rating": "4.7",
-        "asin": "B07XXSYLL8",
-        "date_added": "29 December 2026",
-        "url": "https://go.kokal.co/amz-4c5bd437"
       }
     ],
     "food-storage": [
@@ -1457,6 +1441,22 @@
         "asin": "B0D4M1SMPR",
         "date_added": "15 September 2026",
         "url": "https://go.kokal.co/amz-65eb189b"
+      },
+      {
+        "name": "Vtopmart 8 Pack Glass Food Storage Containers with Airtight Lids",
+        "price": "21.99",
+        "rating": "4.4",
+        "asin": "B0B9S5HZ26",
+        "date_added": "30 December 2026",
+        "url": "https://go.kokal.co/amz-ad393a7b"
+      },
+      {
+        "name": "Rubbermaid Brilliance Tritan Plastic Food Storage Containers BPA Free Airtight Lids",
+        "price": "24.99",
+        "rating": "4.7",
+        "asin": "B079M8FPTW",
+        "date_added": "30 December 2026",
+        "url": "https://go.kokal.co/amz-d743e014"
       }
     ],
     "coffee-makers": [
@@ -1831,20 +1831,20 @@
         "url": "https://go.kokal.co/amz-903b8c73"
       },
       {
+        "name": "Hamilton Beach 2 Slice Toaster with Extra-Wide Slots, Bagel Setting, Toast Boost, Slide-Out Crumb Tray, Auto-Shutoff & Can...",
+        "price": "$23.03",
+        "rating": "4.2",
+        "asin": "B09G24YVNG",
+        "date_added": "30 December 2026",
+        "url": "https://go.kokal.co/amz-dc328ecf"
+      },
+      {
         "name": "BLACK+DECKER 6-Slice Air Fry Toaster Oven, 5-in-1 Countertop Oven | Large toaster oven with air fry, EvenToast technology ...",
         "price": "$78.58",
         "rating": "4.2",
         "asin": "B0B4T992R8",
         "date_added": "19 December 2026",
         "url": "https://go.kokal.co/amz-7e02de56"
-      },
-      {
-        "name": "Hamilton Beach 2-in-1 Countertop Toaster Oven & Long Slot 2 Slice Toaster | Versatile Toasting & Baking | Auto Shut Off | ...",
-        "price": "$64.99",
-        "rating": "4.2",
-        "asin": "B0G5S171J6",
-        "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-cf4130f7"
       }
     ],
     "stand-mixers": [
@@ -2044,14 +2044,6 @@
   },
   "comparisons": [
     {
-      "category": "food-storage",
-      "file": "comparison-food-storage.html",
-      "title": "Rubbermaid Brilliance Glass Food Storage Containers vs Vtopmart 8 Pack Glass Food Storage Containers: Which Should You Buy? (UK 2026)",
-      "date": "2026-12-20",
-      "product1": "Rubbermaid Brilliance Glass Food Storage Containers",
-      "product2": "Vtopmart 8 Pack Glass Food Storage Containers"
-    },
-    {
       "category": "coffee-makers",
       "file": "comparison-coffee-makers.html",
       "title": "BLACK+DECKER 12-Cup Coffee Maker vs Breville Barista Express: Which Should You Buy? (UK 2026)",
@@ -2122,6 +2114,14 @@
       "date": "2026-12-29",
       "product1": "Alpha Grillers Meat Thermometer Digital",
       "product2": "ThermoPro Digital Instant Read Meat Thermometer"
+    },
+    {
+      "category": "food-storage",
+      "file": "comparison-food-storage.html",
+      "title": "Vtopmart 8 Pack Glass vs Rubbermaid Brilliance: Which Should You Buy? (UK 2026)",
+      "date": "2026-12-30",
+      "product1": "Vtopmart 8 Pack Glass Food Storage Containers with Airtight Lids",
+      "product2": "Rubbermaid Brilliance Tritan Plastic Food Storage Containers BPA Free Airtight Lids"
     }
   ],
   "offers": [
