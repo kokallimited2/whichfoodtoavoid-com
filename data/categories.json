@@ -18,70 +18,70 @@
       "icon": "\ud83c\udf5f",
       "slug": "air-fryers",
       "desc": "Healthy frying with little to no oil",
-      "affiliate_tag": "kokal08-20"
+      "affiliate_tag": ""
     },
     "blenders": {
       "name": "Blenders & Smoothie Makers",
       "icon": "\ud83e\udd64",
       "slug": "blenders",
       "desc": "Smoothies, soups, and sauces",
-      "affiliate_tag": "kokal08-20"
+      "affiliate_tag": ""
     },
     "knife-sets": {
       "name": "Knife Sets",
       "icon": "\ud83d\udd2a",
       "slug": "knife-sets",
       "desc": "Professional-grade kitchen knives",
-      "affiliate_tag": "kokal08-20"
+      "affiliate_tag": ""
     },
     "slow-cookers": {
       "name": "Slow Cookers & Pressure Cookers",
       "icon": "\ud83c\udf72",
       "slug": "slow-cookers",
       "desc": "Set it and forget it cooking",
-      "affiliate_tag": "kokal08-20"
+      "affiliate_tag": ""
     },
     "food-scales": {
       "name": "Kitchen Scales",
       "icon": "\u2696\ufe0f",
       "slug": "food-scales",
       "desc": "Precision weighing for perfect results",
-      "affiliate_tag": "kokal08-20"
+      "affiliate_tag": ""
     },
     "meat-thermometers": {
       "name": "Meat Thermometers",
       "icon": "\ud83c\udf21\ufe0f",
       "slug": "meat-thermometers",
       "desc": "Perfectly cooked meat every time",
-      "affiliate_tag": "kokal08-20"
+      "affiliate_tag": ""
     },
     "food-storage": {
       "name": "Food Storage Containers",
       "icon": "\ud83d\udce6",
       "slug": "food-storage",
       "desc": "Keep food fresh and organized",
-      "affiliate_tag": "kokal08-20"
+      "affiliate_tag": ""
     },
     "coffee-makers": {
       "name": "Coffee Machines",
       "icon": "\u2615",
       "slug": "coffee-makers",
       "desc": "Bean-to-cup, espresso, and filter",
-      "affiliate_tag": "kokal08-20"
+      "affiliate_tag": ""
     },
     "toasters": {
       "name": "Toasters",
       "icon": "\ud83c\udf5e",
       "slug": "toasters",
       "desc": "Perfect toast every morning",
-      "affiliate_tag": "kokal08-20"
+      "affiliate_tag": ""
     },
     "stand-mixers": {
       "name": "Stand Mixers",
       "icon": "\ud83e\udd63",
       "slug": "stand-mixers",
       "desc": "Bake like a pro",
-      "affiliate_tag": "kokal08-20"
+      "affiliate_tag": ""
     }
   },
   "products": {
@@ -92,7 +92,7 @@
         "rating": "4.8",
         "asin": "B0C33CHG99",
         "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-b55b402a"
+        "url": "https://www.amazon.com/dp/B0C33CHG99"
       },
       {
         "name": "Ninja Air Fryer Pro XL 6-in-1 with 6.5 QT Capacity",
@@ -100,7 +100,7 @@
         "rating": "4.8",
         "asin": "B0CS3V8M9H",
         "date_added": "21 October 2026",
-        "url": "https://go.kokal.co/amz-51a65b96"
+        "url": "https://www.amazon.com/dp/B0CS3V8M9H"
       },
       {
         "name": "COSORI TurboBlaze 9-in-1 Air Fryer 6 Qt",
@@ -108,7 +108,7 @@
         "rating": "4.8",
         "asin": "B0DY1C8J81",
         "date_added": "21 October 2026",
-        "url": "https://go.kokal.co/amz-b4e56cdb"
+        "url": "https://www.amazon.com/dp/B0DY1C8J81"
       },
       {
         "name": "Ninja Air Fryer, 4 Qt, 4-in-1, Black/Grey, AF101 | Crisps, roasts, reheats, dehydrates, 1550W, High-gloss finish, Fits 2 l...",
@@ -116,7 +116,7 @@
         "rating": "4.7",
         "asin": "B07FDJMC9Q",
         "date_added": "23 December 2026",
-        "url": "https://go.kokal.co/amz-8ace3613"
+        "url": "https://www.amazon.com/dp/B07FDJMC9Q"
       },
       {
         "name": "Ninja Air Fryer Pro 5 Qt",
@@ -124,7 +124,7 @@
         "rating": "4.7",
         "asin": "B0CSZ7WBYW",
         "date_added": "30 September 2026",
-        "url": "https://go.kokal.co/amz-deecacfd"
+        "url": "https://www.amazon.com/dp/B0CSZ7WBYW"
       },
       {
         "name": "Cuisinart Air Fryer, 4.5-Quart Basket Fryer with 4 Cooking Functions to Air Fry, Roast, Bake, and Keep Warm, 4 Airfryer Pr...",
@@ -132,7 +132,7 @@
         "rating": "4.7",
         "asin": "B0D98VT7VX",
         "date_added": "23 December 2026",
-        "url": "https://go.kokal.co/amz-7d05969e"
+        "url": "https://www.amazon.com/dp/B0D98VT7VX"
       },
       {
         "name": "Instant Pot Vortex Plus Mini 4 Qt 6-in-1 Air Fryer, Stainless Steel | Crisps, broils, roasts, dehydrates, bakes and reheat...",
@@ -140,7 +140,7 @@
         "rating": "4.6",
         "asin": "B08R6KMBQT",
         "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-fcc26bc7"
+        "url": "https://www.amazon.com/dp/B08R6KMBQT"
       },
       {
         "name": "Instant Vortex Plus 6-Quart Air Fryer",
@@ -148,7 +148,7 @@
         "rating": "4.6",
         "asin": "B096N3FTZP",
         "date_added": "24 December 2026",
-        "url": "https://go.kokal.co/amz-4e32404d"
+        "url": "https://www.amazon.com/dp/B096N3FTZP"
       },
       {
         "name": "Gourmia Air Fryer - 6 Qt Basket Capacity, 12 Cooking Presets, Black | Digital Display, Touch Controls, 90\u2013400\u00b0F Adjustable...",
@@ -156,7 +156,7 @@
         "rating": "4.6",
         "asin": "B09MR49K1D",
         "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-90fe61b3"
+        "url": "https://www.amazon.com/dp/B09MR49K1D"
       },
       {
         "name": "Gourmia Air Fryer - 4 Qt Basket Capacity, 12 Cooking Presets, Black | Digital Display, Touch Controls, 90\u2013400\u00b0F Adjustable...",
@@ -164,7 +164,7 @@
         "rating": "4.6",
         "asin": "B0CH3XC7NP",
         "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-841ad46e"
+        "url": "https://www.amazon.com/dp/B0CH3XC7NP"
       },
       {
         "name": "Chefman Air Fryer \u2013 4 QT Compact Airfryer for Quick & Easy Meals in Minutes, Features Hi-Fry Technology for Extra Crisp, T...",
@@ -172,7 +172,7 @@
         "rating": "4.6",
         "asin": "B0CNY1F31S",
         "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-7356f589"
+        "url": "https://www.amazon.com/dp/B0CNY1F31S"
       },
       {
         "name": "Chefman Air Fryer \u2013 6 QT Compact Airfryer for Quick & Easy Meals in Minutes, Features Hi-Fry Technology for Extra Crisp, T...",
@@ -180,7 +180,7 @@
         "rating": "4.6",
         "asin": "B0CNY1YVDD",
         "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-8b5d7802"
+        "url": "https://www.amazon.com/dp/B0CNY1YVDD"
       },
       {
         "name": "Chefman Air Fryer \u2013 4 QT Compact Airfryer for Quick & Easy Meals, Features Hi-Fry Technology for Extra Crisp, Easy-View Wi...",
@@ -188,7 +188,7 @@
         "rating": "4.6",
         "asin": "B0D5FRXYMJ",
         "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-8919ed00"
+        "url": "https://www.amazon.com/dp/B0D5FRXYMJ"
       },
       {
         "name": "Chefman Air Fryer \u2013 6 QT Compact Airfryer for Quick & Easy Meals, Features Hi-Fry Technology for Extra Crisp, Easy-View Wi...",
@@ -196,7 +196,7 @@
         "rating": "4.6",
         "asin": "B0D5FX6VRL",
         "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-cb664c06"
+        "url": "https://www.amazon.com/dp/B0D5FX6VRL"
       },
       {
         "name": "COMFEE' Compact 2.1-Quart Mini Air Fryer for Small Kitchens, Black | Compact size, knob control, perfect for 1\u20132 servings,...",
@@ -204,7 +204,7 @@
         "rating": "4.6",
         "asin": "B0D86FNKDK",
         "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-36130180"
+        "url": "https://www.amazon.com/dp/B0D86FNKDK"
       },
       {
         "name": "bella Fits-Anywhere\u2122 6qt Slim Air Fryer with Non-Toxic Coating, Plum",
@@ -212,7 +212,7 @@
         "rating": "4.6",
         "asin": "B0DPNH2JPS",
         "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-b6dec7e4"
+        "url": "https://www.amazon.com/dp/B0DPNH2JPS"
       },
       {
         "name": "bella Fits-Anywhere\u2122 6qt Slim Air Fryer, Non-Toxic Coating, Oatmilk",
@@ -220,7 +220,7 @@
         "rating": "4.6",
         "asin": "B0DPNJKMPX",
         "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-ff4e99ce"
+        "url": "https://www.amazon.com/dp/B0DPNJKMPX"
       },
       {
         "name": "Instant Pot 4Qt VORTEX 6-in-1 Mini Air Fryer, Custom Program Options, Air Fry, Broil, Roast, Dehydrate, Bake, Reheat, Sea ...",
@@ -228,7 +228,7 @@
         "rating": "4.6",
         "asin": "B0F9B3ZV61",
         "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-0be36b97"
+        "url": "https://www.amazon.com/dp/B0F9B3ZV61"
       },
       {
         "name": "Instant Pot 4Qt Vortex 6-in-1 Mini Air Fryer, Custom Program Options, Air Fry, Broil, Roast, Dehydrate, Bake, Reheat, Blac...",
@@ -236,7 +236,7 @@
         "rating": "4.6",
         "asin": "B0F9B4YCZF",
         "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-9594412a"
+        "url": "https://www.amazon.com/dp/B0F9B4YCZF"
       },
       {
         "name": "Sweetcrispy Air Fryer 6 Quarts with Window, 12-in-1 Square Airfryer Oven for Family, 400\u00b0F Rapid Air Crispy Technology, Ro...",
@@ -244,7 +244,7 @@
         "rating": "4.6",
         "asin": "B0H4LFMYZB",
         "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-81d46835"
+        "url": "https://www.amazon.com/dp/B0H4LFMYZB"
       },
       {
         "name": "bella Fits-anywhere\u2122 Slim 4qt Air Fryer, Non-Toxic Ceramic Coating, Oatmilk | 3.3 lb basket. Non-toxic ceramic coating for...",
@@ -252,7 +252,7 @@
         "rating": "4.5",
         "asin": "B0CYJDVT31",
         "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-fa93e6ac"
+        "url": "https://www.amazon.com/dp/B0CYJDVT31"
       },
       {
         "name": "bella Fits-anywhere\u2122 Slim 4qt Air Fryer, Non-Toxic Coating, Surf | 3.3 lb basket. Non-toxic ceramic coating for safe, heal...",
@@ -260,7 +260,7 @@
         "rating": "4.5",
         "asin": "B0CZPGFCKZ",
         "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-80522528"
+        "url": "https://www.amazon.com/dp/B0CZPGFCKZ"
       },
       {
         "name": "Cuisinart Air Fryer, 2.6-Quart Compact Basket Fryer with 3 Cooking Functions to Air Fry, Roast, and Bake, 3 Airfryer Prese...",
@@ -268,7 +268,7 @@
         "rating": "4.5",
         "asin": "B0D98WLVTB",
         "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-f7c00eea"
+        "url": "https://www.amazon.com/dp/B0D98WLVTB"
       },
       {
         "name": "CHEFMAN 2 Qt Mini Air Fryer \u2013 Digital Space-Saving Compact Air Fryer with Nonstick and Dishwasher Safe Basket, Quick & Eas...",
@@ -276,7 +276,7 @@
         "rating": "4.5",
         "asin": "B0DC11YH4J",
         "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-a6a05c8a"
+        "url": "https://www.amazon.com/dp/B0DC11YH4J"
       }
     ],
     "blenders": [
@@ -286,7 +286,7 @@
         "rating": "4.8",
         "asin": "B0HFTH226D",
         "date_added": "19 December 2026",
-        "url": "https://go.kokal.co/amz-8535ad63"
+        "url": "https://www.amazon.com/dp/B0HFTH226D"
       },
       {
         "name": "Ninja Professional Blender",
@@ -294,7 +294,7 @@
         "rating": "4.7",
         "asin": "B01L6UJRC4",
         "date_added": "12 October 2026",
-        "url": "https://go.kokal.co/amz-f775facc"
+        "url": "https://www.amazon.com/dp/B01L6UJRC4"
       },
       {
         "name": "Ninja Professional Plus Blender",
@@ -302,7 +302,7 @@
         "rating": "4.7",
         "asin": "B0855B5Z6F",
         "date_added": "12 October 2026",
-        "url": "https://go.kokal.co/amz-39ae88d6"
+        "url": "https://www.amazon.com/dp/B0855B5Z6F"
       },
       {
         "name": "Ninja Foodi Personal Blender and Smoothie Maker, 1200PW, SS101 | smartTORQUE motor, Smooth nutrient extractor, (2) 24-oz c...",
@@ -310,7 +310,7 @@
         "rating": "4.7",
         "asin": "B08C1DJNR2",
         "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-054194b6"
+        "url": "https://www.amazon.com/dp/B08C1DJNR2"
       },
       {
         "name": "Ninja Fit Compact Personal Blender QB3001SS",
@@ -318,7 +318,7 @@
         "rating": "4.6",
         "asin": "B01FHOWYA2",
         "date_added": "22 October 2026",
-        "url": "https://go.kokal.co/amz-7ed213ff"
+        "url": "https://www.amazon.com/dp/B01FHOWYA2"
       },
       {
         "name": "NutriBullet Personal Blender NBR-0601WM",
@@ -326,7 +326,7 @@
         "rating": "4.6",
         "asin": "B07CTBHQZK",
         "date_added": "22 October 2026",
-        "url": "https://go.kokal.co/amz-b8ed9b90"
+        "url": "https://www.amazon.com/dp/B07CTBHQZK"
       },
       {
         "name": "Ninja Nutri-Blender Pro with Auto iQ, 1100PW, (2) 24oz Cups, BN401 | 1100-peak-watt motor + 2 Auto-iQ programs for smoothi...",
@@ -334,7 +334,7 @@
         "rating": "4.6",
         "asin": "B08QXJ31WR",
         "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-235cbc9b"
+        "url": "https://www.amazon.com/dp/B08QXJ31WR"
       },
       {
         "name": "Ninja Nutri-Plus Personal Blender, 900PW, (3) 20oz Cups, Silver, BN301 | 900-peak-watt push-to-blend motor for smoothies &...",
@@ -342,7 +342,7 @@
         "rating": "4.6",
         "asin": "B08QZWDLP4",
         "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-3f537397"
+        "url": "https://www.amazon.com/dp/B08QZWDLP4"
       },
       {
         "name": "nutribullet Blender Combo 1200W",
@@ -350,7 +350,7 @@
         "rating": "4.6",
         "asin": "B0BRDJ28B7",
         "date_added": "15 December 2026",
-        "url": "https://go.kokal.co/amz-1bad409b"
+        "url": "https://www.amazon.com/dp/B0BRDJ28B7"
       },
       {
         "name": "Vitamix Propel 750",
@@ -358,7 +358,7 @@
         "rating": "4.6",
         "asin": "B0C8PH9Z2H",
         "date_added": "15 December 2026",
-        "url": "https://go.kokal.co/amz-ebb393fe"
+        "url": "https://www.amazon.com/dp/B0C8PH9Z2H"
       },
       {
         "name": "Vitamix Ascent X4 Blender",
@@ -366,7 +366,7 @@
         "rating": "4.6",
         "asin": "B0D9ZVZWKX",
         "date_added": "01 October 2026",
-        "url": "https://go.kokal.co/amz-9099a66f"
+        "url": "https://www.amazon.com/dp/B0D9ZVZWKX"
       },
       {
         "name": "Ninja BlendBOSS Personal Blender, 26oz Tumbler, 1200PW, Stone Mint, DB351ST | 1200-peak-watt BlendBOSS crushes ice to sno...",
@@ -374,7 +374,7 @@
         "rating": "4.6",
         "asin": "B0FSGDNFJY",
         "date_added": "19 December 2026",
-        "url": "https://go.kokal.co/amz-382bfa86"
+        "url": "https://www.amazon.com/dp/B0FSGDNFJY"
       },
       {
         "name": "Ninja BlendBOSS Personal Blender, 26oz Tumbler, 1200PW, Cyberspace, DB351CY | 1200-peak-watt BlendBOSS crushes ice to sno...",
@@ -382,7 +382,7 @@
         "rating": "4.6",
         "asin": "B0FSGSYF79",
         "date_added": "20 December 2026",
-        "url": "https://go.kokal.co/amz-2c64640c"
+        "url": "https://www.amazon.com/dp/B0FSGSYF79"
       },
       {
         "name": "Ninja BlendBOSS Personal Blender, 26oz Tumbler, 1200PW, Pink, DB351PK1BRN | 1200-peak-watt BlendBOSS crushes ice to snow. ...",
@@ -390,7 +390,7 @@
         "rating": "4.6",
         "asin": "B0GN3B6B51",
         "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-da1b881d"
+        "url": "https://www.amazon.com/dp/B0GN3B6B51"
       },
       {
         "name": "Ninja Nutri-Plus Personal Blender, 900PW, (3) 20oz Cups, Blue, BN301BLBRN | 900-peak-watt push-to-blend motor, smoothies a...",
@@ -398,7 +398,7 @@
         "rating": "4.6",
         "asin": "B0HC753Q29",
         "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-3ef7bf5e"
+        "url": "https://www.amazon.com/dp/B0HC753Q29"
       },
       {
         "name": "Ninja Nutri-Plus Personal Blender, 900PW, (3) 20oz Cups, Pink, BN301PKBRN | 900-peak-watt push-to-blend motor, smoothies a...",
@@ -406,7 +406,7 @@
         "rating": "4.6",
         "asin": "B0HC7BQSH2",
         "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-8a31ec26"
+        "url": "https://www.amazon.com/dp/B0HC7BQSH2"
       },
       {
         "name": "Ninja Mega Kitchen System 1500W",
@@ -414,7 +414,7 @@
         "rating": "4.5",
         "asin": "B079ZBGQCG",
         "date_added": "01 October 2026",
-        "url": "https://go.kokal.co/amz-75b09918"
+        "url": "https://www.amazon.com/dp/B079ZBGQCG"
       },
       {
         "name": "nutribullet Pro+ Personal Blender 1200W \u2013 Pulse Function, Auto Shut-Off, Nutrient Extractor for Smoothies, Shakes & Salsas...",
@@ -422,7 +422,7 @@
         "rating": "4.5",
         "asin": "B0BS76NRG3",
         "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-053da5cb"
+        "url": "https://www.amazon.com/dp/B0BS76NRG3"
       },
       {
         "name": "Sangcon 1000W Powerful Personal Smoothies Blender Frozen Fruit Ice Crushing | 3 To-Go Cups (37/32/22 oz) BPA-Free, 6-Leaf ...",
@@ -430,7 +430,7 @@
         "rating": "4.5",
         "asin": "B0D62BG33C",
         "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-d7c5b795"
+        "url": "https://www.amazon.com/dp/B0D62BG33C"
       },
       {
         "name": "nutribullet Pro Personal Blender, Shakes, Smoothies, Food Prep, and Frozen Blending, 32 Ounce Cup, 24 Ounce Cup, Flip-top ...",
@@ -438,7 +438,7 @@
         "rating": "4.5",
         "asin": "B0FJF3P5GV",
         "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-1b5bb0af"
+        "url": "https://www.amazon.com/dp/B0FJF3P5GV"
       },
       {
         "name": "nutribullet Pro Personal Blender, Shakes, Smoothies, Food Prep, and Frozen Blending, 32 Ounce Cup, 24 Ounce Cup, Flip-top ...",
@@ -446,7 +446,7 @@
         "rating": "4.5",
         "asin": "B0FRH7FG25",
         "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-c4b4814a"
+        "url": "https://www.amazon.com/dp/B0FRH7FG25"
       },
       {
         "name": "nutribullet\u00ae Turbo Personal Blender, 1000 Watt, Gunmetal, NB50400 | Perfect for Shakes, Smoothies, Food Prep, and Frozen B...",
@@ -454,7 +454,7 @@
         "rating": "4.5",
         "asin": "B0GZJ28GWJ",
         "date_added": "26 December 2026",
-        "url": "https://go.kokal.co/amz-51f8ea31"
+        "url": "https://www.amazon.com/dp/B0GZJ28GWJ"
       },
       {
         "name": "nutribullet\u00ae Turbo Tumbler Edition, Personal Blender, Dune Beige, NB30400DB | 1000 Watt Blender with 24 ounce tumbler cup ...",
@@ -462,7 +462,7 @@
         "rating": "4.5",
         "asin": "B0H8579ZH9",
         "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-2c9aeee4"
+        "url": "https://www.amazon.com/dp/B0H8579ZH9"
       },
       {
         "name": "nutribullet\u00ae Turbo Tumbler Edition, Personal Blender, White, NB30400AW | 1000 Watt Blender with 24 ounce tumbler cup perfe...",
@@ -470,7 +470,7 @@
         "rating": "4.5",
         "asin": "B0H859Y2P4",
         "date_added": "18 December 2026",
-        "url": "https://go.kokal.co/amz-f693d009"
+        "url": "https://www.amazon.com/dp/B0H859Y2P4"
       }
     ],
     "knife-sets": [
@@ -480,7 +480,7 @@
         "rating": "5.0",
         "asin": "B0GJ5BLCDP",
         "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-4846f04c"
+        "url": "https://www.amazon.com/dp/B0GJ5BLCDP"
       },
       {
         "name": "Hampton Forge 897546 Keen 5-Piece Acacia Bristle Block Cutlery Set by Tomodachi",
@@ -488,7 +488,7 @@
         "rating": "4.9",
         "asin": "B0DLKDH43D",
         "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-e08f5bc8"
+        "url": "https://www.amazon.com/dp/B0DLKDH43D"
       },
       {
         "name": "Pailexin Magnetic Knife Block Without Knives\u2014Black, Stainless Steel, 12\" | Double-Sided Magnetic Knife Holder Stand with S...",
@@ -496,7 +496,7 @@
         "rating": "4.9",
         "asin": "B0F6LJWTVK",
         "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-aeac7b91"
+        "url": "https://www.amazon.com/dp/B0F6LJWTVK"
       },
       {
         "name": "Magnetic Knife Block with Built-in Sharpener, Double-Sided Countertop Magnetic Knife Holder, Holds Up to 12 Knives & Metal...",
@@ -504,7 +504,7 @@
         "rating": "4.9",
         "asin": "B0GD6XQ3QS",
         "date_added": "28 December 2026",
-        "url": "https://go.kokal.co/amz-d1f81094"
+        "url": "https://www.amazon.com/dp/B0GD6XQ3QS"
       },
       {
         "name": "Gerlach Deco Black Knife Set Beech Wooden Block Knife Sharpener for Kitchen 5 Kinds of Knives Durable Hard Stainless Steel...",
@@ -512,7 +512,7 @@
         "rating": "4.8",
         "asin": "B09S3LJW6Z",
         "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-1c7d9208"
+        "url": "https://www.amazon.com/dp/B09S3LJW6Z"
       },
       {
         "name": "Astercook Knife Set for Kitchen with Block and Sharpener 15pcs German",
@@ -520,7 +520,7 @@
         "rating": "4.8",
         "asin": "B0C1YBPJ43",
         "date_added": "23 October 2026",
-        "url": "https://go.kokal.co/amz-3a56a5ab"
+        "url": "https://www.amazon.com/dp/B0C1YBPJ43"
       },
       {
         "name": "Cutluxe Kitchen Knife Set, 5-Piece Artisan Series",
@@ -528,7 +528,7 @@
         "rating": "4.8",
         "asin": "B0CB6L31LZ",
         "date_added": "16 September 2026",
-        "url": "https://go.kokal.co/amz-4b1edd67"
+        "url": "https://www.amazon.com/dp/B0CB6L31LZ"
       },
       {
         "name": "Astercook Knife Set, 13 Pieces",
@@ -536,7 +536,7 @@
         "rating": "4.8",
         "asin": "B0D9B96TBX",
         "date_added": "16 September 2026",
-        "url": "https://go.kokal.co/amz-2ee6498a"
+        "url": "https://www.amazon.com/dp/B0D9B96TBX"
       },
       {
         "name": "Dmore magnetic knife block without knives, 360\u00b0 rotatable black magnet knife holder stand made of stainless steel, Extra L...",
@@ -544,7 +544,7 @@
         "rating": "4.8",
         "asin": "B0FPCQJGGD",
         "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-fd2c569c"
+        "url": "https://www.amazon.com/dp/B0FPCQJGGD"
       },
       {
         "name": "Astercook Knife Set, 13-Piece Kitchen Knives Set with 6 Blade Guards",
@@ -552,7 +552,7 @@
         "rating": "4.8",
         "asin": "B0GDWDLLVD",
         "date_added": "26 December 2026",
-        "url": "https://go.kokal.co/amz-6ad3f71c"
+        "url": "https://www.amazon.com/dp/B0GDWDLLVD"
       },
       {
         "name": "Astercook 15-Piece German Steel Kitchen Knife Set with Built-in Sharpener",
@@ -560,7 +560,7 @@
         "rating": "4.8",
         "asin": "B0GTV7FZJT",
         "date_added": "13 October 2026",
-        "url": "https://go.kokal.co/amz-cf1d321c"
+        "url": "https://www.amazon.com/dp/B0GTV7FZJT"
       },
       {
         "name": "AmazonBasics Color-Coded Dishwasher Safe Kitchen Knife Set, 12-Piece",
@@ -568,7 +568,7 @@
         "rating": "4.7",
         "asin": "B01B3GARVG",
         "date_added": "13 October 2026",
-        "url": "https://go.kokal.co/amz-85f66db8"
+        "url": "https://www.amazon.com/dp/B01B3GARVG"
       },
       {
         "name": "RAXCO Kitchen Utensils,18-Piece Cooking Utensils and Kitchen Knife Set,Gray | Food-grade Silicone Heat-safe to 410\u00b0F, Deta...",
@@ -576,7 +576,7 @@
         "rating": "4.7",
         "asin": "B092M1NCGT",
         "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-7356cb7b"
+        "url": "https://www.amazon.com/dp/B092M1NCGT"
       },
       {
         "name": "Jamie Oliver by Tefal 5-Piece Kitchen Knife Set, German Stainless Steel, Ice-Hardened Blades, Comfortable Grip \u2013 K267S556",
@@ -584,7 +584,7 @@
         "rating": "4.7",
         "asin": "B09W34H4HQ",
         "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-6d8a674b"
+        "url": "https://www.amazon.com/dp/B09W34H4HQ"
       },
       {
         "name": "Astercook Knife Set, 6-Piece Kitchen Knife Set with Block",
@@ -592,7 +592,7 @@
         "rating": "4.7",
         "asin": "B0G8HTRKQG",
         "date_added": "23 October 2026",
-        "url": "https://go.kokal.co/amz-75958e5c"
+        "url": "https://www.amazon.com/dp/B0G8HTRKQG"
       },
       {
         "name": "Cuisinart 15-Piece Triple Rivet Forged Knife Set with Block",
@@ -600,7 +600,7 @@
         "rating": "4.6",
         "asin": "B01ALYD1WI",
         "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-5f2fd419"
+        "url": "https://www.amazon.com/dp/B01ALYD1WI"
       },
       {
         "name": "McCook Kitchen Knife Set 15PC Knife Block Set with Built-in Sharpener",
@@ -608,7 +608,7 @@
         "rating": "4.6",
         "asin": "B07RTH8LM7",
         "date_added": "26 December 2026",
-        "url": "https://go.kokal.co/amz-668d453b"
+        "url": "https://www.amazon.com/dp/B07RTH8LM7"
       },
       {
         "name": "RedCall Kitchen Knife Holder,Stainless Steel Universal Knife Block Without Knives for Countertop,Modern Knife Utensil Hold...",
@@ -616,7 +616,7 @@
         "rating": "4.6",
         "asin": "B08VJ9W4Y3",
         "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-b5ec2101"
+        "url": "https://www.amazon.com/dp/B08VJ9W4Y3"
       },
       {
         "name": "MAD SHARK 11Pcs Kitchen Knife Block Set with Drawer Organizer and Sharpener | Multi\u2011element Composite Stainless Steel Blad...",
@@ -624,7 +624,7 @@
         "rating": "4.6",
         "asin": "B0G25CLNYX",
         "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-a014226d"
+        "url": "https://www.amazon.com/dp/B0G25CLNYX"
       },
       {
         "name": "MAD SHARK 8Pcs In-Drawer Kitchen Knife Block Set with Storage Box | Multi\u2011element Composite Stainless Steel Blades, Suprem...",
@@ -632,7 +632,7 @@
         "rating": "4.6",
         "asin": "B0GQLFTZLD",
         "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-fc9bd3eb"
+        "url": "https://www.amazon.com/dp/B0GQLFTZLD"
       },
       {
         "name": "KitchenCraft 3-Piece Kitchen Scissors Set and Storage Block",
@@ -640,7 +640,7 @@
         "rating": "4.5",
         "asin": "B000YJER92",
         "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-d4572397"
+        "url": "https://www.amazon.com/dp/B000YJER92"
       },
       {
         "name": "Arcos 6 Piece Kitchen Knife Set with Block. 5 Chef Knives and 1 Scissors of Stainless Steel and Ergonomic Polypropylene Ha...",
@@ -648,7 +648,7 @@
         "rating": "4.5",
         "asin": "B005LR72SK",
         "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-33590829"
+        "url": "https://www.amazon.com/dp/B005LR72SK"
       },
       {
         "name": "Henckels 14-Piece Statement Self-Sharpening Knife Block Set",
@@ -656,7 +656,7 @@
         "rating": "4.5",
         "asin": "B07FM9Y8VS",
         "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-a93b7d5b"
+        "url": "https://www.amazon.com/dp/B07FM9Y8VS"
       },
       {
         "name": "CADABY 19 PCS Black Kitchen Cooking Utensils Set Kitchen Tools Set | 6 Stainless Steel Knives, 11 Silicone Utensils with 1...",
@@ -664,7 +664,7 @@
         "rating": "4.4",
         "asin": "B0DGG8R1T6",
         "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-3582aae0"
+        "url": "https://www.amazon.com/dp/B0DGG8R1T6"
       }
     ],
     "slow-cookers": [
@@ -674,7 +674,7 @@
         "rating": "4.8",
         "asin": "B0BFX95J5P",
         "date_added": "24 October 2026",
-        "url": "https://go.kokal.co/amz-4e626ba6"
+        "url": "https://www.amazon.com/dp/B0BFX95J5P"
       },
       {
         "name": "COSORI 9-in-1 Instant Multi Cooker 6-Quart Electric Pressure Cooker",
@@ -682,7 +682,7 @@
         "rating": "4.8",
         "asin": "B0CNRV14GM",
         "date_added": "17 December 2026",
-        "url": "https://go.kokal.co/amz-f5fca556"
+        "url": "https://www.amazon.com/dp/B0CNRV14GM"
       },
       {
         "name": "Instant Pot Duo 7-in-1 Electric Pressure Cooker",
@@ -690,7 +690,7 @@
         "rating": "4.7",
         "asin": "B00FLYWNYQ",
         "date_added": "17 September 2026",
-        "url": "https://go.kokal.co/amz-fa05bdf9"
+        "url": "https://www.amazon.com/dp/B00FLYWNYQ"
       },
       {
         "name": "Instant Pot Duo 7-in-1 Mini Electric Pressure Cooker, Slow Rice Cooker, Steamer, Saut\u00e9, Yogurt Maker, Warmer & Sterilizer,...",
@@ -698,7 +698,7 @@
         "rating": "4.7",
         "asin": "B06Y1YD5W7",
         "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-70740e50"
+        "url": "https://www.amazon.com/dp/B06Y1YD5W7"
       },
       {
         "name": "Instant Pot Duo 7-in-1 Electric Pressure Cooker 6 Quart",
@@ -706,7 +706,7 @@
         "rating": "4.7",
         "asin": "B08F31PJ16",
         "date_added": "24 October 2026",
-        "url": "https://go.kokal.co/amz-5c8c5a68"
+        "url": "https://www.amazon.com/dp/B08F31PJ16"
       },
       {
         "name": "Original Power Cord Compatible with Crock-Pot Express 6 Quart Crock-Pot Express Crock Multicooker SCCPPC600-V1 Pressure Co...",
@@ -714,7 +714,7 @@
         "rating": "4.7",
         "asin": "B0D2GYJ6DL",
         "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-6fc3ea27"
+        "url": "https://www.amazon.com/dp/B0D2GYJ6DL"
       },
       {
         "name": "Crock-Pot Oval Manual Slow Cooker, Stainless Steel, 7-Quart | 7-Quart Capacity, Serves 8+ People, High/Low Cook Settings, ...",
@@ -722,7 +722,7 @@
         "rating": "4.6",
         "asin": "B003OAJGJO",
         "date_added": "20 December 2026",
-        "url": "https://go.kokal.co/amz-6385c26f"
+        "url": "https://www.amazon.com/dp/B003OAJGJO"
       },
       {
         "name": "Crock-Pot 6 Quart Cook & Carry Programmable Slow Cooker with Digital Timer Stainless Steel (CPSCVC60LL-S) pack of 1",
@@ -730,7 +730,7 @@
         "rating": "4.6",
         "asin": "B004P2NG0K",
         "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-a521cbce"
+        "url": "https://www.amazon.com/dp/B004P2NG0K"
       },
       {
         "name": "Presto 02141 6-Quart Electric Pressure Cooker",
@@ -738,7 +738,7 @@
         "rating": "4.6",
         "asin": "B01LZZ4WOK",
         "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-c501e8f5"
+        "url": "https://www.amazon.com/dp/B01LZZ4WOK"
       },
       {
         "name": "Instant Pot Duo Plus 9-in-1 Multicooker",
@@ -746,7 +746,7 @@
         "rating": "4.6",
         "asin": "B01NBKTPTS",
         "date_added": "17 September 2026",
-        "url": "https://go.kokal.co/amz-6dc30564"
+        "url": "https://www.amazon.com/dp/B01NBKTPTS"
       },
       {
         "name": "Instant Pot Ultra 10-in-1 Electric Pressure Cooker, 6 Quart",
@@ -754,7 +754,7 @@
         "rating": "4.6",
         "asin": "B06Y1MP2PY",
         "date_added": "14 October 2026",
-        "url": "https://go.kokal.co/amz-8b556341"
+        "url": "https://www.amazon.com/dp/B06Y1MP2PY"
       },
       {
         "name": "Crock-Pot 8-Quart Manual Slow Cooker, XL Family Size Serves 10+ People, Removable Stoneware with Warming Setting, Dishwash...",
@@ -762,7 +762,7 @@
         "rating": "4.6",
         "asin": "B071777G81",
         "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-d00adad7"
+        "url": "https://www.amazon.com/dp/B071777G81"
       },
       {
         "name": "Crock-Pot 10 Quart Manual Slow Cooker, Stainless Steel | Extra Large Capacity, Simple Operation, Big Batch Cooking, Soups ...",
@@ -770,7 +770,7 @@
         "rating": "4.6",
         "asin": "B07254T1ZS",
         "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-525f22c2"
+        "url": "https://www.amazon.com/dp/B07254T1ZS"
       },
       {
         "name": "Crock-Pot 7-Quart Manual Slow Cooker, Family Size Serves 8+ People & Fits 6-lb Roast, Removable Stoneware with Warming Set...",
@@ -778,7 +778,7 @@
         "rating": "4.6",
         "asin": "B07B8P9JBQ",
         "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-0232d919"
+        "url": "https://www.amazon.com/dp/B07B8P9JBQ"
       },
       {
         "name": "Instant Pot Rio 6 Qt 7-in-1 Electric Pressure Cooker, Black | Slow cooks, makes rice, steams, saut\u00e9s, makes yogurt and kee...",
@@ -786,7 +786,7 @@
         "rating": "4.6",
         "asin": "B0B4PQDFCL",
         "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-d0a18361"
+        "url": "https://www.amazon.com/dp/B0B4PQDFCL"
       },
       {
         "name": "West Bend Slow Cooker 4-Quart Manual Crockery Style with Dishwasher Safe Oval Ceramic Crockpot and Glass Lid Two Temperatu...",
@@ -794,7 +794,7 @@
         "rating": "4.6",
         "asin": "B0DGRQHX31",
         "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-d5b42f15"
+        "url": "https://www.amazon.com/dp/B0DGRQHX31"
       },
       {
         "name": "COMFEE' 12-in-1 Electric Pressure Cooker, 6 Quarts, Nonstick Pot | 6QT, 12 menus, 9 cookers in one, 24H timer, Ceramic inn...",
@@ -802,7 +802,7 @@
         "rating": "4.6",
         "asin": "B0DJFJFSZ5",
         "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-afb27523"
+        "url": "https://www.amazon.com/dp/B0DJFJFSZ5"
       },
       {
         "name": "Chefman Multicooker 6 Quart Programmable Pressure Cooker 9 in 1 Slow Cooker Rice Cooker, Food Steamer Yogurt Maker for Sou...",
@@ -810,7 +810,7 @@
         "rating": "4.6",
         "asin": "B0DY95KYVT",
         "date_added": "18 December 2026",
-        "url": "https://go.kokal.co/amz-3aa34add"
+        "url": "https://www.amazon.com/dp/B0DY95KYVT"
       },
       {
         "name": "Crock-Pot\u00ae Design Series 7-Quart Programmable Slow Cooker, Morning Haze Blue",
@@ -818,7 +818,7 @@
         "rating": "4.6",
         "asin": "B0FMPHRGPC",
         "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-302eaa0b"
+        "url": "https://www.amazon.com/dp/B0FMPHRGPC"
       },
       {
         "name": "COMFEE\u2019 7-in-1 Small Electric Pressure Cooker, Slow Cooker, Steamer, Saut\u00e9, Sous Vide, Warmer, Multi Cooker with Natural C...",
@@ -826,7 +826,7 @@
         "rating": "4.6",
         "asin": "B0FNC3PYK5",
         "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-7e1cd014"
+        "url": "https://www.amazon.com/dp/B0FNC3PYK5"
       },
       {
         "name": "Midea 10-in-1 Electric Pressure Cooker, 6 Quarts, Stainless Steel Pot | 16 presets functions, stainless steel inner pot, s...",
@@ -834,7 +834,7 @@
         "rating": "4.6",
         "asin": "B0G1LWCY8Q",
         "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-d16640b1"
+        "url": "https://www.amazon.com/dp/B0G1LWCY8Q"
       },
       {
         "name": "BLACK+DECKER 7QT Digital Multicooker, 7-in-1 | 7-in-1 multicooker with ceramic nonstick pot, sous vide and dishwasher-safe...",
@@ -842,7 +842,7 @@
         "rating": "4.6",
         "asin": "B0GK33B2T9",
         "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-99a44791"
+        "url": "https://www.amazon.com/dp/B0GK33B2T9"
       },
       {
         "name": "Crock-Pot\u00ae Design Series 7-Quart Programmable Slow Cooker, Desert Sage Green",
@@ -850,7 +850,7 @@
         "rating": "4.6",
         "asin": "B0GQDGTB4N",
         "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-f6e916ed"
+        "url": "https://www.amazon.com/dp/B0GQDGTB4N"
       },
       {
         "name": "Crock-Pot Design Series 4.5 Quart Manual Slow Cooker, Purple Potato",
@@ -858,7 +858,7 @@
         "rating": "4.6",
         "asin": "B0GYSYSDJ9",
         "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-821cabb9"
+        "url": "https://www.amazon.com/dp/B0GYSYSDJ9"
       }
     ],
     "food-scales": [
@@ -868,7 +868,7 @@
         "rating": "4.8",
         "asin": "B0FNCXK6GN",
         "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-c77c26e2"
+        "url": "https://www.amazon.com/dp/B0FNCXK6GN"
       },
       {
         "name": "Amazon Basics Digital Kitchen Scale",
@@ -876,7 +876,7 @@
         "rating": "4.7",
         "asin": "B06X9NQ8GX",
         "date_added": "18 September 2026",
-        "url": "https://go.kokal.co/amz-d663bdd2"
+        "url": "https://www.amazon.com/dp/B06X9NQ8GX"
       },
       {
         "name": "OXO Good Grips 11-Pound Digital Kitchen Food Scale | Meal Prep Essential, Features Pull-Out Display With Tare And Unit Con...",
@@ -884,7 +884,7 @@
         "rating": "4.7",
         "asin": "B079D9B82W",
         "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-ab974b6b"
+        "url": "https://www.amazon.com/dp/B079D9B82W"
       },
       {
         "name": "Nicewell Food Scale 22lb Digital Kitchen Scale for Cooking Baking | Tare Function, Stainless Steel, Grams and OZ, 1g/0.1oz...",
@@ -892,7 +892,7 @@
         "rating": "4.7",
         "asin": "B07S6F6LHQ",
         "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-fef8bdaa"
+        "url": "https://www.amazon.com/dp/B07S6F6LHQ"
       },
       {
         "name": "Nicewell Digital Kitchen Food Scale 22lb for Cooking Baking | Tare Function, Grams and Ounce, 1g and 0.1oz Precise, Backli...",
@@ -900,7 +900,7 @@
         "rating": "4.7",
         "asin": "B0811RX62R",
         "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-3888eb2c"
+        "url": "https://www.amazon.com/dp/B0811RX62R"
       },
       {
         "name": "Etekcity Food Kitchen Scale",
@@ -908,7 +908,7 @@
         "rating": "4.6",
         "asin": "B0113UZJE2",
         "date_added": "18 September 2026",
-        "url": "https://go.kokal.co/amz-43a42563"
+        "url": "https://www.amazon.com/dp/B0113UZJE2"
       },
       {
         "name": "MAXUS Digital Pocket Gram Scale 500g x 0.01g High Precision with Tray | Weighs Small Food, Jewelry, Ounces, Grains, LCD Di...",
@@ -916,7 +916,7 @@
         "rating": "4.6",
         "asin": "B07DJBDL6L",
         "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-848d6a54"
+        "url": "https://www.amazon.com/dp/B07DJBDL6L"
       },
       {
         "name": "Etekcity Food Kitchen Scale with Nutritional Calculator, Smart App, 11lb | Free app with 19 nutrients Tracking, Calorie an...",
@@ -924,7 +924,7 @@
         "rating": "4.6",
         "asin": "B07FCZSC41",
         "date_added": "22 December 2026",
-        "url": "https://go.kokal.co/amz-a5156072"
+        "url": "https://www.amazon.com/dp/B07FCZSC41"
       },
       {
         "name": "Greater Goods Digital Espresso Scale with 0.1g Precision, 750g Capacity | Precision Gram Scale for Dosing Shots, Real-Time...",
@@ -932,7 +932,7 @@
         "rating": "4.6",
         "asin": "B07SJTXGN7",
         "date_added": "27 December 2026",
-        "url": "https://go.kokal.co/amz-694bb88d"
+        "url": "https://www.amazon.com/dp/B07SJTXGN7"
       },
       {
         "name": "Ultrean Food Scale, Digital Kitchen Scale with LCD Display, Weight Grams and Ounces for Baking Cooking and Meal Prep, 6 Un...",
@@ -940,7 +940,7 @@
         "rating": "4.6",
         "asin": "B08CZDYNF7",
         "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-e4011345"
+        "url": "https://www.amazon.com/dp/B08CZDYNF7"
       },
       {
         "name": "Greater Goods Digital Food Scale for Kitchen & Baking, 22lb High Capacity | Stainless Steel Platform, Hi-Def LCD, 1g Preci...",
@@ -948,7 +948,7 @@
         "rating": "4.6",
         "asin": "B09QFWXSD8",
         "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-93dcf9f4"
+        "url": "https://www.amazon.com/dp/B09QFWXSD8"
       },
       {
         "name": "Etekcity 22lb Food Kitchen Scale, USB Rechargeable, IPX6 Waterproof | Digital scale with grams & ounces, 1g precision, 5 w...",
@@ -956,7 +956,7 @@
         "rating": "4.6",
         "asin": "B0BB6MBR9C",
         "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-4cfdce50"
+        "url": "https://www.amazon.com/dp/B0BB6MBR9C"
       },
       {
         "name": "GRAM PRES Food Kitchen Scale Digital Weight Grams and Oz 3kg/0.1g | Professional Small Digital Kitchen Food Scales for Wei...",
@@ -964,7 +964,7 @@
         "rating": "4.6",
         "asin": "B0C8NK63NQ",
         "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-c692519a"
+        "url": "https://www.amazon.com/dp/B0C8NK63NQ"
       },
       {
         "name": "KUAIVO 0.001oz/33lbs Dual Platform Food Kitchen Scales Digital Weight Grams and Ounces, Two Precisions Kitchen Scale for S...",
@@ -972,7 +972,7 @@
         "rating": "4.6",
         "asin": "B0DP4RDWD7",
         "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-d83aca87"
+        "url": "https://www.amazon.com/dp/B0DP4RDWD7"
       },
       {
         "name": "KitchenAid KQ914WH Glass Surface 11 Pound Capacity Digital Kitchen and Food Scale, Scale for Food Ounces and Grams, Dry an...",
@@ -980,7 +980,7 @@
         "rating": "4.6",
         "asin": "B0DTZT9MTZ",
         "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-d0a8ba3c"
+        "url": "https://www.amazon.com/dp/B0DTZT9MTZ"
       },
       {
         "name": "NUTRI FIT Food Scale Kitchen Scales Digital Weight Grams Oz for Weight Loss | Stainless Steel Panel, 1g Increment, Max 11l...",
@@ -988,7 +988,7 @@
         "rating": "4.6",
         "asin": "B0DYNDJ1HR",
         "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-de84089e"
+        "url": "https://www.amazon.com/dp/B0DYNDJ1HR"
       },
       {
         "name": "Mik-Nana Food Scale, 22lb Digital Kitchen Scale with 6 Units Tare Function | LCD Display, Stainless Steel Weight Grams and...",
@@ -996,7 +996,7 @@
         "rating": "4.6",
         "asin": "B0F9PSXCPW",
         "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-5b576fd3"
+        "url": "https://www.amazon.com/dp/B0F9PSXCPW"
       },
       {
         "name": "BOMATA 13lb/0.1g Precision Digital Food Scale for Kitchen, Grams and Ounces | Removable Pan, Stainless Steel Pan, Backlit ...",
@@ -1004,7 +1004,7 @@
         "rating": "4.6",
         "asin": "B0FF4YSYZ1",
         "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-d6868f13"
+        "url": "https://www.amazon.com/dp/B0FF4YSYZ1"
       },
       {
         "name": "Atogou Food Scale Rechargeable - 33lb Digital Kitchen Scale Ounces Grams | Full-view Display, Water-Resistant, Batteries o...",
@@ -1012,7 +1012,7 @@
         "rating": "4.6",
         "asin": "B0FH4BS4KD",
         "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-ebc9733f"
+        "url": "https://www.amazon.com/dp/B0FH4BS4KD"
       },
       {
         "name": "KKZ 0.001oz/33lb Kitchen Scale, Dual Platform Food Scale Grams and Ounces | for Weight Loss Baking Cooking Meal Prep Sourd...",
@@ -1020,7 +1020,7 @@
         "rating": "4.6",
         "asin": "B0GDFFMXFR",
         "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-fed1ab19"
+        "url": "https://www.amazon.com/dp/B0GDFFMXFR"
       },
       {
         "name": "CYBERGIANT 13lb/0.1g Precision Digital Food Scale - Meal Prep Kitchen Baking & Espresso Coffee - Gram Scale with Stainless...",
@@ -1028,7 +1028,7 @@
         "rating": "4.6",
         "asin": "B0GDS8QRV6",
         "date_added": "20 December 2026",
-        "url": "https://go.kokal.co/amz-7d3bc1bf"
+        "url": "https://www.amazon.com/dp/B0GDS8QRV6"
       },
       {
         "name": "Cuisinart KML-KO3B Precision Chef Bowl Electronic Kitchen Scale",
@@ -1036,7 +1036,7 @@
         "rating": "4.5",
         "asin": "B001X53NC8",
         "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-2f919a2c"
+        "url": "https://www.amazon.com/dp/B001X53NC8"
       },
       {
         "name": "Taylor Digital Kitchen Food Scale 11 lb Max Capacity | Stainless Steel Platform, Tare and Hold Function, LCD Display, AC A...",
@@ -1044,7 +1044,7 @@
         "rating": "4.5",
         "asin": "B00CR29Q4U",
         "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-a2ffe165"
+        "url": "https://www.amazon.com/dp/B00CR29Q4U"
       },
       {
         "name": "KitchenAid KQ908 Glass Surface 11 Pound Capacity Digital Kitchen and Food Scale, Scale for Food Ounces and Grams, Dry and ...",
@@ -1052,7 +1052,7 @@
         "rating": "4.5",
         "asin": "B07YP9DCCM",
         "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-775941a0"
+        "url": "https://www.amazon.com/dp/B07YP9DCCM"
       }
     ],
     "meat-thermometers": [
@@ -1062,7 +1062,7 @@
         "rating": "5.0",
         "asin": "B0DCD415MJ",
         "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-25a3c22c"
+        "url": "https://www.amazon.com/dp/B0DCD415MJ"
       },
       {
         "name": "Meat Thermometer Digital, Instant Read Food Thermometer, Red | Backlit Display, Food, Cooking, Grilling, BBQ Essentials",
@@ -1070,7 +1070,7 @@
         "rating": "5.0",
         "asin": "B0HC2H739V",
         "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-d87bfdf0"
+        "url": "https://www.amazon.com/dp/B0HC2H739V"
       },
       {
         "name": "LABSHARK Digital Meat Thermometer, Foldable Instant Read Probe for Kitchen | 2\u20133s Instant Read, \u00b10.9\u00b0F Accuracy, 105mm Fol...",
@@ -1078,7 +1078,7 @@
         "rating": "5.0",
         "asin": "B0HGB4HQ8N",
         "date_added": "22 December 2026",
-        "url": "https://go.kokal.co/amz-4052fb6d"
+        "url": "https://www.amazon.com/dp/B0HGB4HQ8N"
       },
       {
         "name": "0.5s Instant Read Meat Thermometer, Digital Food Thermometer for Cooking with \u00b10.5 \u2109 Accuracy, IP67 Waterproof for Grill, ...",
@@ -1086,7 +1086,7 @@
         "rating": "5.0",
         "asin": "B0HHRW9ZBH",
         "date_added": "23 December 2026",
-        "url": "https://go.kokal.co/amz-5e0797cb"
+        "url": "https://www.amazon.com/dp/B0HHRW9ZBH"
       },
       {
         "name": "0.5s Instant Read Meat Thermometer, 3X Fast Meat Thermometer Digital | Professional \u00b10.5\u00b0F Accuracy, LED Display Cooking T...",
@@ -1094,7 +1094,7 @@
         "rating": "5.0",
         "asin": "B0HPJBBR2V",
         "date_added": "31 December 2026",
-        "url": "https://go.kokal.co/amz-21775939"
+        "url": "https://www.amazon.com/dp/B0HPJBBR2V"
       },
       {
         "name": "Meat Thermometer Digital, 1 Sec Instant Read, IP67 Waterproof, Backlit | \u00b11\u00b0F Accuracy, -58\u00b0F to 572\u00b0F, IP67 Waterproof, B...",
@@ -1102,7 +1102,7 @@
         "rating": "4.9",
         "asin": "B0HDY4DKYB",
         "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-100be8aa"
+        "url": "https://www.amazon.com/dp/B0HDY4DKYB"
       },
       {
         "name": "Big Green Egg Quick Read Digital Meat Thermometer",
@@ -1110,7 +1110,7 @@
         "rating": "4.8",
         "asin": "B07J2R3BH3",
         "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-451c5e95"
+        "url": "https://www.amazon.com/dp/B07J2R3BH3"
       },
       {
         "name": "LONICERA Digital Meat Thermometer, 1-2 s Instant Read, Foldable Probe, Red | IP67 waterproof design, backlit display, cali...",
@@ -1118,7 +1118,7 @@
         "rating": "4.8",
         "asin": "B0BW5VGF4M",
         "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-8f6c8dfd"
+        "url": "https://www.amazon.com/dp/B0BW5VGF4M"
       },
       {
         "name": "0.5 Sec Instant Read Meat Thermometer Digital for Cooking, Black | NIST \u00b10.5\u2109 Precision Food Thermometer, Kitchen Gadgets ...",
@@ -1126,7 +1126,7 @@
         "rating": "4.8",
         "asin": "B0F5WYH9NG",
         "date_added": "20 December 2026",
-        "url": "https://go.kokal.co/amz-b0615d01"
+        "url": "https://www.amazon.com/dp/B0F5WYH9NG"
       },
       {
         "name": "0.5 Sec Instant Read Meat Thermometer Digital for Cooking, Blue | NIST \u00b10.5\u2109 Precision Food Thermometer, Kitchen Gadgets f...",
@@ -1134,7 +1134,7 @@
         "rating": "4.8",
         "asin": "B0F5X1MX57",
         "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-2b8257a9"
+        "url": "https://www.amazon.com/dp/B0F5X1MX57"
       },
       {
         "name": "0.5 Sec Instant Read Meat Thermometer Digital",
@@ -1142,7 +1142,7 @@
         "rating": "4.8",
         "asin": "B0F5X4FM3Q",
         "date_added": "30 November 2026",
-        "url": "https://go.kokal.co/amz-0604ee0d"
+        "url": "https://www.amazon.com/dp/B0F5X4FM3Q"
       },
       {
         "name": "Sterno Digital Meat Thermometer, Instant Read | IPX5 Waterproof, Motion Activated, Rotating Backlit Display, Storage Magne...",
@@ -1150,7 +1150,7 @@
         "rating": "4.8",
         "asin": "B0GVPXMKK9",
         "date_added": "18 December 2026",
-        "url": "https://go.kokal.co/amz-d785c1d2"
+        "url": "https://www.amazon.com/dp/B0GVPXMKK9"
       },
       {
         "name": "0.5 Sec Instant Read Meat Thermometer Digital for Outdoor Fryer, Black | \u00b10.5\u00b0F Precision, Auto Flip Digital LCD Display, ...",
@@ -1158,7 +1158,7 @@
         "rating": "4.8",
         "asin": "B0GY4DC9CX",
         "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-81a8f4c1"
+        "url": "https://www.amazon.com/dp/B0GY4DC9CX"
       },
       {
         "name": "Maestri House Rechargeable Meat Thermometer, 1-Second Instant Read, IP65 | Food Thermometer Digital with \u00b10.9\u00b0F Accuracy, ...",
@@ -1166,7 +1166,7 @@
         "rating": "4.8",
         "asin": "B0H6MDTZX9",
         "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-f3fd3b21"
+        "url": "https://www.amazon.com/dp/B0H6MDTZX9"
       },
       {
         "name": "Alpha Grillers Instant Read Meat Thermometer",
@@ -1174,7 +1174,7 @@
         "rating": "4.7",
         "asin": "B00S93EQUK",
         "date_added": "21 September 2026",
-        "url": "https://go.kokal.co/amz-4f78ae6b"
+        "url": "https://www.amazon.com/dp/B00S93EQUK"
       },
       {
         "name": "Lavatools Javelin\u00ae PRO Classic Ultra-Fast 2-Second Professional Digital Instant Read Meat Thermometer for Grill and Cookin...",
@@ -1182,7 +1182,7 @@
         "rating": "4.7",
         "asin": "B01F59K0KA",
         "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-18a92729"
+        "url": "https://www.amazon.com/dp/B01F59K0KA"
       },
       {
         "name": "OXO Good Grips Thermocouple Digital Food Thermometer | Meat Thermometer, Quick Reading Within Seconds, High Accuracy, Rota...",
@@ -1190,7 +1190,7 @@
         "rating": "4.7",
         "asin": "B071Z26XV1",
         "date_added": "18 December 2026",
-        "url": "https://go.kokal.co/amz-2f728a25"
+        "url": "https://www.amazon.com/dp/B071Z26XV1"
       },
       {
         "name": "Inkbird Instant Read Thermometer IHT-1P | Digital Waterproof Rechargeable Food Thermometer with Calibration, Magnet, Backl...",
@@ -1198,7 +1198,7 @@
         "rating": "4.7",
         "asin": "B07X9ZSCD8",
         "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-168aeda1"
+        "url": "https://www.amazon.com/dp/B07X9ZSCD8"
       },
       {
         "name": "ThermoPro TP19H Digital Meat Thermometer",
@@ -1206,7 +1206,7 @@
         "rating": "4.7",
         "asin": "B07XXSYLL8",
         "date_added": "19 December 2026",
-        "url": "https://go.kokal.co/amz-4c5bd437"
+        "url": "https://www.amazon.com/dp/B07XXSYLL8"
       },
       {
         "name": "Professional 3X Faster 0.5sec Instant Read Meat Thermometer Digital, High Accuracy \u00b10.5\u00b0F, IP67 Waterproof, Auto Wake/Slee...",
@@ -1214,7 +1214,7 @@
         "rating": "4.7",
         "asin": "B0D8TCTPHD",
         "date_added": "21 December 2026",
-        "url": "https://go.kokal.co/amz-d3c2d705"
+        "url": "https://www.amazon.com/dp/B0D8TCTPHD"
       },
       {
         "name": "ThermoMaven 0.5 Sec Professional Meat Thermometer Digital, \u00b10.5\u00b0F Accuracy | NIST&NSF Certified, IP67 Waterproof, Auto-Rot...",
@@ -1222,7 +1222,7 @@
         "rating": "4.7",
         "asin": "B0DNMTK56N",
         "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-a0455f96"
+        "url": "https://www.amazon.com/dp/B0DNMTK56N"
       },
       {
         "name": "ThermoMaven 0.5 Sec Professional Meat Thermometer Digital, \u00b10.5\u00b0F Accuracy | NIST&NSF Certified, IP67 Waterproof, Auto-Rot...",
@@ -1230,7 +1230,7 @@
         "rating": "4.7",
         "asin": "B0F28Y13NF",
         "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-0e57687c"
+        "url": "https://www.amazon.com/dp/B0F28Y13NF"
       },
       {
         "name": "Professional Meat Thermometer Digital, \u00b10.5\u2109 NIST Certified Accuracy, Instant Read Food Thermometer for Cooking Grill, Ful...",
@@ -1238,7 +1238,7 @@
         "rating": "4.7",
         "asin": "B0F3HRQX1W",
         "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-ab7988a1"
+        "url": "https://www.amazon.com/dp/B0F3HRQX1W"
       },
       {
         "name": "Meat Thermometer Digital, 1-2 Sec Instant Read, Food, Cooking, Grilling | Bright Backlit Display, Waterproof for Air Frye...",
@@ -1246,7 +1246,7 @@
         "rating": "4.7",
         "asin": "B0GVM8N2CK",
         "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-aeb8f67b"
+        "url": "https://www.amazon.com/dp/B0GVM8N2CK"
       }
     ],
     "food-storage": [
@@ -1256,7 +1256,7 @@
         "rating": "4.8",
         "asin": "B08B45VVVT",
         "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-c03f56dd"
+        "url": "https://www.amazon.com/dp/B08B45VVVT"
       },
       {
         "name": "HKHD 5-Pack 4.5 Cups/36oz Glass Food Storage Containers with Lids, Gray | Glass Meal Prep Food Container Sets, Airtight, R...",
@@ -1264,7 +1264,7 @@
         "rating": "4.8",
         "asin": "B0GVN4CB4B",
         "date_added": "19 December 2026",
-        "url": "https://go.kokal.co/amz-5ab0c0eb"
+        "url": "https://www.amazon.com/dp/B0GVN4CB4B"
       },
       {
         "name": "Glass Meal Prep Containers, 10 Pack Glass Food Storage Containers with Lids | HKJ Chef 35oz &12.5oz Airtight Glass Lunch C...",
@@ -1272,7 +1272,7 @@
         "rating": "4.8",
         "asin": "B0H5CBKTF8",
         "date_added": "23 December 2026",
-        "url": "https://go.kokal.co/amz-4fb23dfd"
+        "url": "https://www.amazon.com/dp/B0H5CBKTF8"
       },
       {
         "name": "Rubbermaid Brilliance Tritan Plastic Food Storage Containers BPA Free Airtight Lids (Set of 5, 3.2 Cup)",
@@ -1280,7 +1280,7 @@
         "rating": "4.7",
         "asin": "B079M8FPTW",
         "date_added": "22 September 2026",
-        "url": "https://go.kokal.co/amz-9c693bf7"
+        "url": "https://www.amazon.com/dp/B079M8FPTW"
       },
       {
         "name": "M Mcirco Glass Meal Prep Containers",
@@ -1288,7 +1288,7 @@
         "rating": "4.7",
         "asin": "B07CMRFZ9S",
         "date_added": "17 October 2026",
-        "url": "https://go.kokal.co/amz-b489cbb7"
+        "url": "https://www.amazon.com/dp/B07CMRFZ9S"
       },
       {
         "name": "Rubbermaid 60-Piece Food Storage Set",
@@ -1296,7 +1296,7 @@
         "rating": "4.7",
         "asin": "B07PTWH38V",
         "date_added": "17 October 2026",
-        "url": "https://go.kokal.co/amz-2e14be12"
+        "url": "https://www.amazon.com/dp/B07PTWH38V"
       },
       {
         "name": "M MCIRCO 8 Pack,30 oz Glass Food Storage Containers with Lids, Gray | Glass Meal Prep Containers,Airtight Lunch Containers...",
@@ -1304,7 +1304,7 @@
         "rating": "4.7",
         "asin": "B07Q498XSZ",
         "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-8b6ca312"
+        "url": "https://www.amazon.com/dp/B07Q498XSZ"
       },
       {
         "name": "Rubbermaid Brilliance BPA Free 44-Piece Food Storage Containers Set Airtight Leak-Proof with Lids for Meal Prep Lunch and ...",
@@ -1312,7 +1312,7 @@
         "rating": "4.7",
         "asin": "B07X64Z8RM",
         "date_added": "18 December 2026",
-        "url": "https://go.kokal.co/amz-f838c8e7"
+        "url": "https://www.amazon.com/dp/B07X64Z8RM"
       },
       {
         "name": "Vtopmart 24-Piece Airtight Food Storage Container Set with Lids",
@@ -1320,7 +1320,7 @@
         "rating": "4.7",
         "asin": "B08ZK5WDWN",
         "date_added": "30 November 2026",
-        "url": "https://go.kokal.co/amz-675807e8"
+        "url": "https://www.amazon.com/dp/B08ZK5WDWN"
       },
       {
         "name": "VERONES 10 PACK 22 OZ Glass Meal Prep Containers Set with Lids, Grey | Airtight Glass Lunch Containers Set, Glass Food Sto...",
@@ -1328,7 +1328,7 @@
         "rating": "4.7",
         "asin": "B0C595YHF5",
         "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-0a58dce7"
+        "url": "https://www.amazon.com/dp/B0C595YHF5"
       },
       {
         "name": "8-Pack 36oz Large Glass Meal Prep Containers with Leak Proof Snap-Lock Lids | Borosilicate Glass Food Storage Containers a...",
@@ -1336,7 +1336,7 @@
         "rating": "4.7",
         "asin": "B0DK951K6K",
         "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-eb1df668"
+        "url": "https://www.amazon.com/dp/B0DK951K6K"
       },
       {
         "name": "Snuvid 4 Pack 8 Cups/ 63oz Large Glass Storage Containers with Lids, Meal Prep Containers, Glass Food Storage with Airtigh...",
@@ -1344,7 +1344,7 @@
         "rating": "4.7",
         "asin": "B0FWK194JH",
         "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-f54350e0"
+        "url": "https://www.amazon.com/dp/B0FWK194JH"
       },
       {
         "name": "Chef Preserve Glass Vacuum Seal Containers for Meal Prep, Food Storage, Made For Compact Vacuum Sealer, 3pcs set [3x Larg...",
@@ -1352,7 +1352,7 @@
         "rating": "4.7",
         "asin": "B0GF725S1J",
         "date_added": "22 December 2026",
-        "url": "https://go.kokal.co/amz-406baed0"
+        "url": "https://www.amazon.com/dp/B0GF725S1J"
       },
       {
         "name": "M MCIRCO 5 Pack 36 oz Glass Food Storage Containers with Lids,4.5 Cups,Gray | Glass Meal Prep Containers,Airtight Lunch Co...",
@@ -1360,7 +1360,7 @@
         "rating": "4.6",
         "asin": "B07BSB87FL",
         "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-2cfc7c16"
+        "url": "https://www.amazon.com/dp/B07BSB87FL"
       },
       {
         "name": "M MCIRCO 10 Pack,22 oz Glass Food Storage Containers with lids, Gray | Glass Meal Prep Containers,Airtight Lunch Container...",
@@ -1368,7 +1368,7 @@
         "rating": "4.6",
         "asin": "B07HRRV96C",
         "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-c4281128"
+        "url": "https://www.amazon.com/dp/B07HRRV96C"
       },
       {
         "name": "C CREST [10 Pack] Glass Meal Prep Containers, Food Storage Containers with Lids Airtight, Glass Lunch Boxes, Microwave, Ov...",
@@ -1376,7 +1376,7 @@
         "rating": "4.6",
         "asin": "B07R8BQD66",
         "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-1f414e7c"
+        "url": "https://www.amazon.com/dp/B07R8BQD66"
       },
       {
         "name": "M MCIRCO 10 Pack Glass Food Storage Containers with Lids, Gray | Glass Meal Prep Containers,Airtight Lunch Containers with...",
@@ -1384,7 +1384,7 @@
         "rating": "4.6",
         "asin": "B081JTZNRS",
         "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-743d9cb5"
+        "url": "https://www.amazon.com/dp/B081JTZNRS"
       },
       {
         "name": "Rubbermaid Brilliance Glass Food Storage Containers, 4.7-Cup, 3-Count | Oven-Safe up to 450\u00b0F, Airtight and Leakproof, Spl...",
@@ -1392,7 +1392,7 @@
         "rating": "4.6",
         "asin": "B08B7DT91L",
         "date_added": "23 December 2026",
-        "url": "https://go.kokal.co/amz-048745f2"
+        "url": "https://www.amazon.com/dp/B08B7DT91L"
       },
       {
         "name": "Rubbermaid Brilliance Glass Food Storage Containers, 3.2-Cup, 4-Count | Oven-Safe up to 450 Degrees F, 100% Airtight and L...",
@@ -1400,7 +1400,7 @@
         "rating": "4.6",
         "asin": "B08B7GLYZC",
         "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-e1b3bb09"
+        "url": "https://www.amazon.com/dp/B08B7GLYZC"
       },
       {
         "name": "Rubbermaid Brilliance Glass Food Storage Containers, Clear/Grey, 8-Count | Oven-Safe up to 450 Degrees F, 100% Airtight an...",
@@ -1408,7 +1408,7 @@
         "rating": "4.6",
         "asin": "B08B7MYPKS",
         "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-71d1e968"
+        "url": "https://www.amazon.com/dp/B08B7MYPKS"
       },
       {
         "name": "Rubbermaid Brilliance Glass Food Storage Containers",
@@ -1416,7 +1416,7 @@
         "rating": "4.6",
         "asin": "B08BR9HBZ3",
         "date_added": "20 December 2026",
-        "url": "https://go.kokal.co/amz-98ef1d15"
+        "url": "https://www.amazon.com/dp/B08BR9HBZ3"
       },
       {
         "name": "GULFLIN 24-Piece Small Glass Food Storage Containers with Lids Airtight | 1.5 Cup Meal Prep Containers Set, Microwave&Dish...",
@@ -1424,7 +1424,7 @@
         "rating": "4.6",
         "asin": "B0B8DJKPG7",
         "date_added": "18 December 2026",
-        "url": "https://go.kokal.co/amz-5427764b"
+        "url": "https://www.amazon.com/dp/B0B8DJKPG7"
       },
       {
         "name": "VERONES 10 PACK Glass Meal Prep Containers Set with Lids, Grey | Airtight & Stackable Glass Food Storage Containers Set wi...",
@@ -1432,7 +1432,7 @@
         "rating": "4.6",
         "asin": "B0C3GZKGRF",
         "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-b1d529d9"
+        "url": "https://www.amazon.com/dp/B0C3GZKGRF"
       },
       {
         "name": "Skroam 10 Pack Glass Meal Prep Containers, 22 OZ Glass Airtight Food Storage Containers with Lids, Pantry Kitchen Storage ...",
@@ -1440,7 +1440,7 @@
         "rating": "4.6",
         "asin": "B0D4M1SMPR",
         "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-65eb189b"
+        "url": "https://www.amazon.com/dp/B0D4M1SMPR"
       }
     ],
     "coffee-makers": [
@@ -1450,7 +1450,7 @@
         "rating": "5.0",
         "asin": "B0BXBDP84Z",
         "date_added": "27 September 2026",
-        "url": "https://go.kokal.co/amz-2ccf26fa"
+        "url": "https://www.amazon.com/dp/B0BXBDP84Z"
       },
       {
         "name": "Mr. Coffee\u00ae 4-Shot Steam Espresso Machine, Cappuccino Maker, and Latte Maker with Glass Carafe",
@@ -1458,7 +1458,7 @@
         "rating": "5.0",
         "asin": "B0HB99MX4L",
         "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-f793697b"
+        "url": "https://www.amazon.com/dp/B0HB99MX4L"
       },
       {
         "name": "10 Cup Programmable Coffee Maker, Regular & Strong Brew Drip Coffee Machine | Pause & Serve, Keep Warm, Heat Resistant Gla...",
@@ -1466,7 +1466,7 @@
         "rating": "4.9",
         "asin": "B0HJW122D6",
         "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-554ee475"
+        "url": "https://www.amazon.com/dp/B0HJW122D6"
       },
       {
         "name": "SHARDOR 3.5 Bar Espresso Machine with Milk Frother for Cappuccino and Latte | Die-Cast Aluminum Boiler, 800W Fast Heating,...",
@@ -1474,7 +1474,7 @@
         "rating": "4.8",
         "asin": "B0H73WNJD4",
         "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-4fb64214"
+        "url": "https://www.amazon.com/dp/B0H73WNJD4"
       },
       {
         "name": "ecozy 2-in-1 Espresso Machine, Real Drip Coffee Maker & 36s Heat-Up | Guided Color Touchscreen, 20-Bar Pump, Hands-Free Mi...",
@@ -1482,7 +1482,7 @@
         "rating": "4.8",
         "asin": "B0HGXB9CGT",
         "date_added": "23 December 2026",
-        "url": "https://go.kokal.co/amz-13d1722c"
+        "url": "https://www.amazon.com/dp/B0HGXB9CGT"
       },
       {
         "name": "Silicone Coffee Maker Mat with Lip for Countertops, 19.7'' x 15'', Black | Multi leak-proof coffee tray for countertop, no...",
@@ -1490,7 +1490,7 @@
         "rating": "4.7",
         "asin": "B0CWH4Q7MV",
         "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-ecb1accc"
+        "url": "https://www.amazon.com/dp/B0CWH4Q7MV"
       },
       {
         "name": "Arecovas Espresso Machine, 20 Bar Pressure, Touch Screen, Milk Frother | 41oz Water Tank, PID Temperature Control, Pre-Inf...",
@@ -1498,7 +1498,7 @@
         "rating": "4.7",
         "asin": "B0H28QK5N9",
         "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-d4c14e2e"
+        "url": "https://www.amazon.com/dp/B0H28QK5N9"
       },
       {
         "name": "Keurig K-Elite Single Serve K-Cup Pod Coffee Maker",
@@ -1506,7 +1506,7 @@
         "rating": "4.6",
         "asin": "B07N3GRVGS",
         "date_added": "07 October 2026",
-        "url": "https://go.kokal.co/amz-85611ce2"
+        "url": "https://www.amazon.com/dp/B07N3GRVGS"
       },
       {
         "name": "Technivorm Moccamaster 53954 KBG 10-Cup Coffee Maker",
@@ -1514,7 +1514,7 @@
         "rating": "4.6",
         "asin": "B07SH34ZDT",
         "date_added": "18 October 2026",
-        "url": "https://go.kokal.co/amz-b7c2d605"
+        "url": "https://www.amazon.com/dp/B07SH34ZDT"
       },
       {
         "name": "IMUSA 6 or 3 Cup Electric Espresso Maker with Cool-touch Handle, Black | Bare Cast Aluminum Finish, Detachable Cool-Touch ...",
@@ -1522,7 +1522,7 @@
         "rating": "4.6",
         "asin": "B0BTR46TJM",
         "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-12e32365"
+        "url": "https://www.amazon.com/dp/B0BTR46TJM"
       },
       {
         "name": "AAOBOSI Compact Espresso Machine, 20 Bar, Milk Frother, Latte & Cappuccino | Compact Design, 30s Heat-Up, PID Temp Contro...",
@@ -1530,7 +1530,7 @@
         "rating": "4.6",
         "asin": "B0GWLY6B75",
         "date_added": "20 December 2026",
-        "url": "https://go.kokal.co/amz-e5a4090c"
+        "url": "https://www.amazon.com/dp/B0GWLY6B75"
       },
       {
         "name": "SECPOEDR 3.5Bar Espreeso Machine 4-Cup Compact Coffee Maker 800W Black | Beginner-friendly Espresso Maker with Milk Frothe...",
@@ -1538,7 +1538,7 @@
         "rating": "4.6",
         "asin": "B0H6XRXPJW",
         "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-8b576bdc"
+        "url": "https://www.amazon.com/dp/B0H6XRXPJW"
       },
       {
         "name": "Hamilton Beach 2-Way Programmable Coffee Maker & Single Serve Coffee Maker | 12 Cup Glass Carafe | Black with Stainless St...",
@@ -1546,7 +1546,7 @@
         "rating": "4.5",
         "asin": "B00EI7DPPI",
         "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-52bf0beb"
+        "url": "https://www.amazon.com/dp/B00EI7DPPI"
       },
       {
         "name": "Hamilton Beach 2-Way Programmable Coffee Maker & Single Serve Coffee Maker | 12 Cup Glass Carafe | White with Stainless St...",
@@ -1554,7 +1554,7 @@
         "rating": "4.5",
         "asin": "B0896NP59N",
         "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-7698e430"
+        "url": "https://www.amazon.com/dp/B0896NP59N"
       },
       {
         "name": "CHULUX Slim Espresso Machine with Milk Frother for Home Cappuccino, Black | Precise Pressure Gauge, Food-Grade Materials, ...",
@@ -1562,7 +1562,7 @@
         "rating": "4.5",
         "asin": "B0DG8X6481",
         "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-8b7d4430"
+        "url": "https://www.amazon.com/dp/B0DG8X6481"
       },
       {
         "name": "AERCANA Espresso Machine 20 Bar, Compact Espresso Coffee Machine with Milk Frother, Stainless Steel Coffee Maker with 34oz...",
@@ -1570,7 +1570,7 @@
         "rating": "4.5",
         "asin": "B0GY74JMX3",
         "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-6691afbe"
+        "url": "https://www.amazon.com/dp/B0GY74JMX3"
       },
       {
         "name": "AYCHIRO 20-Bar Espresso Machine with Milk Frother, Professional Espresso Coffee Machine for Home, Stainless Steel Cappucci...",
@@ -1578,7 +1578,7 @@
         "rating": "4.5",
         "asin": "B0H5CMV38T",
         "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-524b880b"
+        "url": "https://www.amazon.com/dp/B0H5CMV38T"
       },
       {
         "name": "AYCHIRO 20 Bar Espresso Machine with Pressure Gauge, Compact Semi-Automatic Espresso Maker with Steam Wand, 1350W Fast Hea...",
@@ -1586,7 +1586,7 @@
         "rating": "4.5",
         "asin": "B0HB9F3LCG",
         "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-857b4fd9"
+        "url": "https://www.amazon.com/dp/B0HB9F3LCG"
       },
       {
         "name": "SECPOEDR 20 Bar Espresso Machine with Milk Frother, Cold Brew, Touch Screen | Create Barista-style Espresso, Latte, Cappuc...",
@@ -1594,7 +1594,7 @@
         "rating": "4.5",
         "asin": "B0HDB4RN4W",
         "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-6e174a5a"
+        "url": "https://www.amazon.com/dp/B0HDB4RN4W"
       },
       {
         "name": "Breville Barista Express Espresso Machine",
@@ -1602,7 +1602,7 @@
         "rating": "4.5",
         "asin": "B0HP5WLG2H",
         "date_added": "21 December 2026",
-        "url": "https://go.kokal.co/amz-76a697f3"
+        "url": "https://www.amazon.com/dp/B0HP5WLG2H"
       },
       {
         "name": "Keurig K-Classic Single Serve K-Cup Pod Coffee Maker",
@@ -1610,7 +1610,7 @@
         "rating": "4.4",
         "asin": "B018UQ5AMS",
         "date_added": "27 September 2026",
-        "url": "https://go.kokal.co/amz-a9a07ccd"
+        "url": "https://www.amazon.com/dp/B018UQ5AMS"
       },
       {
         "name": "BLACK+DECKER 12-Cup Drip Coffee Maker with Vortex Brewing | 12-cup drip coffee maker with Vortex brewing for rich coffee e...",
@@ -1618,7 +1618,7 @@
         "rating": "4.4",
         "asin": "B01GJOMWVA",
         "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-97af57cd"
+        "url": "https://www.amazon.com/dp/B01GJOMWVA"
       },
       {
         "name": "Ninja Fresh Brew Coffee Maker, 12 Cup Glass Carafe, Stainless Steel, CE251 | Programmable, Classic & Rich brew, 70-oz. Rem...",
@@ -1626,7 +1626,7 @@
         "rating": "4.4",
         "asin": "B07S98411N",
         "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-d969d253"
+        "url": "https://www.amazon.com/dp/B07S98411N"
       },
       {
         "name": "BLACK+DECKER 12-Cup Coffee Maker with Easy On/Off Switch",
@@ -1634,7 +1634,7 @@
         "rating": "4.4",
         "asin": "B0C8B9V7HR",
         "date_added": "21 December 2026",
-        "url": "https://go.kokal.co/amz-2c338739"
+        "url": "https://www.amazon.com/dp/B0C8B9V7HR"
       },
       {
         "name": "BLACK+DECKER 12-Cup Digital Coffee Maker (CM1160B)",
@@ -1642,7 +1642,7 @@
         "rating": "4.4",
         "asin": "B01GJOMWVA",
         "date_added": "31 December 2026",
-        "url": "https://go.kokal.co/amz-97af57cd"
+        "url": "https://www.amazon.com/dp/B01GJOMWVA"
       },
       {
         "name": "Keurig K-Duo Gen 2 Hot & Iced Single Serve & Carafe Coffee Maker",
@@ -1650,7 +1650,7 @@
         "rating": "4.0",
         "asin": "B0D8LXRHQ8",
         "date_added": "31 December 2026",
-        "url": "https://go.kokal.co/amz-e535d34e"
+        "url": "https://www.amazon.com/dp/B0D8LXRHQ8"
       }
     ],
     "toasters": [
@@ -1660,7 +1660,7 @@
         "rating": "4.9",
         "asin": "B07HYW76FK",
         "date_added": "28 September 2026",
-        "url": "https://go.kokal.co/amz-3ad61579"
+        "url": "https://www.amazon.com/dp/B07HYW76FK"
       },
       {
         "name": "Hamilton Beach Easy Reach 6 Slice Countertop Toaster Oven | Roll-Top Door For Easy Access | Bake, Broil & Toast Functions...",
@@ -1668,7 +1668,7 @@
         "rating": "4.5",
         "asin": "B06WGNC8Q4",
         "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-bf297e23"
+        "url": "https://www.amazon.com/dp/B06WGNC8Q4"
       },
       {
         "name": "Breville Die-Cast Smart Toaster BTA820XL",
@@ -1676,7 +1676,7 @@
         "rating": "4.4",
         "asin": "B00140SC64",
         "date_added": "19 October 2026",
-        "url": "https://go.kokal.co/amz-549b9feb"
+        "url": "https://www.amazon.com/dp/B00140SC64"
       },
       {
         "name": "Hamilton Beach 2-in-1 Countertop Toaster Oven and Long Slot 2 Slice Toaster | Bake, Broil Toast | 2 Rack Positions | 60 Mi...",
@@ -1684,7 +1684,7 @@
         "rating": "4.4",
         "asin": "B0758B74DS",
         "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-4fbefdf9"
+        "url": "https://www.amazon.com/dp/B0758B74DS"
       },
       {
         "name": "Hamilton Beach Easy Reach 4 Slice Countertop Toaster Oven | Roll-Top Door For Easy Access | Bake, Broil & Toast Functions...",
@@ -1692,7 +1692,7 @@
         "rating": "4.4",
         "asin": "B07CP7JN79",
         "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-499ad9a9"
+        "url": "https://www.amazon.com/dp/B07CP7JN79"
       },
       {
         "name": "Bella 2-Slice Slim Toaster",
@@ -1700,7 +1700,7 @@
         "rating": "4.4",
         "asin": "B0CYJBB2JQ",
         "date_added": "09 October 2026",
-        "url": "https://go.kokal.co/amz-44ad5575"
+        "url": "https://www.amazon.com/dp/B0CYJBB2JQ"
       },
       {
         "name": "Hamilton Beach 2-in-1 Countertop Toaster Oven and Long Slot 2 Slice Toaster | Bake, Broil Toast | 2 Rack Positions | 60 Mi...",
@@ -1708,7 +1708,7 @@
         "rating": "4.4",
         "asin": "B0GQCDJBRH",
         "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-328f244e"
+        "url": "https://www.amazon.com/dp/B0GQCDJBRH"
       },
       {
         "name": "Cuisinart 4-Slice Compact Stainless Steel Toaster (CPT-180P1)",
@@ -1716,7 +1716,7 @@
         "rating": "4.3",
         "asin": "B0000A1ZN1",
         "date_added": "02 December 2026",
-        "url": "https://go.kokal.co/amz-cbb1a2c5"
+        "url": "https://www.amazon.com/dp/B0000A1ZN1"
       },
       {
         "name": "BLACK+DECKER TO1313SBD Toaster Oven, 15.47 Inch, Silver | Compact convection oven fits a 9-inch pizza with timer, stay-on ...",
@@ -1724,7 +1724,7 @@
         "rating": "4.3",
         "asin": "B00GGFHH4U",
         "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-1145cb08"
+        "url": "https://www.amazon.com/dp/B00GGFHH4U"
       },
       {
         "name": "BLACK+DECKER TO3250XSBD 8-Slice Extra Wide Convection Countertop Toaster Oven, Includes Bake Pan, Broil Rack & Toasting Ra...",
@@ -1732,7 +1732,7 @@
         "rating": "4.3",
         "asin": "B00LU2I428",
         "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-b1c3d93d"
+        "url": "https://www.amazon.com/dp/B00LU2I428"
       },
       {
         "name": "BLACK+DECKER 2-Slice Toaster with Extra-Wide Slots | 2-slice toaster with bagel mode, 7 shade settings, extra lift lever a...",
@@ -1740,7 +1740,7 @@
         "rating": "4.3",
         "asin": "B00V5VEYBE",
         "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-a3ffb9a4"
+        "url": "https://www.amazon.com/dp/B00V5VEYBE"
       },
       {
         "name": "Hamilton Beach Countertop Toaster Oven & Pizza Maker Large 4-Slice Capacity, Stainless Steel (31401)",
@@ -1748,7 +1748,7 @@
         "rating": "4.3",
         "asin": "B015YUDYVM",
         "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-3bcdd4d0"
+        "url": "https://www.amazon.com/dp/B015YUDYVM"
       },
       {
         "name": "BLACK+DECKER 4-Slice Toaster Oven with Natural Convection, Stainless Steel, TO1760SS (TO1760SST-1)",
@@ -1756,7 +1756,7 @@
         "rating": "4.3",
         "asin": "B0721CGB5F",
         "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-7b169cf2"
+        "url": "https://www.amazon.com/dp/B0721CGB5F"
       },
       {
         "name": "Amazon Basics 2 Slice Toaster, Extra Wide Slots for Bagels, 6 Browning Settings, Removable Crumb Tray, Defrost/Cancel/Bage...",
@@ -1764,7 +1764,7 @@
         "rating": "4.3",
         "asin": "B072P11H8L",
         "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-9ce6e524"
+        "url": "https://www.amazon.com/dp/B072P11H8L"
       },
       {
         "name": "GE 2 Slice Stainless Steel Toaster with Extra Wide Slots, 7 Shades | 1,500 Watts Even Toasting, Slots Measure 1.38 x 5.50 ...",
@@ -1772,7 +1772,7 @@
         "rating": "4.3",
         "asin": "B08NWGNQPS",
         "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-67922111"
+        "url": "https://www.amazon.com/dp/B08NWGNQPS"
       },
       {
         "name": "Elite Gourmet ETO147M Retro Diner Toaster Oven, Fits 8\" Pizza, 1000W, Mint | 60-Min Adjustable Timer & Temp Control, Bake...",
@@ -1780,7 +1780,7 @@
         "rating": "4.3",
         "asin": "B0B8TKN37M",
         "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-36c18d74"
+        "url": "https://www.amazon.com/dp/B0B8TKN37M"
       },
       {
         "name": "Elite Gourmet ETO490 9L/4-Slice Oven, 30-Min Timer, Adj. Temp, Black | Includes Baking Pan & Wire Rack - Bake, Broil & Toa...",
@@ -1788,7 +1788,7 @@
         "rating": "4.3",
         "asin": "B0DDWPX76J",
         "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-7635c959"
+        "url": "https://www.amazon.com/dp/B0DDWPX76J"
       },
       {
         "name": "GE 2 Slice Toaster, Extra Wide Slots for Toasting Bagels, Breads, Waffles & More, 7 Adjustable Shade Settings, Removable C...",
@@ -1796,7 +1796,7 @@
         "rating": "4.3",
         "asin": "B0FJL71GH8",
         "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-bbe67ed4"
+        "url": "https://www.amazon.com/dp/B0FJL71GH8"
       },
       {
         "name": "BLACK+DECKER Crisp 'N Bake Pro 4-Slice Digital Air Fry Oven | 5 cooking functions, convection air fry, fits 10-inch pizza ...",
@@ -1804,7 +1804,7 @@
         "rating": "4.3",
         "asin": "B0G2TJ34TS",
         "date_added": "24 December 2026",
-        "url": "https://go.kokal.co/amz-959c77dc"
+        "url": "https://www.amazon.com/dp/B0G2TJ34TS"
       },
       {
         "name": "Cuisinart Toaster Oven Broiler, 1800W Countertop Design, 0.5 cu. ft. | Custom Classic small toaster oven, nonstick interio...",
@@ -1812,7 +1812,7 @@
         "rating": "4.2",
         "asin": "B004JMZGM2",
         "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-7d61a65c"
+        "url": "https://www.amazon.com/dp/B004JMZGM2"
       },
       {
         "name": "Hamilton Beach 4 Slice Countertop Toaster Oven with 5 Cooking Modes | Bake, Broil, Toast, Keep Warm, Bagel | Stay On & Aut...",
@@ -1820,7 +1820,7 @@
         "rating": "4.2",
         "asin": "B06X3T8D1R",
         "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-11123459"
+        "url": "https://www.amazon.com/dp/B06X3T8D1R"
       },
       {
         "name": "Proctor Silex 4 Slice Countertop Toaster Oven | Bake, Broil, Toast | 200-450\u2070F Adjustable Temp | 30 Minute Timer | Automat...",
@@ -1828,7 +1828,7 @@
         "rating": "4.2",
         "asin": "B08V215VFP",
         "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-903b8c73"
+        "url": "https://www.amazon.com/dp/B08V215VFP"
       },
       {
         "name": "Hamilton Beach 2 Slice Toaster with Extra-Wide Slots, Bagel Setting, Toast Boost, Slide-Out Crumb Tray, Auto-Shutoff & Can...",
@@ -1836,7 +1836,7 @@
         "rating": "4.2",
         "asin": "B09G24YVNG",
         "date_added": "30 December 2026",
-        "url": "https://go.kokal.co/amz-dc328ecf"
+        "url": "https://www.amazon.com/dp/B09G24YVNG"
       },
       {
         "name": "BLACK+DECKER 6-Slice Air Fry Toaster Oven, 5-in-1 Countertop Oven | Large toaster oven with air fry, EvenToast technology ...",
@@ -1844,7 +1844,7 @@
         "rating": "4.2",
         "asin": "B0B4T992R8",
         "date_added": "19 December 2026",
-        "url": "https://go.kokal.co/amz-7e02de56"
+        "url": "https://www.amazon.com/dp/B0B4T992R8"
       }
     ],
     "stand-mixers": [
@@ -1854,7 +1854,7 @@
         "rating": "5.0",
         "asin": "B0HG1XPTBR",
         "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-edfe1a02"
+        "url": "https://www.amazon.com/dp/B0HG1XPTBR"
       },
       {
         "name": "Hand Mixer Electric Handheld 660W Powerful Motor 5-Speed with Turbo 2026 | Kitchen Electric Stand Hand Mixers for Baking,3...",
@@ -1862,7 +1862,7 @@
         "rating": "5.0",
         "asin": "B0HJVY7YD6",
         "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-c93e4233"
+        "url": "https://www.amazon.com/dp/B0HJVY7YD6"
       },
       {
         "name": "KitchenAid Artisan Series 5-Quart Tilt-Head Stand Mixer",
@@ -1870,7 +1870,7 @@
         "rating": "4.8",
         "asin": "B07QHQ8CD3",
         "date_added": "29 September 2026",
-        "url": "https://go.kokal.co/amz-1573d247"
+        "url": "https://www.amazon.com/dp/B07QHQ8CD3"
       },
       {
         "name": "Cuisinart 9 Speed Hand Mixer with Storage Case, HM-190S",
@@ -1878,7 +1878,7 @@
         "rating": "4.8",
         "asin": "B0GWFPLCLY",
         "date_added": "27 December 2026",
-        "url": "https://go.kokal.co/amz-c730ffc9"
+        "url": "https://www.amazon.com/dp/B0GWFPLCLY"
       },
       {
         "name": "KitchenAid Classic Series 4.5-Quart Tilt-Head Stand Mixer",
@@ -1886,7 +1886,7 @@
         "rating": "4.7",
         "asin": "B00004SGFW",
         "date_added": "10 October 2026",
-        "url": "https://go.kokal.co/amz-95d0da4f"
+        "url": "https://www.amazon.com/dp/B00004SGFW"
       },
       {
         "name": "KitchenAid Artisan 5-Quart Tilt-Head Stand Mixer",
@@ -1894,7 +1894,7 @@
         "rating": "4.7",
         "asin": "B004GUVD6K",
         "date_added": "13 December 2026",
-        "url": "https://go.kokal.co/amz-a6d8b0f4"
+        "url": "https://www.amazon.com/dp/B004GUVD6K"
       },
       {
         "name": "Cuisinart Precision Master 5.5-Quart Stand Mixer",
@@ -1902,7 +1902,7 @@
         "rating": "4.7",
         "asin": "B01K2FQ4DE",
         "date_added": "29 September 2026",
-        "url": "https://go.kokal.co/amz-ee74bdf1"
+        "url": "https://www.amazon.com/dp/B01K2FQ4DE"
       },
       {
         "name": "Cuisinart Precision Master 5.5-Quart Tilt-Head Stand Mixer",
@@ -1910,7 +1910,7 @@
         "rating": "4.7",
         "asin": "B01N6X20B1",
         "date_added": "03 December 2026",
-        "url": "https://go.kokal.co/amz-6b502794"
+        "url": "https://www.amazon.com/dp/B01N6X20B1"
       },
       {
         "name": "KitchenAid Artisan Series 5 Quart Tilt Head Stand Mixer with Pouring Shield",
@@ -1918,7 +1918,7 @@
         "rating": "4.7",
         "asin": "B0769ZQWH7",
         "date_added": "20 October 2026",
-        "url": "https://go.kokal.co/amz-ed97eb2f"
+        "url": "https://www.amazon.com/dp/B0769ZQWH7"
       },
       {
         "name": "West Bend Two Sweet 2-in-1 Hand & Stand Mixer, 11 Speeds with Turbo Boost, 4.4 Qt Rotating Bowl, Dough Hooks, Beaters & Wh...",
@@ -1926,7 +1926,7 @@
         "rating": "4.7",
         "asin": "B0H6CCMVC2",
         "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-6772c685"
+        "url": "https://www.amazon.com/dp/B0H6CCMVC2"
       },
       {
         "name": "Cuisinart Power Advantage Plus 9-Speed Hand Mixer, Electric Mixer, HM-90S | Snap-on storage case, SmoothStart anti-splatte...",
@@ -1934,7 +1934,7 @@
         "rating": "4.6",
         "asin": "B0034A8C4O",
         "date_added": "27 December 2026",
-        "url": "https://go.kokal.co/amz-1637c381"
+        "url": "https://www.amazon.com/dp/B0034A8C4O"
       },
       {
         "name": "Cuisinart 6-Piece 9-Speed Electric Hand Mixer with Storage Case, HM-90BCS | 220 W. motor with SmoothStart anti-splatter te...",
@@ -1942,7 +1942,7 @@
         "rating": "4.6",
         "asin": "B003922L12",
         "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-1ee9f45a"
+        "url": "https://www.amazon.com/dp/B003922L12"
       },
       {
         "name": "Hamilton Beach Professional 5-Speed Electric Hand Mixer | High-Performance DC Motor | Slow Start | Snap-On Storage Case | ...",
@@ -1950,7 +1950,7 @@
         "rating": "4.6",
         "asin": "B07DKXR6VC",
         "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-29bf5cba"
+        "url": "https://www.amazon.com/dp/B07DKXR6VC"
       },
       {
         "name": "Betty Crocker 7-Speed Power-Up\u2122 Hand Mixer with Stand, BC-4208S, Silver | 300 Watt Electric Mixer with Beaters and Dough H...",
@@ -1958,7 +1958,7 @@
         "rating": "4.6",
         "asin": "B0CJTVX6SL",
         "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-433e23f5"
+        "url": "https://www.amazon.com/dp/B0CJTVX6SL"
       },
       {
         "name": "Cuisinart Power Advantage 7-Speed Hand Mixer, HM-7BCS",
@@ -1966,7 +1966,7 @@
         "rating": "4.6",
         "asin": "B0CKLV7TZ3",
         "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-1369e783"
+        "url": "https://www.amazon.com/dp/B0CKLV7TZ3"
       },
       {
         "name": "bella 3.5 Qt Hand & Stand Mixer, 2 in 1 Electric Mixer with Bowl, Blossom",
@@ -1974,7 +1974,7 @@
         "rating": "4.6",
         "asin": "B0DPNJTSX4",
         "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-d9b0cfc6"
+        "url": "https://www.amazon.com/dp/B0DPNJTSX4"
       },
       {
         "name": "bella 3.5 Qt Hand & Stand Mixer, 2 in 1 Electric Mixer with Bowl, Seaglass",
@@ -1982,7 +1982,7 @@
         "rating": "4.6",
         "asin": "B0DPNK5K7D",
         "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-da6fdf3c"
+        "url": "https://www.amazon.com/dp/B0DPNK5K7D"
       },
       {
         "name": "bella 3.5 Qt Hand & Stand Mixer, 2 in 1 Electric Mixer with Bowl, Surf",
@@ -1990,7 +1990,7 @@
         "rating": "4.6",
         "asin": "B0DPNKPHN5",
         "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-b03f91d9"
+        "url": "https://www.amazon.com/dp/B0DPNKPHN5"
       },
       {
         "name": "bella 3.5 Qt Hand & Stand Mixer, 2 in 1 Electric Mixer with Bowl, Oatmilk",
@@ -1998,7 +1998,7 @@
         "rating": "4.6",
         "asin": "B0DPNKPWK2",
         "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-19933dda"
+        "url": "https://www.amazon.com/dp/B0DPNKPWK2"
       },
       {
         "name": "bella 3.5 Qt Hand & Stand Mixer, 2 in 1 Electric Mixer with Bowl, Plum",
@@ -2006,7 +2006,7 @@
         "rating": "4.6",
         "asin": "B0DPNL9SHR",
         "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-5db8e67c"
+        "url": "https://www.amazon.com/dp/B0DPNL9SHR"
       },
       {
         "name": "bella STIR 5.3Qt Tilt-Head Stand Mixer, 12-Speed Countertop Mixer, Slate | 1500W, 2-speed planetary mixer reaches entire ...",
@@ -2014,7 +2014,7 @@
         "rating": "4.6",
         "asin": "B0G4T2Z157",
         "date_added": "21 December 2026",
-        "url": "https://go.kokal.co/amz-d07501c7"
+        "url": "https://www.amazon.com/dp/B0G4T2Z157"
       },
       {
         "name": "bella STIR 5.3Qt Tilt-Head Stand Mixer, 12-Speed Countertop Mixer, Oatmilk | 1500W, 2-speed planetary mixer reaches entire...",
@@ -2022,7 +2022,7 @@
         "rating": "4.6",
         "asin": "B0G4T5KPR6",
         "date_added": "16 December 2026",
-        "url": "https://go.kokal.co/amz-08f77fda"
+        "url": "https://www.amazon.com/dp/B0G4T5KPR6"
       },
       {
         "name": "bella STIR 5.3Qt Tilt-Head Stand Mixer, 12-Speed Countertop Mixer, Denim | 1500W, 2-speed planetary mixer reaches entire ...",
@@ -2030,7 +2030,7 @@
         "rating": "4.6",
         "asin": "B0G6GWY7X8",
         "date_added": "25 December 2026",
-        "url": "https://go.kokal.co/amz-c1317c67"
+        "url": "https://www.amazon.com/dp/B0G6GWY7X8"
       },
       {
         "name": "Hamilton Beach Power Deluxe 6-Speed Electric Hand Mixer With QuickBurst | Powerful 250 Watt Motor | Traditional Beaters | ...",
@@ -2038,7 +2038,7 @@
         "rating": "4.5",
         "asin": "B00004X12R",
         "date_added": "25 December 2026",
-        "url": "https://go.kokal.co/amz-a22f00dc"
+        "url": "https://www.amazon.com/dp/B00004X12R"
       }
     ]
   },
