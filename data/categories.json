@@ -11,7 +11,7 @@
     "toasters",
     "stand-mixers"
   ],
-  "last_index": 6,
+  "last_index": 7,
   "categories": {
     "air-fryers": {
       "name": "Air Fryers",
@@ -1089,6 +1089,14 @@
         "url": "https://go.kokal.co/amz-5e0797cb"
       },
       {
+        "name": "0.5s Instant Read Meat Thermometer, 3X Fast Meat Thermometer Digital | Professional \u00b10.5\u00b0F Accuracy, LED Display Cooking T...",
+        "price": "$4.70",
+        "rating": "5.0",
+        "asin": "B0HPJBBR2V",
+        "date_added": "31 December 2026",
+        "url": "https://go.kokal.co/amz-21775939"
+      },
+      {
         "name": "Meat Thermometer Digital, 1 Sec Instant Read, IP67 Waterproof, Backlit | \u00b11\u00b0F Accuracy, -58\u00b0F to 572\u00b0F, IP67 Waterproof, B...",
         "price": "$6.02",
         "rating": "4.9",
@@ -1239,14 +1247,6 @@
         "asin": "B0GVM8N2CK",
         "date_added": "15 September 2026",
         "url": "https://go.kokal.co/amz-aeb8f67b"
-      },
-      {
-        "name": "Meat Thermometer Digital, 1-2 Sec Instant Read, Grilling, Cooking, Food | Fast Response, Waterproof, Backlit Display for B...",
-        "price": "$7.41",
-        "rating": "4.7",
-        "asin": "B0H68MTJV6",
-        "date_added": "15 September 2026",
-        "url": "https://go.kokal.co/amz-53aa2d61"
       }
     ],
     "food-storage": [
@@ -1441,22 +1441,6 @@
         "asin": "B0D4M1SMPR",
         "date_added": "15 September 2026",
         "url": "https://go.kokal.co/amz-65eb189b"
-      },
-      {
-        "name": "Vtopmart 8 Pack Glass Food Storage Containers with Airtight Lids",
-        "price": "21.99",
-        "rating": "4.4",
-        "asin": "B0B9S5HZ26",
-        "date_added": "30 December 2026",
-        "url": "https://go.kokal.co/amz-ad393a7b"
-      },
-      {
-        "name": "Rubbermaid Brilliance Tritan Plastic Food Storage Containers BPA Free Airtight Lids",
-        "price": "24.99",
-        "rating": "4.7",
-        "asin": "B079M8FPTW",
-        "date_added": "30 December 2026",
-        "url": "https://go.kokal.co/amz-d743e014"
       }
     ],
     "coffee-makers": [
@@ -1651,6 +1635,22 @@
         "asin": "B0C8B9V7HR",
         "date_added": "21 December 2026",
         "url": "https://go.kokal.co/amz-2c338739"
+      },
+      {
+        "name": "BLACK+DECKER 12-Cup Digital Coffee Maker (CM1160B)",
+        "price": "40.99",
+        "rating": "4.4",
+        "asin": "B01GJOMWVA",
+        "date_added": "31 December 2026",
+        "url": "https://go.kokal.co/amz-97af57cd"
+      },
+      {
+        "name": "Keurig K-Duo Gen 2 Hot & Iced Single Serve & Carafe Coffee Maker",
+        "price": "129.99",
+        "rating": "4.0",
+        "asin": "B0D8LXRHQ8",
+        "date_added": "31 December 2026",
+        "url": "https://go.kokal.co/amz-e535d34e"
       }
     ],
     "toasters": [
@@ -2044,14 +2044,6 @@
   },
   "comparisons": [
     {
-      "category": "coffee-makers",
-      "file": "comparison-coffee-makers.html",
-      "title": "BLACK+DECKER 12-Cup Coffee Maker vs Breville Barista Express: Which Should You Buy? (UK 2026)",
-      "date": "2026-12-21",
-      "product1": "BLACK+DECKER 12-Cup Coffee Maker with Easy On/Off Switch",
-      "product2": "Breville Barista Express Espresso Machine"
-    },
-    {
       "category": "toasters",
       "file": "comparison-toasters.html",
       "title": "Cuisinart 4-Slice Compact Stainless Steel Toaster vs Elite Gourmet 4-Slice Long Slot Toaster: Which Should You Buy? (UK 2026)",
@@ -2122,6 +2114,14 @@
       "date": "2026-12-30",
       "product1": "Vtopmart 8 Pack Glass Food Storage Containers with Airtight Lids",
       "product2": "Rubbermaid Brilliance Tritan Plastic Food Storage Containers BPA Free Airtight Lids"
+    },
+    {
+      "category": "coffee-makers",
+      "file": "comparison-coffee-makers.html",
+      "title": "BLACK+DECKER CM1160B vs Keurig K-Duo Gen 2: Which Should You Buy? (UK 2026)",
+      "date": "2026-12-31",
+      "product1": "BLACK+DECKER 12-Cup Digital Coffee Maker (CM1160B)",
+      "product2": "Keurig K-Duo Gen 2 Hot & Iced Single Serve & Carafe Coffee Maker"
     }
   ],
   "offers": [
