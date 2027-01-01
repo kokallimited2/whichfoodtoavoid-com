@@ -1,5 +1,5 @@
 {
-  "last_index": 7,
+  "last_index": 8,
   "posts": [
     {
       "slug": "hidden-sugar-uk-foods",
@@ -145,6 +145,11 @@
       "slug": "high-fiber-foods-for-gut-health",
       "title": "High-Fiber Foods for Gut Health: Why 95% of Americans Fall Short",
       "date": "30 December 2026"
+    },
+    {
+      "slug": "healthiest-drinks-ranked-what-to-sip-and-what-to-skip",
+      "title": "Healthiest Drinks Ranked: What to Sip and What to Skip",
+      "date": "01 January 2027"
     }
   ]
 }
