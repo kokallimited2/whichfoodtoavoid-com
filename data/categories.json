@@ -11,7 +11,7 @@
     "toasters",
     "stand-mixers"
   ],
-  "last_index": 7,
+  "last_index": 8,
   "categories": {
     "air-fryers": {
       "name": "Air Fryers",
@@ -1635,22 +1635,6 @@
         "asin": "B0C8B9V7HR",
         "date_added": "21 December 2026",
         "url": "https://www.amazon.com/dp/B0C8B9V7HR"
-      },
-      {
-        "name": "BLACK+DECKER 12-Cup Digital Coffee Maker (CM1160B)",
-        "price": "40.99",
-        "rating": "4.4",
-        "asin": "B01GJOMWVA",
-        "date_added": "31 December 2026",
-        "url": "https://www.amazon.com/dp/B01GJOMWVA"
-      },
-      {
-        "name": "Keurig K-Duo Gen 2 Hot & Iced Single Serve & Carafe Coffee Maker",
-        "price": "129.99",
-        "rating": "4.0",
-        "asin": "B0D8LXRHQ8",
-        "date_added": "31 December 2026",
-        "url": "https://www.amazon.com/dp/B0D8LXRHQ8"
       }
     ],
     "toasters": [
@@ -1845,6 +1829,22 @@
         "asin": "B0B4T992R8",
         "date_added": "19 December 2026",
         "url": "https://www.amazon.com/dp/B0B4T992R8"
+      },
+      {
+        "name": "Amazon Basics 2-Slice Toaster with Extra Wide Slots",
+        "price": "23.48",
+        "rating": "4.3",
+        "asin": "B072P11H8L",
+        "date_added": "01 January 2027",
+        "url": "https://go.kokal.co/amz-daf58cdd"
+      },
+      {
+        "name": "Elite Gourmet ECT-3100 Long Slot 4-Slice Toaster",
+        "price": "34.99",
+        "rating": "4.2",
+        "asin": "B09VYB4QYC",
+        "date_added": "01 January 2027",
+        "url": "https://go.kokal.co/amz-9da5ced4"
       }
     ],
     "stand-mixers": [
@@ -2044,14 +2044,6 @@
   },
   "comparisons": [
     {
-      "category": "toasters",
-      "file": "comparison-toasters.html",
-      "title": "Cuisinart 4-Slice Compact Stainless Steel Toaster vs Elite Gourmet 4-Slice Long Slot Toaster: Which Should You Buy? (UK 2026)",
-      "date": "2026-12-22",
-      "product1": "Cuisinart 4-Slice Compact Stainless Steel Toaster",
-      "product2": "Elite Gourmet 4-Slice Long Slot Toaster"
-    },
-    {
       "category": "stand-mixers",
       "file": "comparison-stand-mixers.html",
       "title": "KitchenAid Artisan 5-Quart Tilt-Head Stand Mixer vs Hamilton Beach 4-Quart Electric Stand Mixer With 7 Speeds: Which Should You Buy? (UK 2026)",
@@ -2122,6 +2114,14 @@
       "date": "2026-12-31",
       "product1": "BLACK+DECKER 12-Cup Digital Coffee Maker (CM1160B)",
       "product2": "Keurig K-Duo Gen 2 Hot & Iced Single Serve & Carafe Coffee Maker"
+    },
+    {
+      "category": "toasters",
+      "file": "comparison-toasters.html",
+      "title": "Amazon Basics 2-Slice Toaster vs Elite Gourmet ECT-3100: Which Should You Buy? (UK 2026)",
+      "date": "2027-01-01",
+      "product1": "Amazon Basics 2-Slice Toaster with Extra Wide Slots",
+      "product2": "Elite Gourmet ECT-3100 Long Slot 4-Slice Toaster"
     }
   ],
   "offers": [
