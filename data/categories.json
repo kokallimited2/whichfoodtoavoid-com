@@ -11,7 +11,7 @@
     "toasters",
     "stand-mixers"
   ],
-  "last_index": 8,
+  "last_index": 9,
   "categories": {
     "air-fryers": {
       "name": "Air Fryers",
@@ -1823,22 +1823,6 @@
         "url": "https://www.amazon.com/dp/B09G24YVNG"
       },
       {
-        "name": "BLACK+DECKER 6-Slice Air Fry Toaster Oven, 5-in-1 Countertop Oven | Large toaster oven with air fry, EvenToast technology ...",
-        "price": "$78.58",
-        "rating": "4.2",
-        "asin": "B0B4T992R8",
-        "date_added": "19 December 2026",
-        "url": "https://www.amazon.com/dp/B0B4T992R8"
-      },
-      {
-        "name": "Amazon Basics 2-Slice Toaster with Extra Wide Slots",
-        "price": "23.48",
-        "rating": "4.3",
-        "asin": "B072P11H8L",
-        "date_added": "01 January 2027",
-        "url": "https://go.kokal.co/amz-daf58cdd"
-      },
-      {
         "name": "Elite Gourmet ECT-3100 Long Slot 4-Slice Toaster",
         "price": "34.99",
         "rating": "4.2",
@@ -2039,18 +2023,26 @@
         "asin": "B00004X12R",
         "date_added": "25 December 2026",
         "url": "https://www.amazon.com/dp/B00004X12R"
+      },
+      {
+        "name": "KitchenAid Artisan Tilt-Head Stand Mixer with Pouring Shield, 5-Quart, Empire Red",
+        "price": "399.99",
+        "rating": "4.8",
+        "asin": "B00005UP2P",
+        "date_added": "02 January 2027",
+        "url": "https://go.kokal.co/amz-3d51e33a"
+      },
+      {
+        "name": "Hamilton Beach 4 Qt Electric Stand Mixer With 7 Speeds, Easy-Carry Handle",
+        "price": "91.99",
+        "rating": "4.5",
+        "asin": "B0758BQPY8",
+        "date_added": "02 January 2027",
+        "url": "https://go.kokal.co/amz-aa7d9fa8"
       }
     ]
   },
   "comparisons": [
-    {
-      "category": "stand-mixers",
-      "file": "comparison-stand-mixers.html",
-      "title": "KitchenAid Artisan 5-Quart Tilt-Head Stand Mixer vs Hamilton Beach 4-Quart Electric Stand Mixer With 7 Speeds: Which Should You Buy? (UK 2026)",
-      "date": "2026-12-23",
-      "product1": "KitchenAid Artisan 5-Quart Tilt-Head Stand Mixer",
-      "product2": "Hamilton Beach 4-Quart Electric Stand Mixer With 7 Speeds"
-    },
     {
       "category": "air-fryers",
       "file": "comparison-air-fryers.html",
@@ -2122,6 +2114,14 @@
       "date": "2027-01-01",
       "product1": "Amazon Basics 2-Slice Toaster with Extra Wide Slots",
       "product2": "Elite Gourmet ECT-3100 Long Slot 4-Slice Toaster"
+    },
+    {
+      "category": "stand-mixers",
+      "file": "comparison-stand-mixers.html",
+      "title": "KitchenAid Artisan 5-Qt vs Hamilton Beach 4-Qt Stand Mixer: Which Should You Buy? (UK 2026)",
+      "date": "2027-01-02",
+      "product1": "KitchenAid Artisan Tilt-Head Stand Mixer with Pouring Shield, 5-Quart, Empire Red",
+      "product2": "Hamilton Beach 4 Qt Electric Stand Mixer With 7 Speeds, Easy-Carry Handle"
     }
   ],
   "offers": [
